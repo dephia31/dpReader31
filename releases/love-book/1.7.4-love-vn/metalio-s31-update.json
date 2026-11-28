@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "edition": "love-book",
+  "version": "1.7.4-love-vn",
+  "project": "Kiikoread_Metalio_S31",
+  "board": "Metalio-EINK4-Plus-S31",
+  "layout": "metalio-s31-dual-5m-v1",
+  "minimum_base_version": "1.4.2",
+  "usb_only": false,
+  "url": "https://dephia31.github.io/dpReader31/releases/love-book/dpReader_metalio47_firmware.bin",
+  "flash_page": "https://dephia31.github.io/dpReader31/",
+  "previous_version": "1.7.3-love-vn",
+  "notes": "1.7.4: Thêm bàn phím tiếng Việt kiểu Telex; mở rộng màn khóa ghép bìa lên 5 kiểu gồm Bàn Sách & Vòng Tròn mới; tùy biến nút nguồn (Menu tùy chọn / Bảo trì), tự động căn giữa dọc trang sách & tối ưu hiệu năng.",
+  "usb_parts": {
+    "bootloader.bin": {
+      "size": 20976,
+      "sha256": "653370d18f471d38de12c7a041e3ce117e6ba368e0cc9544b6d935f2e4c2cba7",
+      "md5": "a035de193cf02edfc0faa4439224e61c"
+    },
+    "partitions.bin": {
+      "size": 3072,
+      "sha256": "5fb13c31d7bb5501fe7fbe00b34b12adfe1b304be8b3ce87f277efb613281ade",
+      "md5": "94ea2f661d23db44c71445b089ce5279"
+    },
+    "storage-empty.bin": {
+      "size": 5898240,
+      "sha256": "bc01c8f4a3f15d22b1def6c4e477e9e3987d1bbc94f36e19309e6e3dc960835d",
+      "md5": "41f697a18bc8d23506bbd4b79b46bd60"
+    }
+  },
+  "clean_image": {
+    "sha256": "a7f85ecabc20c74c4fc82747e84cff553ad42881298d5a14350ae4b9284a6b9c",
+    "md5": "71bb8f3a703a22a4f172eef4ed2a1777"
+  },
+  "size": 4776496,
+  "sha256": "bfc12a3823e1a87a082bbb29bd56929204447ab7a667f26c5e7c4a8c3a607c7f",
+  "md5": "62c61d7e80f7087ed4d24189c18fd326",
+  "notes_en": "1.7.4: Add Vietnamese Telex keyboard across text fields; expand cover-collage lock screens to 5 styles incl. Book Desk & Ring; add configurable power-button quick menu & Maintenance, auto vertical page centering & performance fixes."
+}
