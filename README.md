@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://dephia31.github.io/dpReader31/"><img src="https://img.shields.io/badge/Web%20Flash-C%C3%A0i%20ngay%20tr%C3%AAn%20tr%C3%ACnh%20duy%E1%BB%87t-D52843?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Mở Web Flash để cài dpReader"></a>
-  <a href="https://github.com/dephia31/dpReader31/releases/tag/v1.7.4-vn"><img src="https://img.shields.io/badge/dpReader-1.7.4-222?style=for-the-badge&amp;logo=github" alt="dpReader 1.7.4"></a>
+  <a href="https://github.com/dephia31/dpReader31/releases/tag/v1.7.5-vn"><img src="https://img.shields.io/badge/dpReader-1.7.5-222?style=for-the-badge&amp;logo=github" alt="dpReader 1.7.5"></a>
 </p>
 
 **Cài hoặc cập nhật dpReader ngay trên Chrome hoặc Edge.** Kết nối Metalio bằng cáp USB-C có truyền dữ liệu rồi mở Web Flash. Bạn có thể nạp trực tiếp từ trình duyệt.
@@ -13,7 +13,7 @@
 | :---: | :---: | :---: | :---: |
 | Đầy đủ | I Love Book | New Home | Tủ sách |
 
-## dpReader 1.7.4
+## dpReader 1.7.5
 
 Firmware đọc EPUB và TXT dành cho **Metalio E-Ink 4 Plus 4,7 inch** (`metalio4.7`, ESP32-S31, flash 16 MB).
 
@@ -21,14 +21,14 @@ Firmware đọc EPUB và TXT dành cho **Metalio E-Ink 4 Plus 4,7 inch** (`metal
   <img src="docs/screenshots/showcase/hero.jpg" width="460" alt="dpReader trên Metalio E-Ink 4 Plus">
 </p>
 
-[Web Flash](https://dephia31.github.io/dpReader31/) · [Tải firmware 1.7.4](https://github.com/dephia31/dpReader31/releases/tag/v1.7.4-vn)
+[Web Flash](https://dephia31.github.io/dpReader31/) · [Tải firmware 1.7.5](https://github.com/dephia31/dpReader31/releases/tag/v1.7.5-vn)
 
-### Điểm mới trên 1.7.4
+### Điểm mới trên 1.7.5
 
-- **Bàn phím gõ tiếng Việt kiểu Telex**: Hỗ trợ gõ tiếng Việt có dấu trực tiếp trên toàn bộ ô nhập liệu hệ thống (tìm sách, Wi-Fi, OPDS, chữ ký màn hình khóa, đổi tên tệp/thư mục) với cơ chế bỏ dấu thông minh và nút chuyển nhanh **TELEX / ABC**.
-- **5 kiểu màn hình khóa Ghép bìa Tủ sách (bản Full)**: Bổ sung hai bố cục mới **Bàn Sách** và **Vòng Tròn** bên cạnh C1, C3 và C4 với nhiều bìa xếp tràn toàn màn hình, cỡ bìa lớn dễ nhìn và tỷ lệ chữ ký cân đối hơn.
-- **Tùy biến nút nguồn & Bảo trì**: Chọn thao tác bấm nhanh nút nguồn (bao gồm **Menu tùy chọn**: Khóa máy / Khởi động lại / Tắt nguồn / Bảo trì) trong **Cài đặt thiết bị**, cùng cơ chế tách riêng khóa chống chạm nhầm.
-- **Căn giữa nội dung trang sách theo chiều dọc**: Tự động cân chỉnh vùng mực nội dung giữa mép trên và mép dưới trang đọc, kết hợp tối ưu hiệu năng khi lật trang, mở sách và dựng màn hình khóa.
+- **Sửa lỗi wake phím & mở khóa 1 lần**: Khắc phục lỗi sau khi bật **Nhấn đúp mở khóa** rồi tắt đi không thể mở lại bằng 1 lần nhấn (giữ cú bấm đơn nhanh khi thoát Light Sleep, mở khóa 1 lần từ Deep Sleep khi tắt nút âm lượng và gạt trực tiếp tùy chọn trong Cài đặt).
+- **Ổn định Pin / Nguồn / Sleep**: Dãn chu kỳ thử gắn lại thẻ SD khi đã mở khóa lúc rút thẻ, giữ checkpoint Deep Sleep ở `/flash/` khi tháo thẻ, khôi phục đèn nền và rung nếu từ chối Deep Sleep/tắt nguồn, tạm dừng timer LEDC ở 0% sáng và chống lặp sai cảnh báo pin yếu.
+- **Ổn định Lật trang & Raster chữ**: Kiểm tra nguồn TPS65185 trước khi quét, dừng khung LCD an toàn khi timeout, tự reset zoom ảnh khi chuyển chương, lọc phím BLE khi đang mở panel đọc sách, hỗ trợ cụm dấu tiếng Việt NFD trong EPUB và sửa fallback chữ dọc / thiếu PSRAM tạm thời.
+- **Giữ trọn bộ tính năng từ 1.7.4**: Bàn phím gõ tiếng Việt kiểu Telex, 5 kiểu màn hình khóa Ghép bìa Tủ sách (C1, C3, C4, Bàn Sách, Vòng Tròn), tùy biến nút nguồn (Menu tùy chọn / Bảo trì) và tự động căn giữa dọc trang đọc.
 
 ### 1. Màn hình khóa mới: Ghép bìa Tủ sách (5 kiểu, gồm Bàn Sách & Vòng Tròn) & Bìa sách đang đọc (B1/B3)
 
