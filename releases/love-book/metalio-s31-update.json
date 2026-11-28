@@ -1,16 +1,14 @@
 {
   "schema": 1,
   "edition": "love-book",
-  "version": "1.7.4-love-vn",
+  "version": "1.7.5-love-vn",
   "project": "Kiikoread_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "layout": "metalio-s31-dual-5m-v1",
   "minimum_base_version": "1.4.2",
   "usb_only": false,
   "url": "https://dephia31.github.io/dpReader31/releases/love-book/dpReader_metalio47_firmware.bin",
-  "flash_page": "https://dephia31.github.io/dpReader31/",
-  "previous_version": "1.7.3-love-vn",
-  "notes": "1.7.4: Thêm bàn phím tiếng Việt kiểu Telex; mở rộng màn khóa ghép bìa lên 5 kiểu gồm Bàn Sách & Vòng Tròn mới; tùy biến nút nguồn (Menu tùy chọn / Bảo trì), tự động căn giữa dọc trang sách & tối ưu hiệu năng.",
+  "notes": "1.7.5: Sửa lỗi wake phím khiến không mở khóa 1 lần được sau khi tắt nhấn đúp; ổn định Sleep/Deep Sleep, kiểm tra nguồn EPD trước khi quét, reset zoom khi sang chương & hỗ trợ cụm dấu NFD tiếng Việt trong EPUB.",
   "usb_parts": {
     "bootloader.bin": {
       "size": 20976,
@@ -24,16 +22,18 @@
     },
     "storage-empty.bin": {
       "size": 5898240,
-      "sha256": "bc01c8f4a3f15d22b1def6c4e477e9e3987d1bbc94f36e19309e6e3dc960835d",
-      "md5": "41f697a18bc8d23506bbd4b79b46bd60"
+      "sha256": "a571d844f576b734637dd5b006d343e79b3dab4eb557ed939e21daf0eb0926e7",
+      "md5": "f155d6fb146c4f146a3bd89b7faff15b"
     }
   },
+  "size": 4777360,
+  "sha256": "4bb50d82e7f2159e6c19a3f9eab9328814e621eb159c72d951d4a7773e6d01e1",
+  "md5": "8632e15ae605e66ff97bf3b957fa2f0c",
   "clean_image": {
-    "sha256": "a7f85ecabc20c74c4fc82747e84cff553ad42881298d5a14350ae4b9284a6b9c",
-    "md5": "71bb8f3a703a22a4f172eef4ed2a1777"
+    "sha256": "c158a635f65208a79b98c7144431351c275581fd75947eadd98353eab462c1dc",
+    "md5": "20157511075f99314bcb838bcb78f13a"
   },
-  "size": 4776496,
-  "sha256": "bfc12a3823e1a87a082bbb29bd56929204447ab7a667f26c5e7c4a8c3a607c7f",
-  "md5": "62c61d7e80f7087ed4d24189c18fd326",
-  "notes_en": "1.7.4: Add Vietnamese Telex keyboard across text fields; expand cover-collage lock screens to 5 styles incl. Book Desk & Ring; add configurable power-button quick menu & Maintenance, auto vertical page centering & performance fixes."
+  "flash_page": "https://dephia31.github.io/dpReader31/",
+  "previous_version": "1.7.4-love-vn",
+  "notes_en": "1.7.5: Fix wake-key bug breaking 1-press unlock after disabling double-press unlock; improve Sleep/Deep Sleep stability, EPD rail readiness checks, chapter zoom reset & NFD Vietnamese EPUB line wrapping."
 }
