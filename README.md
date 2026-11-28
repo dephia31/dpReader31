@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://dephia31.github.io/dpReader31/"><img src="https://img.shields.io/badge/Web%20Flash-C%C3%A0i%20ngay%20tr%C3%AAn%20tr%C3%ACnh%20duy%E1%BB%87t-D52843?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Mở Web Flash để cài dpReader"></a>
-  <a href="https://github.com/dephia31/dpReader31/releases/tag/v1.7.3-vn"><img src="https://img.shields.io/badge/dpReader-1.7.3-222?style=for-the-badge&amp;logo=github" alt="dpReader 1.7.3"></a>
+  <a href="https://github.com/dephia31/dpReader31/releases/tag/v1.7.4-vn"><img src="https://img.shields.io/badge/dpReader-1.7.4-222?style=for-the-badge&amp;logo=github" alt="dpReader 1.7.4"></a>
 </p>
 
 **Cài hoặc cập nhật dpReader ngay trên Chrome hoặc Edge.** Kết nối Metalio bằng cáp USB-C có truyền dữ liệu rồi mở Web Flash. Bạn có thể nạp trực tiếp từ trình duyệt.
@@ -13,7 +13,7 @@
 | :---: | :---: | :---: | :---: |
 | Đầy đủ | I Love Book | New Home | Tủ sách |
 
-## dpReader 1.7.3
+## dpReader 1.7.4
 
 Firmware đọc EPUB và TXT dành cho **Metalio E-Ink 4 Plus 4,7 inch** (`metalio4.7`, ESP32-S31, flash 16 MB).
 
@@ -21,15 +21,22 @@ Firmware đọc EPUB và TXT dành cho **Metalio E-Ink 4 Plus 4,7 inch** (`metal
   <img src="docs/screenshots/showcase/hero.jpg" width="460" alt="dpReader trên Metalio E-Ink 4 Plus">
 </p>
 
-[Web Flash](https://dephia31.github.io/dpReader31/) · [Tải firmware 1.7.3](https://github.com/dephia31/dpReader31/releases/tag/v1.7.3-vn)
+[Web Flash](https://dephia31.github.io/dpReader31/) · [Tải firmware 1.7.4](https://github.com/dephia31/dpReader31/releases/tag/v1.7.4-vn)
 
-### 1. Màn hình khóa mới: Ghép bìa Tủ sách (C1/C3/C4) & Bìa sách đang đọc (B1/B3)
+### Điểm mới trên 1.7.4
+
+- **Bàn phím gõ tiếng Việt kiểu Telex**: Hỗ trợ gõ tiếng Việt có dấu trực tiếp trên toàn bộ ô nhập liệu hệ thống (tìm sách, Wi-Fi, OPDS, chữ ký màn hình khóa, đổi tên tệp/thư mục) với cơ chế bỏ dấu thông minh và nút chuyển nhanh **TELEX / ABC**.
+- **5 kiểu màn hình khóa Ghép bìa Tủ sách (bản Full)**: Bổ sung hai bố cục mới **Bàn Sách** và **Vòng Tròn** bên cạnh C1, C3 và C4 với nhiều bìa xếp tràn toàn màn hình, cỡ bìa lớn dễ nhìn và tỷ lệ chữ ký cân đối hơn.
+- **Tùy biến nút nguồn & Bảo trì**: Chọn thao tác bấm nhanh nút nguồn (bao gồm **Menu tùy chọn**: Khóa máy / Khởi động lại / Tắt nguồn / Bảo trì) trong **Cài đặt thiết bị**, cùng cơ chế tách riêng khóa chống chạm nhầm.
+- **Căn giữa nội dung trang sách theo chiều dọc**: Tự động cân chỉnh vùng mực nội dung giữa mép trên và mép dưới trang đọc, kết hợp tối ưu hiệu năng khi lật trang, mở sách và dựng màn hình khóa.
+
+### 1. Màn hình khóa mới: Ghép bìa Tủ sách (5 kiểu, gồm Bàn Sách & Vòng Tròn) & Bìa sách đang đọc (B1/B3)
 
 <p align="center">
   <img src="docs/screenshots/showcase/lock-collage.jpg" width="680" alt="Màn hình khóa Ghép bìa Tủ sách — Mẫu C3 & C4">
 </p>
 
-- **Ghép bìa Tủ sách (bản Full)**: Nâng cấp tốc độ dựng nhanh hơn hẳn, hỗ trợ 3 phong cách **C1** (nghiêng cổ điển), **C3** (tường bìa 3 cột so le 0° + thẻ nổi) và **C4** (nghiêng nhẹ 8°, bóng xám gọn gàng, dải tối bán trong suốt). Chọn tới **48 cuốn sách**, 3 mật độ bìa, sắp xếp theo **Gần đây / Xáo mỗi lần khóa / Ngẫu nhiên cố định**, kèm nút **Xáo lại** chớp phản hồi và đếm `#N`.
+- **Ghép bìa Tủ sách (bản Full)**: Dựng ảnh nhanh hơn, hỗ trợ **5 phong cách** (**C1**, **C3**, **C4**, **Bàn Sách** và **Vòng Tròn**). Chọn tới **48 cuốn sách**, 3 mật độ bìa, sắp xếp theo **Gần đây / Xáo mỗi lần khóa / Ngẫu nhiên cố định**, kèm nút **Xáo lại** chớp phản hồi và đếm `#N`.
 
 <p align="center">
   <img src="docs/screenshots/showcase/lock-currentbook.jpg" width="680" alt="Màn hình khóa Bìa sách đang đọc — Mẫu B1 & B3">
@@ -103,7 +110,7 @@ Tùy chỉnh phông chữ, cỡ chữ, lề, giãn dòng và phím lật trang. 
 3. Chọn **Cập nhật ứng dụng** nếu máy đang chạy dpReader 1.4.2 trở lên với bố cục NVS 256 KiB. Chọn **Nạp toàn phần** khi chuyển từ firmware khác, từ 1.4.1 trở xuống hoặc khi cần cứu máy. Nạp toàn phần xóa bộ nhớ trong và giữ nguyên thẻ microSD.
 4. Kiểm tra phiên bản sau khi máy khởi động lại. Với máy đã dùng bố cục tương thích, có thể cập nhật qua Wi-Fi từ 1.4.3 hoặc dùng gói cập nhật microSD.
 
-[Bộ USB Full](releases/dpReader-metalio47-1.7.3-vn-USB.zip) · [Bộ USB Love Book](releases/love-book/dpReader-metalio47-1.7.3-love-vn-USB.zip) · [Hướng dẫn sao lưu](docs/BACKUP_AND_RESTORE.md)
+[Bộ USB Full](releases/dpReader-metalio47-1.7.4-vn-USB.zip) · [Bộ USB Love Book](releases/love-book/dpReader-metalio47-1.7.4-love-vn-USB.zip) · [Hướng dẫn sao lưu](docs/BACKUP_AND_RESTORE.md)
 
 ## Chép sách và đổi ngôn ngữ
 
@@ -115,6 +122,6 @@ Màn Welcome cho chọn **Tiếng Việt** hoặc **English** khi cài mới. Đ
 
 ## English overview
 
-dpReader is EPUB and TXT reading firmware for the **Metalio E-Ink 4 Plus (4.7-inch, ESP32-S31)**. Version **1.7.3** adds upgraded Cover-collage (C1/C3/C4, 48-book pool, shuffle feedback) and Current-book cover (B1/B3) lock screens, dual water-ripple page turns (22-phase fast & 37-phase smooth), **`dpMetal Dark`** mode with deeper black text contrast, internal SRAM I2C/touch safety, critical-battery safe shutdown, and unified soft-start frontlight wake. Choose **Full** for the cover library or **Love Book** for a simpler file-based reading experience.
+dpReader is EPUB and TXT reading firmware for the **Metalio E-Ink 4 Plus (4.7-inch, ESP32-S31)**. Version **1.7.4** adds the built-in **Vietnamese Telex keyboard**, expands Cover-collage lock screens to **5 styles** (adding **Book Desk** and **Ring** full-bleed multi-cover layouts), adds configurable power-button actions with a **Quick action menu** (Lock / Restart / Power off / Maintenance), and vertically centers rendered book page ink alongside performance optimizations. Choose **Full** for the cover library or **Love Book** for a simpler file-based reading experience.
 
 [Read the full English guide](README.en.md) · [Open Web Flash in English](https://dephia31.github.io/dpReader31/?lang=en)

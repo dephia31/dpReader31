@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "edition": "full",
+  "version": "1.7.3-vn",
+  "project": "Kiikoread_Metalio_S31",
+  "board": "Metalio-EINK4-Plus-S31",
+  "layout": "metalio-s31-dual-5m-v1",
+  "minimum_base_version": "1.4.2",
+  "usb_only": false,
+  "url": "https://dephia31.github.io/dpReader31/releases/dpReader_metalio47_firmware.bin",
+  "flash_page": "https://dephia31.github.io/dpReader31/",
+  "previous_version": "1.7.2-vn",
+  "notes": "1.7.3: Nâng cấp khóa ghép bìa (C1/C3/C4, 48 bìa, xáo trộn ngẫu nhiên) & thêm khóa Bìa đang đọc (B1/B3); thêm sóng nước mượt 37 pha, dpMetal Dark & tăng độ đen chữ; sửa lỗi I2C SRAM, bảo vệ tắt máy khi pin cạn & tối ưu đèn/ngủ sâu.",
+  "usb_parts": {
+    "bootloader.bin": {
+      "size": 20976,
+      "sha256": "838522d7f66617780a2b3ae49613e584011f961062e91076b74271d79c2c8f66",
+      "md5": "75ae013a5ea3852e9c1c109505c31f2f"
+    },
+    "partitions.bin": {
+      "size": 3072,
+      "sha256": "5fb13c31d7bb5501fe7fbe00b34b12adfe1b304be8b3ce87f277efb613281ade",
+      "md5": "94ea2f661d23db44c71445b089ce5279"
+    },
+    "storage-empty.bin": {
+      "size": 5898240,
+      "sha256": "31cf045c8292565b8ef01f3dd61b7ea470f1523609b629a57461bfacd556081e",
+      "md5": "7c67057f8bdeade7d1091e53fe67bff7"
+    }
+  },
+  "clean_image": {
+    "sha256": "87280379147263fb2a37030f9b269daa14bcd0ffd86149aacd9141e8d534577a",
+    "md5": "ecbe7d2e6a17994468a87e42ca66357e"
+  },
+  "size": 4850608,
+  "sha256": "4b1c86024e4813a6b6b26b90c0179dc28c7cb0c32842ec2ac810a6dce6eecb41",
+  "md5": "1705036c9224b1b001eb645592a6ed72",
+  "notes_en": "1.7.3: Upgraded cover-collage lock screen (C1/C3/C4, 48 books, random shuffle) & new Current book cover lock (B1/B3); add smooth 37-phase ripple, dpMetal Dark & deeper text contrast; fix I2C SRAM safety, low-battery safe shutdown & sleep/frontlight wake."
+}
