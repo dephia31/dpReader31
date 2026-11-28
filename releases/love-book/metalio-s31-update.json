@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "edition": "love-book",
-  "version": "1.7.3-love-vn",
+  "version": "1.7.4-love-vn",
   "project": "Kiikoread_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "layout": "metalio-s31-dual-5m-v1",
@@ -9,8 +9,8 @@
   "usb_only": false,
   "url": "https://dephia31.github.io/dpReader31/releases/love-book/dpReader_metalio47_firmware.bin",
   "flash_page": "https://dephia31.github.io/dpReader31/",
-  "previous_version": "1.7.2-love-vn",
-  "notes": "1.7.3: Nâng cấp khóa ghép bìa (C1/C3/C4, 48 bìa, xáo trộn ngẫu nhiên) & thêm khóa Bìa đang đọc (B1/B3); thêm sóng nước mượt 37 pha, dpMetal Dark & tăng độ đen chữ; sửa lỗi I2C SRAM, bảo vệ tắt máy khi pin cạn & tối ưu đèn/ngủ sâu.",
+  "previous_version": "1.7.3-love-vn",
+  "notes": "1.7.4: Thêm bàn phím tiếng Việt kiểu Telex; mở rộng màn khóa ghép bìa lên 5 kiểu gồm Bàn Sách & Vòng Tròn mới; tùy biến nút nguồn (Menu tùy chọn / Bảo trì), tự động căn giữa dọc trang sách & tối ưu hiệu năng.",
   "usb_parts": {
     "bootloader.bin": {
       "size": 20976,
@@ -24,16 +24,16 @@
     },
     "storage-empty.bin": {
       "size": 5898240,
-      "sha256": "38e9aa6bb50f33ddf94457155c71d91274bd741de7c1b5c35d5c95d6a70680be",
-      "md5": "e793c696f38f5bd183f854514481d011"
+      "sha256": "bc01c8f4a3f15d22b1def6c4e477e9e3987d1bbc94f36e19309e6e3dc960835d",
+      "md5": "41f697a18bc8d23506bbd4b79b46bd60"
     }
   },
   "clean_image": {
-    "sha256": "5ec114a52261dc547450afb215843386ad1a2a717d0b93cf73967bf110751e31",
-    "md5": "386d8857f9af97a989bcacef07378201"
+    "sha256": "a7f85ecabc20c74c4fc82747e84cff553ad42881298d5a14350ae4b9284a6b9c",
+    "md5": "71bb8f3a703a22a4f172eef4ed2a1777"
   },
-  "size": 4765056,
-  "sha256": "d825c49dc36d23b9eeceb7c825b02daf9986f89ccd288b06ee615010357ff050",
-  "md5": "fb193b9e05c37cd321096f3fda2e6908",
-  "notes_en": "1.7.3: Upgraded cover-collage lock screen (C1/C3/C4, 48 books, random shuffle) & new Current book cover lock (B1/B3); add smooth 37-phase ripple, dpMetal Dark & deeper text contrast; fix I2C SRAM safety, low-battery safe shutdown & sleep/frontlight wake."
+  "size": 4776496,
+  "sha256": "bfc12a3823e1a87a082bbb29bd56929204447ab7a667f26c5e7c4a8c3a607c7f",
+  "md5": "62c61d7e80f7087ed4d24189c18fd326",
+  "notes_en": "1.7.4: Add Vietnamese Telex keyboard across text fields; expand cover-collage lock screens to 5 styles incl. Book Desk & Ring; add configurable power-button quick menu & Maintenance, auto vertical page centering & performance fixes."
 }
