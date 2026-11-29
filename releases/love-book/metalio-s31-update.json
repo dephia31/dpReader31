@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "edition": "love-book",
-  "version": "1.7.5-love-vn",
+  "version": "1.7.6-love-vn",
   "project": "Kiikoread_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "layout": "metalio-s31-dual-5m-v1",
   "minimum_base_version": "1.4.2",
   "usb_only": false,
   "url": "https://dephia31.github.io/dpReader31/releases/love-book/dpReader_metalio47_firmware.bin",
-  "notes": "1.7.5: Sửa lỗi wake phím khiến không mở khóa 1 lần được sau khi tắt nhấn đúp; ổn định Sleep/Deep Sleep, kiểm tra nguồn EPD trước khi quét, reset zoom khi sang chương & hỗ trợ cụm dấu NFD tiếng Việt trong EPUB.",
+  "notes": "1.7.6: Ảnh khóa ngẫu nhiên từ thư mục SD; phục hồi độ đen sau minh họa EPUB; chú thích và từ điển 40 px, tra StarDict nhanh hơn; xác nhận ba mẫu pin yếu trước khi tắt.",
   "usb_parts": {
     "bootloader.bin": {
       "size": 20976,
-      "sha256": "653370d18f471d38de12c7a041e3ce117e6ba368e0cc9544b6d935f2e4c2cba7",
-      "md5": "a035de193cf02edfc0faa4439224e61c"
+      "sha256": "179840cd6db4804c084db2780f5f492957e0fcdc0b0cb7304eb6779ed48c703c",
+      "md5": "20fa20f2401b8046b07597e06811e67a"
     },
     "partitions.bin": {
       "size": 3072,
@@ -22,18 +22,18 @@
     },
     "storage-empty.bin": {
       "size": 5898240,
-      "sha256": "a571d844f576b734637dd5b006d343e79b3dab4eb557ed939e21daf0eb0926e7",
-      "md5": "f155d6fb146c4f146a3bd89b7faff15b"
+      "sha256": "74cb28d87e69bdeb04d26265ba409b38c98e16ccf6fa4693de184868d3e9a573",
+      "md5": "05f82bcec802a9f62cfe0539917739cf"
     }
   },
-  "size": 4777360,
-  "sha256": "4bb50d82e7f2159e6c19a3f9eab9328814e621eb159c72d951d4a7773e6d01e1",
-  "md5": "8632e15ae605e66ff97bf3b957fa2f0c",
+  "size": 4783968,
+  "sha256": "ffc281713ee6c17114c9764bb2aeb0fc7225216d0d1a2eead0c772f60dbe7286",
+  "md5": "cc8e5a84a1a9a1ee599bc365c8240212",
   "clean_image": {
-    "sha256": "c158a635f65208a79b98c7144431351c275581fd75947eadd98353eab462c1dc",
-    "md5": "20157511075f99314bcb838bcb78f13a"
+    "sha256": "c9c1642292354eda0ae9b04a4b907d229d690828f40eada383153a26e5965fea",
+    "md5": "ce23d3ebecf11bd8e92e570105648bdc"
   },
   "flash_page": "https://dephia31.github.io/dpReader31/",
-  "previous_version": "1.7.4-love-vn",
-  "notes_en": "1.7.5: Fix wake-key bug breaking 1-press unlock after disabling double-press unlock; improve Sleep/Deep Sleep stability, EPD rail readiness checks, chapter zoom reset & NFD Vietnamese EPUB line wrapping."
+  "previous_version": "1.7.5-love-vn",
+  "notes_en": "1.7.6: Random lock-screen images from an SD folder; restore text contrast after EPUB illustrations; 40 px footnotes and dictionary definitions, faster StarDict lookup; confirm three low-battery samples before shutdown."
 }

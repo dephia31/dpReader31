@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://dephia31.github.io/dpReader31/?lang=en"><img src="https://img.shields.io/badge/Web%20Flash-Install%20from%20your%20browser-D52843?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Open Web Flash to install dpReader"></a>
-  <a href="https://github.com/dephia31/dpReader31/releases/tag/v1.7.5-vn"><img src="https://img.shields.io/badge/dpReader-1.7.5-222?style=for-the-badge&amp;logo=github" alt="dpReader 1.7.5"></a>
+  <a href="https://github.com/dephia31/dpReader31/releases/tag/v1.7.6-vn"><img src="https://img.shields.io/badge/dpReader-1.7.6-222?style=for-the-badge&amp;logo=github" alt="dpReader 1.7.6"></a>
 </p>
 
 **Install or update dpReader directly in Chrome or Edge.** Connect your Metalio with a USB-C data cable and open Web Flash. No desktop installer is required.
@@ -13,7 +13,7 @@
 | :---: | :---: | :---: | :---: |
 | Full Home | I Love Book | New Home | Library |
 
-## dpReader 1.7.5
+## dpReader 1.7.6
 
 Firmware for reading EPUB and TXT on the **Metalio E-Ink 4 Plus** (`metalio4.7`, 4.7 inches, ESP32-S31, 16 MB flash).
 
@@ -21,14 +21,14 @@ Firmware for reading EPUB and TXT on the **Metalio E-Ink 4 Plus** (`metalio4.7`,
   <img src="docs/screenshots/showcase/hero.jpg" width="460" alt="dpReader on Metalio E-Ink 4 Plus">
 </p>
 
-[Web Flash in English](https://dephia31.github.io/dpReader31/?lang=en) · [Download firmware 1.7.5](https://github.com/dephia31/dpReader31/releases/tag/v1.7.5-vn)
+[Web Flash in English](https://dephia31.github.io/dpReader31/?lang=en) · [Download firmware 1.7.6](https://github.com/dephia31/dpReader31/releases/tag/v1.7.6-vn)
 
-### What's new in 1.7.5
+### What's new in 1.7.6
 
-- **Fix wake key & single-press unlock bug**: Resolve single-press unlock failing after toggling **Double-press unlock** back off (preserve crisp <30 ms clicks on Light Sleep wake, allow released power-key EXT1 Deep Sleep wake when volume wake is disabled, and toggle directly in Settings).
-- **Power, Battery & Sleep stability**: Add unlocked SD retry backoff, fall back Deep Sleep checkpoint to internal flash when SD is removed while not reading `/sdcard/`, restore frontlight/haptics on rejected Deep Sleep or shutdown, pause `LEDC_TIMER_0` at 0% duty, and prevent low-battery cutoff busy-spins.
-- **Page Turn & Text Rendering fixes**: Verify TPS65185 rails before scans/recovery and check `epd_clear_checked()`, abort timed-out LCD frames safely from task context, reset image zoom across chapters, guard BLE remote panels, fold EPUB NFD Vietnamese clusters cleanly, and fix vertical CJK / transient font OOM caching.
-- **Includes everything from 1.7.4**: Vietnamese Telex keyboard, 5 Cover-Collage lock screens (C1, C3, C4, Book Desk, Ring), customizable power-button quick menu & Maintenance controls, and automatic vertical ink centering.
+- **SD folder lock-screen images** (Full & Love Book): Choose a folder of JPG, JPEG or PNG files. Each lock prefers a different image, skips damaged files and clears the selection when the folder is deleted in File Manager.
+- **Clear text after EPUB illustrations**: Restore contrast on the first text page after an illustration; a failed image decode no longer triggers a white clear on the following page.
+- **Larger footnotes and dictionary definitions**: Increase text to 40 px and speed up plain and gzip StarDict index lookups.
+- **Confirm low battery before shutdown**: Require three fresh voltage samples 15 seconds apart and reduce charger checks while the battery is healthy.
 
 ### 1. Lock Screens: Cover Collage (5 styles, incl. Book Desk & Ring) & Current Book Cover (B1/B3)
 
