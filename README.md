@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://dephia31.github.io/dpReader31/"><img src="https://img.shields.io/badge/Web%20Flash-C%C3%A0i%20ngay%20tr%C3%AAn%20tr%C3%ACnh%20duy%E1%BB%87t-D52843?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Mở Web Flash để cài dpReader"></a>
-  <a href="https://github.com/dephia31/dpReader31/releases/tag/v1.7.5-vn"><img src="https://img.shields.io/badge/dpReader-1.7.5-222?style=for-the-badge&amp;logo=github" alt="dpReader 1.7.5"></a>
+  <a href="https://github.com/dephia31/dpReader31/releases/tag/v1.7.6-vn"><img src="https://img.shields.io/badge/dpReader-1.7.6-222?style=for-the-badge&amp;logo=github" alt="dpReader 1.7.6"></a>
 </p>
 
 **Cài hoặc cập nhật dpReader ngay trên Chrome hoặc Edge.** Kết nối Metalio bằng cáp USB-C có truyền dữ liệu rồi mở Web Flash. Bạn có thể nạp trực tiếp từ trình duyệt.
@@ -13,7 +13,7 @@
 | :---: | :---: | :---: | :---: |
 | Đầy đủ | I Love Book | New Home | Tủ sách |
 
-## dpReader 1.7.5
+## dpReader 1.7.6
 
 Firmware đọc EPUB và TXT dành cho **Metalio E-Ink 4 Plus 4,7 inch** (`metalio4.7`, ESP32-S31, flash 16 MB).
 
@@ -21,14 +21,14 @@ Firmware đọc EPUB và TXT dành cho **Metalio E-Ink 4 Plus 4,7 inch** (`metal
   <img src="docs/screenshots/showcase/hero.jpg" width="460" alt="dpReader trên Metalio E-Ink 4 Plus">
 </p>
 
-[Web Flash](https://dephia31.github.io/dpReader31/) · [Tải firmware 1.7.5](https://github.com/dephia31/dpReader31/releases/tag/v1.7.5-vn)
+[Web Flash](https://dephia31.github.io/dpReader31/) · [Tải firmware 1.7.6](https://github.com/dephia31/dpReader31/releases/tag/v1.7.6-vn)
 
-### Điểm mới trên 1.7.5
+### Điểm mới trên 1.7.6
 
-- **Sửa lỗi wake phím & mở khóa 1 lần**: Khắc phục lỗi sau khi bật **Nhấn đúp mở khóa** rồi tắt đi không thể mở lại bằng 1 lần nhấn (giữ cú bấm đơn nhanh khi thoát Light Sleep, mở khóa 1 lần từ Deep Sleep khi tắt nút âm lượng và gạt trực tiếp tùy chọn trong Cài đặt).
-- **Ổn định Pin / Nguồn / Sleep**: Dãn chu kỳ thử gắn lại thẻ SD khi đã mở khóa lúc rút thẻ, giữ checkpoint Deep Sleep ở `/flash/` khi tháo thẻ, khôi phục đèn nền và rung nếu từ chối Deep Sleep/tắt nguồn, tạm dừng timer LEDC ở 0% sáng và chống lặp sai cảnh báo pin yếu.
-- **Ổn định Lật trang & Raster chữ**: Kiểm tra nguồn TPS65185 trước khi quét, dừng khung LCD an toàn khi timeout, tự reset zoom ảnh khi chuyển chương, lọc phím BLE khi đang mở panel đọc sách, hỗ trợ cụm dấu tiếng Việt NFD trong EPUB và sửa fallback chữ dọc / thiếu PSRAM tạm thời.
-- **Giữ trọn bộ tính năng từ 1.7.4**: Bàn phím gõ tiếng Việt kiểu Telex, 5 kiểu màn hình khóa Ghép bìa Tủ sách (C1, C3, C4, Bàn Sách, Vòng Tròn), tùy biến nút nguồn (Menu tùy chọn / Bảo trì) và tự động căn giữa dọc trang đọc.
+- **Ảnh khóa từ thư mục thẻ SD** (Full & Love Book): Chọn thư mục JPG, JPEG hoặc PNG; mỗi lần khóa ưu tiên đổi ảnh, tự bỏ qua ảnh hỏng và bỏ lựa chọn khi thư mục bị xóa trong Quản lý tệp.
+- **Chữ rõ sau minh họa EPUB**: Phục hồi độ đen của trang chữ đầu tiên sau trang có hình; ảnh giải mã lỗi không làm trang sau bị xóa trắng.
+- **Chú thích & từ điển dễ đọc hơn**: Nội dung tăng lên 40 px; tra chỉ mục StarDict thường và gzip nhanh hơn.
+- **Xác nhận pin yếu trước khi tắt**: Kiểm tra ba mẫu điện áp mới cách nhau 15 giây; giảm lượt kiểm tra IC sạc khi pin còn tốt.
 
 ### 1. Màn hình khóa mới: Ghép bìa Tủ sách (5 kiểu, gồm Bàn Sách & Vòng Tròn) & Bìa sách đang đọc (B1/B3)
 

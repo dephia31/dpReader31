@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "edition": "love-book",
+  "version": "1.7.5-love-vn",
+  "project": "Kiikoread_Metalio_S31",
+  "board": "Metalio-EINK4-Plus-S31",
+  "layout": "metalio-s31-dual-5m-v1",
+  "minimum_base_version": "1.4.2",
+  "usb_only": false,
+  "url": "https://dephia31.github.io/dpReader31/releases/love-book/dpReader_metalio47_firmware.bin",
+  "notes": "1.7.5: Sửa lỗi wake phím khiến không mở khóa 1 lần được sau khi tắt nhấn đúp; ổn định Sleep/Deep Sleep, kiểm tra nguồn EPD trước khi quét, reset zoom khi sang chương & hỗ trợ cụm dấu NFD tiếng Việt trong EPUB.",
+  "usb_parts": {
+    "bootloader.bin": {
+      "size": 20976,
+      "sha256": "653370d18f471d38de12c7a041e3ce117e6ba368e0cc9544b6d935f2e4c2cba7",
+      "md5": "a035de193cf02edfc0faa4439224e61c"
+    },
+    "partitions.bin": {
+      "size": 3072,
+      "sha256": "5fb13c31d7bb5501fe7fbe00b34b12adfe1b304be8b3ce87f277efb613281ade",
+      "md5": "94ea2f661d23db44c71445b089ce5279"
+    },
+    "storage-empty.bin": {
+      "size": 5898240,
+      "sha256": "a571d844f576b734637dd5b006d343e79b3dab4eb557ed939e21daf0eb0926e7",
+      "md5": "f155d6fb146c4f146a3bd89b7faff15b"
+    }
+  },
+  "size": 4777360,
+  "sha256": "4bb50d82e7f2159e6c19a3f9eab9328814e621eb159c72d951d4a7773e6d01e1",
+  "md5": "8632e15ae605e66ff97bf3b957fa2f0c",
+  "clean_image": {
+    "sha256": "c158a635f65208a79b98c7144431351c275581fd75947eadd98353eab462c1dc",
+    "md5": "20157511075f99314bcb838bcb78f13a"
+  },
+  "flash_page": "https://dephia31.github.io/dpReader31/",
+  "previous_version": "1.7.4-love-vn",
+  "notes_en": "1.7.5: Fix wake-key bug breaking 1-press unlock after disabling double-press unlock; improve Sleep/Deep Sleep stability, EPD rail readiness checks, chapter zoom reset & NFD Vietnamese EPUB line wrapping."
+}
