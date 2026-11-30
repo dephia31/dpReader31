@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "edition": "full",
+  "version": "1.7.6-vn",
+  "project": "Kiikoread_Metalio_S31",
+  "board": "Metalio-EINK4-Plus-S31",
+  "layout": "metalio-s31-dual-5m-v1",
+  "minimum_base_version": "1.4.2",
+  "usb_only": false,
+  "url": "https://dephia31.github.io/dpReader31/releases/dpReader_metalio47_firmware.bin",
+  "notes": "1.7.6: Ảnh khóa ngẫu nhiên từ thư mục SD; phục hồi độ đen sau minh họa EPUB; chú thích và từ điển 40 px, tra StarDict nhanh hơn; xác nhận ba mẫu pin yếu trước khi tắt.",
+  "usb_parts": {
+    "bootloader.bin": {
+      "size": 20976,
+      "sha256": "d22d80ea95f3c88b145005d9b0dd72f12e6c1abf923e9a84f1c4d3d105b6a030",
+      "md5": "5c78842536480a813d1db4f0ff7ee806"
+    },
+    "partitions.bin": {
+      "size": 3072,
+      "sha256": "5fb13c31d7bb5501fe7fbe00b34b12adfe1b304be8b3ce87f277efb613281ade",
+      "md5": "94ea2f661d23db44c71445b089ce5279"
+    },
+    "storage-empty.bin": {
+      "size": 5898240,
+      "sha256": "a7f270930a591ed6c020ca24c8c5a4750289bd920351e8759d0b10375f478857",
+      "md5": "e6cdc124352d485b214c4090d81aa291"
+    }
+  },
+  "size": 4874144,
+  "sha256": "2bcdd5657200aa8f14fcfb52fd99e4f4498575b8bff454bdba646b355ccca86f",
+  "md5": "a0eff26c772ef0d0d12a7ba2ebd4689b",
+  "clean_image": {
+    "sha256": "5b67d13e3d4c424da5f1ebbdb1a404dd63bacb1188637d24f2858930f89dc4c9",
+    "md5": "f24545c446b4ac7a8f02085f637701af"
+  },
+  "flash_page": "https://dephia31.github.io/dpReader31/",
+  "previous_version": "1.7.5-vn",
+  "notes_en": "1.7.6: Random lock-screen images from an SD folder; restore text contrast after EPUB illustrations; 40 px footnotes and dictionary definitions, faster StarDict lookup; confirm three low-battery samples before shutdown."
+}
