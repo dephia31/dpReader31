@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://dephia31.github.io/dpReader31/?lang=en"><img src="https://img.shields.io/badge/Web%20Flash-Install%20from%20your%20browser-D52843?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Open Web Flash to install dpReader"></a>
-  <a href="https://github.com/dephia31/dpReader31/releases/tag/v1.7.6-vn"><img src="https://img.shields.io/badge/dpReader-1.7.6-222?style=for-the-badge&amp;logo=github" alt="dpReader 1.7.6"></a>
+  <a href="https://github.com/dephia31/dpReader31/releases/tag/v1.7.7-vn"><img src="https://img.shields.io/badge/dpReader-1.7.7-222?style=for-the-badge&amp;logo=github" alt="dpReader 1.7.7"></a>
 </p>
 
 **Install or update dpReader directly in Chrome or Edge.** Connect your Metalio with a USB-C data cable and open Web Flash. No desktop installer is required.
@@ -13,7 +13,7 @@
 | :---: | :---: | :---: | :---: |
 | Full Home | I Love Book | New Home | Library |
 
-## dpReader 1.7.6
+## dpReader 1.7.7
 
 Firmware for reading EPUB and TXT on the **Metalio E-Ink 4 Plus** (`metalio4.7`, 4.7 inches, ESP32-S31, 16 MB flash).
 
@@ -21,14 +21,13 @@ Firmware for reading EPUB and TXT on the **Metalio E-Ink 4 Plus** (`metalio4.7`,
   <img src="docs/screenshots/showcase/hero.jpg" width="460" alt="dpReader on Metalio E-Ink 4 Plus">
 </p>
 
-[Web Flash in English](https://dephia31.github.io/dpReader31/?lang=en) · [Download firmware 1.7.6](https://github.com/dephia31/dpReader31/releases/tag/v1.7.6-vn)
+[Web Flash in English](https://dephia31.github.io/dpReader31/?lang=en) · [Download firmware 1.7.7](https://github.com/dephia31/dpReader31/releases/tag/v1.7.7-vn)
 
-### What's new in 1.7.6
+### What's new in 1.7.7
 
-- **SD folder lock-screen images** (Full & Love Book): Choose a folder of JPG, JPEG or PNG files. Each lock prefers a different image, skips damaged files and clears the selection when the folder is deleted in File Manager.
-- **Clear text after EPUB illustrations**: Restore contrast on the first text page after an illustration; a failed image decode no longer triggers a white clear on the following page.
-- **Larger footnotes and dictionary definitions**: Increase text to 40 px and speed up plain and gzip StarDict index lookups.
-- **Confirm low battery before shutdown**: Require three fresh voltage samples 15 seconds apart and reduce charger checks while the battery is healthy.
+- **Faster wake from Deep Sleep**: Reduce NVS scans and SD writes, overlap touch settling and show the wake notice with fast DU20. Full opens Home from a saved book list. A full USB installation also updates the bootloader.
+- **Power optimizations while reading and idle**: Use 40 MHz idle DFS and optimize flash, Wi-Fi and touch idle modes. Save reading progress every 12 turns. Deep Sleep and automatic power-off default to on for new installations.
+- **Local test bundles**: `FLASH_FULL_IMAGE` selects the port automatically when a single device is connected.
 
 ### 1. Lock Screens: Cover Collage (5 styles, incl. Book Desk & Ring) & Current Book Cover (B1/B3)
 

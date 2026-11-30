@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "edition": "full",
-  "version": "1.7.6-vn",
+  "version": "1.7.7-vn",
   "project": "Kiikoread_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "layout": "metalio-s31-dual-5m-v1",
   "minimum_base_version": "1.4.2",
   "usb_only": false,
   "url": "https://dephia31.github.io/dpReader31/releases/dpReader_metalio47_firmware.bin",
-  "notes": "1.7.6: Ảnh khóa ngẫu nhiên từ thư mục SD; phục hồi độ đen sau minh họa EPUB; chú thích và từ điển 40 px, tra StarDict nhanh hơn; xác nhận ba mẫu pin yếu trước khi tắt.",
+  "notes": "1.7.7: Tăng tốc thức Deep Sleep (bỏ quét lặp NVS, gối reset cảm ứng, giảm ghi SD, quét nhanh DU20, snapshot Trang chủ [Full]); hạ xung rảnh 40 MHz, Flash DPD, Wi-Fi MAX_MODEM khi rảnh, FT6336U auto-monitor và checkpoint 12 lượt.",
   "usb_parts": {
     "bootloader.bin": {
-      "size": 20976,
-      "sha256": "d22d80ea95f3c88b145005d9b0dd72f12e6c1abf923e9a84f1c4d3d105b6a030",
-      "md5": "5c78842536480a813d1db4f0ff7ee806"
+      "size": 18688,
+      "sha256": "52de2ac3f2f184266aaa62395064f65ddd57949c4fef481f42fe2456468f8ff1",
+      "md5": "95f86fd3f4b23c2dadfb55b886de5a7d"
     },
     "partitions.bin": {
       "size": 3072,
@@ -22,18 +22,18 @@
     },
     "storage-empty.bin": {
       "size": 5898240,
-      "sha256": "a7f270930a591ed6c020ca24c8c5a4750289bd920351e8759d0b10375f478857",
-      "md5": "e6cdc124352d485b214c4090d81aa291"
+      "sha256": "609f24084c846f18345da6a4b50e4d901c6f2b7d76fbf78e7abf5eecc9feff62",
+      "md5": "920f336728bd25acf013a36f77fdf603"
     }
   },
-  "size": 4874144,
-  "sha256": "2bcdd5657200aa8f14fcfb52fd99e4f4498575b8bff454bdba646b355ccca86f",
-  "md5": "a0eff26c772ef0d0d12a7ba2ebd4689b",
+  "size": 4879600,
+  "sha256": "1e645354c5d2e085bd5f1596d1c614be3879946894f6a89af64cd043660de75a",
+  "md5": "e88ede809cf33ab703f2ef7b0d6f5310",
   "clean_image": {
-    "sha256": "5b67d13e3d4c424da5f1ebbdb1a404dd63bacb1188637d24f2858930f89dc4c9",
-    "md5": "f24545c446b4ac7a8f02085f637701af"
+    "sha256": "038bb4aaa6104dc4f5a93c02400513630dee9fcd971593f51446e4520db76946",
+    "md5": "fe26fcfc06d431dcd04096f0e70e00fc"
   },
   "flash_page": "https://dephia31.github.io/dpReader31/",
-  "previous_version": "1.7.5-vn",
-  "notes_en": "1.7.6: Random lock-screen images from an SD folder; restore text contrast after EPUB illustrations; 40 px footnotes and dictionary definitions, faster StarDict lookup; confirm three low-battery samples before shutdown."
+  "previous_version": "1.7.6-vn",
+  "notes_en": "1.7.7: Faster Deep Sleep wake (skip redundant NVS scan, overlap touch reset, fewer SD syncs, fast DU20 notice, Home snapshot [Full]); 40 MHz idle DFS, Flash DPD, idle STA MAX_MODEM, FT6336U auto-monitor and 12-turn checkpoints."
 }
