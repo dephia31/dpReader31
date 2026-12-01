@@ -1,10 +1,12 @@
-## dpReader 1.8.0 · Metalio 4.7 (ESP32-S31) · Full & Love Book
+## dpReader 1.8.1 · Metalio 4.7 (ESP32-S31) · Full & Love Book
 
-- **Tối ưu toàn diện pin, RAM và thời gian chờ/ngủ sâu**: Giảm mức tiêu thụ điện khi đọc, chờ và ngủ sâu, đồng thời tối ưu dung lượng RAM sử dụng để máy hoạt động mượt và bền pin hơn.
-- **Sửa đồng bộ KOSync khi cài lại máy**: Kéo đúng tiến độ đọc mới hơn từ máy chủ sau khi cài lại firmware hoặc đặt lại dữ liệu.
-- **Sửa lỗi Wi-Fi khi kiểm tra cập nhật OTA**: Wi-Fi tự bật đúng cách khi người dùng kiểm tra cập nhật trực tuyến.
-- **(EN) Comprehensive battery, RAM, and sleep optimizations**: Lower power draw during reading, idle wait, and deep sleep alongside tighter RAM usage for smoother operation and longer battery life.
-- **(EN) Fixed KOSync after a fresh install**: Properly pulls newer remote reading progress when re-installing firmware or resetting the device.
-- **(EN) Fixed Wi-Fi auto-enable during OTA checks**: Wi-Fi now automatically turns on as expected when checking for OTA updates.
+- **Chặn lật trùng 800ms khi qua chương (không thêm tác vụ ngầm)**: Ngăn hiện tượng lật nhầm thêm trang trong 800ms đầu sau khi chuyển chương mà không chạy thêm tác vụ nền.
+- **Hỗ trợ KOSync file TXT & sửa nạp font EPUB**: Mở rộng đồng bộ tiến độ KOSync cho sách TXT và khắc phục lỗi nạp trước phông chữ EPUB.
+- **Sao lưu V43 (dpMetal đậm & thư mục bookmark)**: Lưu và khôi phục trọn vẹn chế độ `dpMetal Dark` cùng thư mục bookmark trong bản sao lưu cấu hình V43.
+- **Bảo mật OPDS, khóa nguồn màn hình TPS65185, BLE & thao tác phím**: Cô lập thông tin xác thực OPDS, bảo vệ thứ tự nguồn TPS65185, tăng ổn định kết nối lật trang BLE và hoàn thiện các phím tắt.
+- **(EN) 800ms passive chapter-turn debounce (no background tasks)**: Prevents accidental double page turns during the first 800ms after a chapter transition without spawning extra background tasks.
+- **(EN) TXT KOSync support & EPUB font preloading fix**: Adds KOSync progress sync for TXT books and resolves EPUB font preloading issues.
+- **(EN) Backup V43 (`dpMetal Dark` & bookmark folder)**: Preserves `dpMetal Dark` settings and the bookmark folder in configuration backups (format V43).
+- **(EN) OPDS auth isolation, TPS65185 rail guards, BLE stability & key shortcuts**: Isolates OPDS credentials, guards TPS65185 display power rails, improves Bluetooth page-turner stability, and refines key shortcuts.
 
-Firmware source commit `ae88ef7ee92cfbabf93d0b4eb3a353af6464f6a3`.
+Firmware source commit `3b6f5480da066953b183f813b5d43bb8e6308cce`.
