@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "edition": "love-book",
+  "version": "1.7.8-love-vn",
+  "project": "Kiikoread_Metalio_S31",
+  "board": "Metalio-EINK4-Plus-S31",
+  "layout": "metalio-s31-dual-5m-v1",
+  "minimum_base_version": "1.4.2",
+  "usb_only": false,
+  "url": "https://dephia31.github.io/dpReader31/releases/love-book/dpReader_metalio47_firmware.bin",
+  "notes": "1.7.8: Thêm màn hình khóa ảnh PNG trong suốt ngẫu nhiên từ thư mục; tra từ điển chữ to rõ hơn, tô đậm mục lớn và hiển thị đủ phiên âm; lật trang dpMetal Dark mượt, đỡ nháy hơn; tiết kiệm pin và khóa cảm ứng chính xác hơn.",
+  "usb_parts": {
+    "bootloader.bin": {
+      "size": 18688,
+      "sha256": "55922025c0879d2c76b9691effa264c9619799a6db26ef76ed64e68431cd4c8a",
+      "md5": "580709c76171437593e7dc232a54d408"
+    },
+    "partitions.bin": {
+      "size": 3072,
+      "sha256": "5fb13c31d7bb5501fe7fbe00b34b12adfe1b304be8b3ce87f277efb613281ade",
+      "md5": "94ea2f661d23db44c71445b089ce5279"
+    },
+    "storage-empty.bin": {
+      "size": 5898240,
+      "sha256": "ff6945cc041fa7e61bc25f1b7913b5ac7797992b01882424e20e9a8a174bac39",
+      "md5": "803a47a79db0fecee3df7bcd31e60d2b"
+    }
+  },
+  "size": 3975424,
+  "sha256": "7d9939d691015931a0af72305520f91f1768d671c78236da5b1b995f0ff8d001",
+  "md5": "898d68edf504e3e196e4e8ddbd45c003",
+  "clean_image": {
+    "sha256": "016081db7899a7682c3e815f9f264b4ce3665a2714c09b245b92fb9f4393ef97",
+    "md5": "ad6ad56742f2824ef56a79989c980b31"
+  },
+  "flash_page": "https://dephia31.github.io/dpReader31/",
+  "previous_version": "1.7.7-love-vn",
+  "notes_en": "1.7.8: Add random transparent PNG lock-screen stickers from a folder; clearer dictionary popups with larger text, bold headings and fuller phonetic symbols; smoother dpMetal Dark page turns with less flicker; better battery life and touch lock."
+}
