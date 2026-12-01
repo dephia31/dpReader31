@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "edition": "love-book",
+  "version": "1.7.9-love-vn",
+  "project": "Kiikoread_Metalio_S31",
+  "board": "Metalio-EINK4-Plus-S31",
+  "layout": "metalio-s31-dual-5m-v1",
+  "minimum_base_version": "1.4.2",
+  "usb_only": false,
+  "url": "https://dephia31.github.io/dpReader31/releases/love-book/dpReader_metalio47_firmware.bin",
+  "notes": "1.7.9: Chuyển từ trang có ảnh sang trang chữ mượt hơn, đỡ nháy mà chữ vẫn đậm nét; tối ưu pin khi đọc và lúc chờ; tự tắt nguồn ổn định hơn ngay cả khi không gắn thẻ nhớ.",
+  "usb_parts": {
+    "bootloader.bin": {
+      "size": 18688,
+      "sha256": "55922025c0879d2c76b9691effa264c9619799a6db26ef76ed64e68431cd4c8a",
+      "md5": "580709c76171437593e7dc232a54d408"
+    },
+    "partitions.bin": {
+      "size": 3072,
+      "sha256": "5fb13c31d7bb5501fe7fbe00b34b12adfe1b304be8b3ce87f277efb613281ade",
+      "md5": "94ea2f661d23db44c71445b089ce5279"
+    },
+    "storage-empty.bin": {
+      "size": 5898240,
+      "sha256": "ae5b000982a87235839d3684485144d5146225ec39d467507c5426c72e8bfb7c",
+      "md5": "dcc0a90338d21efdbdb496420eeac758"
+    }
+  },
+  "size": 3975856,
+  "sha256": "ac0f385603eece8c41b20ba92dbe00203fb789b0068eb3cf1ab00d2d1411ed8d",
+  "md5": "be7701863f426e9e529710f4b548dfd2",
+  "clean_image": {
+    "sha256": "beda69c61348a181d667655c83e2bc34dccc64898c4554aaca15910feedcb2cd",
+    "md5": "595f01d10a456ede61bc7d8f83b1164a"
+  },
+  "flash_page": "https://dephia31.github.io/dpReader31/",
+  "previous_version": "1.7.8-love-vn",
+  "notes_en": "1.7.9: Smoother transitions from illustrated pages to text pages with much less flicker while keeping text crisp and dark; improved reading and standby battery life; more reliable auto power-off even without an SD card."
+}
