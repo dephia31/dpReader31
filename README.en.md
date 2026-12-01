@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://dephia31.github.io/dpReader31/?lang=en"><img src="https://img.shields.io/badge/Web%20Flash-Install%20from%20your%20browser-D52843?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Open Web Flash to install dpReader"></a>
-  <a href="https://github.com/dephia31/dpReader31/releases/tag/v1.7.7-vn"><img src="https://img.shields.io/badge/dpReader-1.7.7-222?style=for-the-badge&amp;logo=github" alt="dpReader 1.7.7"></a>
+  <a href="https://github.com/dephia31/dpReader31/releases/tag/v1.7.8-vn"><img src="https://img.shields.io/badge/dpReader-1.7.8-222?style=for-the-badge&amp;logo=github" alt="dpReader 1.7.8"></a>
 </p>
 
 **Install or update dpReader directly in Chrome or Edge.** Connect your Metalio with a USB-C data cable and open Web Flash. No desktop installer is required.
@@ -13,7 +13,7 @@
 | :---: | :---: | :---: | :---: |
 | Full Home | I Love Book | New Home | Library |
 
-## dpReader 1.7.7
+## dpReader 1.7.8
 
 Firmware for reading EPUB and TXT on the **Metalio E-Ink 4 Plus** (`metalio4.7`, 4.7 inches, ESP32-S31, 16 MB flash).
 
@@ -21,13 +21,14 @@ Firmware for reading EPUB and TXT on the **Metalio E-Ink 4 Plus** (`metalio4.7`,
   <img src="docs/screenshots/showcase/hero.jpg" width="460" alt="dpReader on Metalio E-Ink 4 Plus">
 </p>
 
-[Web Flash in English](https://dephia31.github.io/dpReader31/?lang=en) · [Download firmware 1.7.7](https://github.com/dephia31/dpReader31/releases/tag/v1.7.7-vn)
+[Web Flash in English](https://dephia31.github.io/dpReader31/?lang=en) · [Download firmware 1.7.8](https://github.com/dephia31/dpReader31/releases/tag/v1.7.8-vn)
 
-### What's new in 1.7.7
+### What's new in 1.7.8
 
-- **Faster wake from Deep Sleep**: Reduce NVS scans and SD writes, overlap touch settling and show the wake notice with fast DU20. Full opens Home from a saved book list. A full USB installation also updates the bootloader.
-- **Power optimizations while reading and idle**: Use 40 MHz idle DFS and optimize flash, Wi-Fi and touch idle modes. Save reading progress every 12 turns. Deep Sleep and automatic power-off default to on for new installations.
-- **Local test bundles**: `FLASH_FULL_IMAGE` selects the port automatically when a single device is connected.
+- **Random transparent PNG lock-screen stickers**: Pick a folder of transparent PNG images on your SD card to rotate lock-screen artwork while keeping your current reading page visible behind it.
+- **Clearer, easier-to-read dictionary popups**: Larger definition text, bold section headings, fuller phonetic and dictionary symbols, cleaner layout without overflow, and more reliable lookups.
+- **Smoother dpMetal Dark page turns**: Reduced end-of-turn flicker and quicker touch response.
+- **Better battery life and everyday reliability**: New installations default to auto power-off after 2 hours on the lock screen; Touch Lock ignores accidental screen taps more reliably; smoother reading, cover viewing, online font downloads, and clock sync.
 
 ### 1. Lock Screens: Cover Collage (5 styles, incl. Book Desk & Ring) & Current Book Cover (B1/B3)
 
@@ -109,7 +110,7 @@ Adjust fonts, text size, margins, line spacing and page-turn buttons. **Reading 
 3. Choose **Application update** for dpReader 1.4.2 or later with the compatible 256 KiB NVS layout. Choose **Full install** when switching from other firmware, upgrading from 1.4.1 or earlier, or recovering a device. Full installation erases internal storage and preserves the microSD card.
 4. Check the firmware version after restart. Devices with a compatible layout can update over Wi-Fi from 1.4.3 or use the microSD update package.
 
-[Full USB bundle](releases/dpReader-metalio47-1.7.4-vn-USB.zip) · [Love Book USB bundle](releases/love-book/dpReader-metalio47-1.7.4-love-vn-USB.zip) · [Backup guide in Vietnamese](docs/BACKUP_AND_RESTORE.md)
+[Full USB bundle](releases/dpReader-metalio47-1.7.8-vn-USB.zip) · [Love Book USB bundle](releases/love-book/dpReader-metalio47-1.7.8-love-vn-USB.zip) · [Backup guide in Vietnamese](docs/BACKUP_AND_RESTORE.md)
 
 ## Transfer books and change language
 

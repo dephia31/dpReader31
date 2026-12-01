@@ -1,10 +1,12 @@
-## dpReader 1.7.7 · Metalio 4.7 (ESP32-S31) · Full & Love Book
+## dpReader 1.7.8 · Metalio 4.7 (ESP32-S31) · Full & Love Book
 
-- Rút ngắn thời gian thức dậy từ Deep Sleep bằng cách bỏ lượt quét NVS và ghi `session` lên thẻ SD dư thừa, đồng thời chờ cảm ứng ổn định trong lúc khởi tạo bo. Thông báo “Đang thức…” dùng quét nhanh DU20. Bản Full dùng danh sách sách đã lưu để mở Trang chủ và cập nhật danh sách khi Trang chủ rảnh. Bộ cài toàn phần qua USB còn cập nhật bootloader để giảm kiểm tra khi thức dậy.
-- Giảm công việc khi đọc và chờ. S31 hạ xung khi rảnh xuống 40 MHz, dùng Flash Deep Power-Down trong Light Sleep, bật chế độ tự giám sát của FT6336U và dùng `WIFI_PS_MAX_MODEM` khi Wi-Fi STA rảnh. Trình đọc lưu tiến độ định kỳ sau 12 lượt lật và giãn thời gian thử lại khi gặp lỗi thẻ SD. Máy cài mới bật mặc định Deep Sleep và tự tắt nguồn.
-- Trong gói thử cục bộ, `FLASH_FULL_IMAGE` tự chọn cổng USB khi chỉ kết nối một thiết bị.
-- (EN) Shorten Deep Sleep wake by skipping redundant NVS scans and SD session writes and overlapping touch settling with board initialization. The wake notice uses fast DU20. Full opens Home from a saved book list and refreshes it when Home is idle. A full USB installation also updates the bootloader to reduce wake checks.
-- (EN) Reduce work while reading and idle with 40 MHz idle DFS, flash Deep Power-Down in Light Sleep, FT6336U auto-monitor and `WIFI_PS_MAX_MODEM` when STA is idle. Save reading progress every 12 page turns and back off after SD errors. Deep Sleep and automatic power-off default to on for new installations.
-- (EN) In local test bundles, `FLASH_FULL_IMAGE` selects the USB port automatically when a single device is connected.
+- **Màn hình khóa ảnh trong suốt ngẫu nhiên**: Chọn một thư mục chứa ảnh PNG trong suốt trên thẻ nhớ để máy tự đổi hình trang trí mỗi lần khóa màn hình, vẫn giữ nguyên trang sách đang đọc phía sau.
+- **Tra từ điển rõ ràng, dễ đọc hơn**: Tăng cỡ chữ nội dung, tô đậm và làm nổi bật các mục lớn; hiển thị đầy đủ hơn các ký tự phiên âm và ký hiệu từ điển; căn lề gọn gàng không tràn màn hình và tìm từ chính xác hơn.
+- **Lật trang mượt hơn ở chế độ dpMetal Dark**: Giảm cảm giác nháy chữ khi lật trang và phản hồi chạm nhanh hơn.
+- **Tiết kiệm pin và ổn định hơn**: Máy cài mới mặc định tự tắt nguồn sau 2 giờ khóa màn hình; khi khóa cảm ứng sẽ tránh chạm nhầm tốt hơn (vẫn kéo từ mép trên để mở Bảng điều khiển nhanh); lật sách, xem ảnh bìa, tải phông chữ và đồng bộ giờ ổn định hơn.
+- **(EN) Random transparent PNG lock-screen stickers**: Pick a folder of transparent PNG images on your SD card to automatically rotate lock-screen artwork while keeping your current reading page visible behind it.
+- **(EN) Clearer, easier-to-read dictionary popups**: Larger definition text, bold and larger section headings, fuller phonetic and dictionary symbols, cleaner page layout without overflow, and more reliable word lookups.
+- **(EN) Smoother dpMetal Dark page turns**: Reduced end-of-turn flicker and quicker touch response.
+- **(EN) Better battery life and everyday reliability**: New installations default to auto power-off after 2 hours on the lock screen; Touch Lock ignores accidental screen taps more reliably (top-edge swipe still opens Quick Settings); smoother book reading, cover viewing, online font downloads, and clock sync.
 
-Firmware source commit `c644e854bf0eabd716845a643bc58645103f67ce`.
+Firmware source commit `bc609b42a26079b49a8a4ad4ca37c079119ad357`.
