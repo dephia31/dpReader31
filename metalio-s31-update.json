@@ -1,14 +1,14 @@
 {
   "schema": 1,
   "edition": "full",
-  "version": "1.7.8-vn",
+  "version": "1.7.9-vn",
   "project": "Kiikoread_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "layout": "metalio-s31-dual-5m-v1",
   "minimum_base_version": "1.4.2",
   "usb_only": false,
   "url": "https://dephia31.github.io/dpReader31/releases/dpReader_metalio47_firmware.bin",
-  "notes": "1.7.8: Thêm màn hình khóa ảnh PNG trong suốt ngẫu nhiên từ thư mục; tra từ điển chữ to rõ hơn, tô đậm mục lớn và hiển thị đủ phiên âm; lật trang dpMetal Dark mượt, đỡ nháy hơn; tiết kiệm pin và khóa cảm ứng chính xác hơn.",
+  "notes": "1.7.9: Chuyển từ trang có ảnh sang trang chữ mượt hơn, đỡ nháy mà chữ vẫn đậm nét; tối ưu pin khi đọc và lúc chờ; tự tắt nguồn ổn định hơn ngay cả khi không gắn thẻ nhớ.",
   "usb_parts": {
     "bootloader.bin": {
       "size": 18688,
@@ -22,18 +22,18 @@
     },
     "storage-empty.bin": {
       "size": 5898240,
-      "sha256": "cca9aaed853653f160fd3ec37c2797f56fb76f4e84ae4fb5f8b01a4598e93e49",
-      "md5": "a8da958b7b55b9d0a5f48214da49d9c6"
+      "sha256": "56e53e922a24aa8e9913bee93c35b9fa3d2f6e902de96f60996d62b369e0fe21",
+      "md5": "7a79d3a41956d0442133f5b8c0daeb38"
     }
   },
-  "size": 4046176,
-  "sha256": "82bc4affb1a00bff5df5ffd3aa6464ca2a3c9dfbbb5d3dce5ac3ec725ff0deb1",
-  "md5": "fc8eb7ab58fb084f5f5f6eaac7720a81",
+  "size": 4046624,
+  "sha256": "443e6c461fc552f52d432dd1e03c28d8944b39db7e49b5e17f530f8074d22105",
+  "md5": "ac10ce17576c5ea6511fed3e687f04f0",
   "clean_image": {
-    "sha256": "12fb86f4601b153e948c9da3dfeb9fedf7269738f47441c36200a7610e2953ac",
-    "md5": "460dc4eca4222e8b313d17b0b3717e51"
+    "sha256": "bcee7c2f5eba8ce370ecc51934dab6fa5e0b55a39d7b2e43bd33d19fc1a75363",
+    "md5": "194f526309926a98e4a5e95501af77b0"
   },
   "flash_page": "https://dephia31.github.io/dpReader31/",
-  "previous_version": "1.7.7-vn",
-  "notes_en": "1.7.8: Add random transparent PNG lock-screen stickers from a folder; clearer dictionary popups with larger text, bold headings and fuller phonetic symbols; smoother dpMetal Dark page turns with less flicker; better battery life and touch lock."
+  "previous_version": "1.7.8-vn",
+  "notes_en": "1.7.9: Smoother transitions from illustrated pages to text pages with much less flicker while keeping text crisp and dark; improved reading and standby battery life; more reliable auto power-off even without an SD card."
 }
