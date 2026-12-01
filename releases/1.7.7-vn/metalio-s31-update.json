@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "edition": "full",
+  "version": "1.7.7-vn",
+  "project": "Kiikoread_Metalio_S31",
+  "board": "Metalio-EINK4-Plus-S31",
+  "layout": "metalio-s31-dual-5m-v1",
+  "minimum_base_version": "1.4.2",
+  "usb_only": false,
+  "url": "https://dephia31.github.io/dpReader31/releases/dpReader_metalio47_firmware.bin",
+  "notes": "1.7.7: Tăng tốc thức Deep Sleep (bỏ quét lặp NVS, gối reset cảm ứng, giảm ghi SD, quét nhanh DU20, snapshot Trang chủ [Full]); hạ xung rảnh 40 MHz, Flash DPD, Wi-Fi MAX_MODEM khi rảnh, FT6336U auto-monitor và checkpoint 12 lượt.",
+  "usb_parts": {
+    "bootloader.bin": {
+      "size": 18688,
+      "sha256": "52de2ac3f2f184266aaa62395064f65ddd57949c4fef481f42fe2456468f8ff1",
+      "md5": "95f86fd3f4b23c2dadfb55b886de5a7d"
+    },
+    "partitions.bin": {
+      "size": 3072,
+      "sha256": "5fb13c31d7bb5501fe7fbe00b34b12adfe1b304be8b3ce87f277efb613281ade",
+      "md5": "94ea2f661d23db44c71445b089ce5279"
+    },
+    "storage-empty.bin": {
+      "size": 5898240,
+      "sha256": "609f24084c846f18345da6a4b50e4d901c6f2b7d76fbf78e7abf5eecc9feff62",
+      "md5": "920f336728bd25acf013a36f77fdf603"
+    }
+  },
+  "size": 4879600,
+  "sha256": "1e645354c5d2e085bd5f1596d1c614be3879946894f6a89af64cd043660de75a",
+  "md5": "e88ede809cf33ab703f2ef7b0d6f5310",
+  "clean_image": {
+    "sha256": "038bb4aaa6104dc4f5a93c02400513630dee9fcd971593f51446e4520db76946",
+    "md5": "fe26fcfc06d431dcd04096f0e70e00fc"
+  },
+  "flash_page": "https://dephia31.github.io/dpReader31/",
+  "previous_version": "1.7.6-vn",
+  "notes_en": "1.7.7: Faster Deep Sleep wake (skip redundant NVS scan, overlap touch reset, fewer SD syncs, fast DU20 notice, Home snapshot [Full]); 40 MHz idle DFS, Flash DPD, idle STA MAX_MODEM, FT6336U auto-monitor and 12-turn checkpoints."
+}
