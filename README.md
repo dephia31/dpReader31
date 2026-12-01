@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://dephia31.github.io/dpReader31/"><img src="https://img.shields.io/badge/Web%20Flash-C%C3%A0i%20ngay%20tr%C3%AAn%20tr%C3%ACnh%20duy%E1%BB%87t-D52843?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Mở Web Flash để cài dpReader"></a>
-  <a href="https://github.com/dephia31/dpReader31/releases/tag/v1.8.0-vn"><img src="https://img.shields.io/badge/dpReader-1.8.0-222?style=for-the-badge&amp;logo=github" alt="dpReader 1.8.0"></a>
+  <a href="https://github.com/dephia31/dpReader31/releases/tag/v1.8.1-vn"><img src="https://img.shields.io/badge/dpReader-1.8.1-222?style=for-the-badge&amp;logo=github" alt="dpReader 1.8.1"></a>
 </p>
 
 **Cài hoặc cập nhật dpReader ngay trên Chrome hoặc Edge.** Kết nối Metalio bằng cáp USB-C có truyền dữ liệu rồi mở Web Flash. Bạn có thể nạp trực tiếp từ trình duyệt.
@@ -13,7 +13,7 @@
 | :---: | :---: | :---: | :---: |
 | Đầy đủ | I Love Book | New Home | Tủ sách |
 
-## dpReader 1.8.0
+## dpReader 1.8.1
 
 Firmware đọc EPUB và TXT dành cho **Metalio E-Ink 4 Plus 4,7 inch** (`metalio4.7`, ESP32-S31, flash 16 MB).
 
@@ -21,13 +21,13 @@ Firmware đọc EPUB và TXT dành cho **Metalio E-Ink 4 Plus 4,7 inch** (`metal
   <img src="docs/screenshots/showcase/hero.jpg" width="460" alt="dpReader trên Metalio E-Ink 4 Plus">
 </p>
 
-[Web Flash](https://dephia31.github.io/dpReader31/) · [Tải firmware 1.8.0](https://github.com/dephia31/dpReader31/releases/tag/v1.8.0-vn)
+[Web Flash](https://dephia31.github.io/dpReader31/) · [Tải firmware 1.8.1](https://github.com/dephia31/dpReader31/releases/tag/v1.8.1-vn)
 
-### Điểm mới trên 1.8.0
+### Điểm mới trên 1.8.1
 
-- **Tối ưu toàn diện pin, RAM và thời gian chờ/ngủ sâu**: Giảm mức tiêu thụ điện khi đọc, chờ và ngủ sâu, đồng thời tối ưu dung lượng RAM sử dụng để máy hoạt động mượt và bền pin hơn.
-- **Sửa đồng bộ KOSync khi cài lại máy**: Kéo đúng tiến độ đọc mới hơn từ máy chủ sau khi cài lại firmware hoặc đặt lại dữ liệu.
-- **Sửa lỗi Wi-Fi khi kiểm tra cập nhật OTA**: Wi-Fi tự bật đúng cách khi người dùng kiểm tra cập nhật trực tuyến.
+- **Chặn lật trùng 800ms khi qua chương (không thêm tác vụ ngầm)**: Ngăn lật nhầm trang ngay sau khi chuyển chương mà không tốn thêm tác vụ nền.
+- **Hỗ trợ KOSync file TXT & sửa nạp font EPUB**: Hỗ trợ đồng bộ tiến độ đọc cho sách TXT và sửa lỗi nạp trước phông chữ EPUB.
+- **Sao lưu V43, bảo mật OPDS, TPS65185, BLE & thao tác phím**: Lưu `dpMetal Dark` cùng thư mục bookmark trong bản sao lưu V43; cô lập xác thực OPDS, bảo vệ nguồn màn hình TPS65185, ổn định BLE và cải thiện phím tắt.
 
 ### 1. Màn hình khóa mới: Ghép bìa Tủ sách (5 kiểu, gồm Bàn Sách & Vòng Tròn) & Bìa sách đang đọc (B1/B3)
 
@@ -109,7 +109,7 @@ Tùy chỉnh phông chữ, cỡ chữ, lề, giãn dòng và phím lật trang. 
 3. Chọn **Cập nhật ứng dụng** nếu máy đang chạy dpReader 1.4.2 trở lên với bố cục NVS 256 KiB. Chọn **Nạp toàn phần** khi chuyển từ firmware khác, từ 1.4.1 trở xuống hoặc khi cần cứu máy. Nạp toàn phần xóa bộ nhớ trong và giữ nguyên thẻ microSD.
 4. Kiểm tra phiên bản sau khi máy khởi động lại. Với máy đã dùng bố cục tương thích, có thể cập nhật qua Wi-Fi từ 1.4.3 hoặc dùng gói cập nhật microSD.
 
-[Bộ USB Full](releases/dpReader-metalio47-1.8.0-vn-USB.zip) · [Bộ USB Love Book](releases/love-book/dpReader-metalio47-1.8.0-love-vn-USB.zip) · [Hướng dẫn sao lưu](docs/BACKUP_AND_RESTORE.md)
+[Bộ USB Full](releases/dpReader-metalio47-1.8.1-vn-USB.zip) · [Bộ USB Love Book](releases/love-book/dpReader-metalio47-1.8.1-love-vn-USB.zip) · [Hướng dẫn sao lưu](docs/BACKUP_AND_RESTORE.md)
 
 ## Chép sách và đổi ngôn ngữ
 
