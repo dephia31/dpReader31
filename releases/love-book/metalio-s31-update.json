@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "edition": "love-book",
-  "version": "1.8.2-love-vn",
+  "version": "1.8.3-love-vn",
   "project": "Kiikoread_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "layout": "metalio-s31-dual-5m-v1",
   "minimum_base_version": "1.4.2",
   "usb_only": false,
   "url": "https://dephia31.github.io/dpReader31/releases/love-book/dpReader_metalio47_firmware.bin",
-  "notes": "Tối ưu pin khi đọc sách và khi khóa máy, tự nghỉ sâu hơn lúc dừng đọc trang.\nTự ngắt cổng USB lúc chạy pin để giảm hao pin chờ.\nCải thiện độ mượt và độ ổn định màn hình khi lật trang.",
+  "notes": "Thêm Trợ lý AI hỗ trợ giải nghĩa, tóm tắt sách và hỏi đáp trực tiếp khi đọc, gắn sẵn vào nút AI và Menu thao tác nhanh.\nTối ưu mạnh tốc độ mở sách, đóng sách và chuyển chương mượt hơn.\nCải thiện phím bấm Tủ sách, hướng dẫn lấy API key trên máy và độ ổn định lưu tiến độ.",
   "usb_parts": {
     "bootloader.bin": {
       "size": 18688,
-      "sha256": "79acb4e0084f1d9193d4369fb0dcf9b710e65f2830965a59fa81f29bda8a9903",
-      "md5": "2b0956f43d656f28f3727fbd9ee8c60e"
+      "sha256": "048fd1bc36082c2c79e1ff6c29df76b7146825998b1f73a7c68dba3852d6f516",
+      "md5": "83589cc6f7133d71a5670263a8792f0a"
     },
     "partitions.bin": {
       "size": 3072,
@@ -22,18 +22,18 @@
     },
     "storage-empty.bin": {
       "size": 5898240,
-      "sha256": "6b66a875f6f1c29d748e1e46b2508b0afecf58757dafc6b1c93d52fccd2765e6",
-      "md5": "aca5261df4a30afb02f2c869e2a4fb87"
+      "sha256": "f80b55d6a3f146c9a0f40b52f14799fad21bd3b1e90200b58134d0bbe64416e1",
+      "md5": "79868d8bc2a256f52fd72ca1d10a1e99"
     }
   },
-  "size": 3931312,
-  "sha256": "25e90cc001a6f74628e858fa89263308623c9292b8a566c4a4b814ca115d461f",
-  "md5": "98f1adc728ecf6cbfacc056efb1690fd",
+  "size": 3978160,
+  "sha256": "70f4a9c435ee85bdb29ae02b3620425276ee14f17674b962f322297caf6e6c1d",
+  "md5": "9b9c56e25a1e03145233c38ad517bdd0",
   "clean_image": {
-    "sha256": "784e5db5df9195364098b8b1e34a1a6c97f462a2a19cd6b5813aed885c6b54e9",
-    "md5": "6bebf988da6c36297d681022ff0a04e9"
+    "sha256": "053483526c5a3ccb16e33870cc420b6fcb098a429462553d1e2ba1e3e085d99f",
+    "md5": "9b68a948bd744adf842d7648801399d0"
   },
   "flash_page": "https://dephia31.github.io/dpReader31/",
-  "previous_version": "1.8.1-love-vn",
-  "notes_en": "Improved reading and standby battery life with deeper automatic power saving.\nPowers down unused USB hardware on battery to reduce idle drain.\nSmoother and more reliable page turns after waking from idle."
+  "previous_version": "1.8.2-love-vn",
+  "notes_en": "Added AI Reading Assistant for in-book explanations, story recaps, and Q&A, mapped by default to the AI button and Quick Actions.\nFaster book opening, book closing, and chapter transitions.\nMore responsive Bookshelf buttons, on-device API key guide, and improved progress reliability."
 }
