@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "edition": "full",
+  "version": "1.8.1-vn",
+  "project": "Kiikoread_Metalio_S31",
+  "board": "Metalio-EINK4-Plus-S31",
+  "layout": "metalio-s31-dual-5m-v1",
+  "minimum_base_version": "1.4.2",
+  "usb_only": false,
+  "url": "https://dephia31.github.io/dpReader31/releases/dpReader_metalio47_firmware.bin",
+  "notes": "1.8.1: Chặn lật trùng 800ms khi qua chương (không thêm tác vụ ngầm); hỗ trợ KOSync file TXT, nạp font EPUB, sao lưu V43 (dpMetal đậm & thư mục bookmark); vá bảo mật OPDS, khóa nguồn màn hình TPS65185, ổn định BLE và thao tác phím.",
+  "usb_parts": {
+    "bootloader.bin": {
+      "size": 18688,
+      "sha256": "08ac83701b7d6cb6c45ddf24daae90b61084367d945667e986b4a132aab68767",
+      "md5": "c6fe9371ece0f6023907b499512b3e98"
+    },
+    "partitions.bin": {
+      "size": 3072,
+      "sha256": "5fb13c31d7bb5501fe7fbe00b34b12adfe1b304be8b3ce87f277efb613281ade",
+      "md5": "94ea2f661d23db44c71445b089ce5279"
+    },
+    "storage-empty.bin": {
+      "size": 5898240,
+      "sha256": "ec423311bf2e9d57580ebc93e9a108621e68f63bc20606622534250c82466cfb",
+      "md5": "9510f42f5de01724078f88cf4b38a10c"
+    }
+  },
+  "size": 3997456,
+  "sha256": "3201452a5bacc844b3584e4183176e2a752640f16fd3fab8a91b3b38f9442361",
+  "md5": "8341836d0de76e9ca75d0766521f5f8c",
+  "clean_image": {
+    "sha256": "0b694d8d62c27f53e5a2fbb3a32b1fe66723ebd30fd6172b35cb0140bcc14c71",
+    "md5": "c73f2488c8dd6b03ea4682d2c49eb69c"
+  },
+  "flash_page": "https://dephia31.github.io/dpReader31/",
+  "previous_version": "1.8.0-vn",
+  "notes_en": "1.8.1: 800ms passive chapter-turn debounce (no background tasks); added TXT KOSync, fixed EPUB font preloading, backup V43 (dpMetal dark & bookmark folder), OPDS auth isolation, TPS65185 rail guards, BLE stability, and key shortcuts."
+}

@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://dephia31.github.io/dpReader31/?lang=en"><img src="https://img.shields.io/badge/Web%20Flash-Install%20from%20your%20browser-D52843?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Open Web Flash to install dpReader"></a>
-  <a href="https://github.com/dephia31/dpReader31/releases/tag/v1.8.1-vn"><img src="https://img.shields.io/badge/dpReader-1.8.1-222?style=for-the-badge&amp;logo=github" alt="dpReader 1.8.1"></a>
+  <a href="https://github.com/dephia31/dpReader31/releases/tag/v1.8.2-vn"><img src="https://img.shields.io/badge/dpReader-1.8.2-222?style=for-the-badge&amp;logo=github" alt="dpReader 1.8.2"></a>
 </p>
 
 **Install or update dpReader directly in Chrome or Edge.** Connect your Metalio with a USB-C data cable and open Web Flash. No desktop installer is required.
@@ -13,7 +13,7 @@
 | :---: | :---: | :---: | :---: |
 | Full Home | I Love Book | New Home | Library |
 
-## dpReader 1.8.1
+## dpReader 1.8.2
 
 Firmware for reading EPUB and TXT on the **Metalio E-Ink 4 Plus** (`metalio4.7`, 4.7 inches, ESP32-S31, 16 MB flash).
 
@@ -21,13 +21,13 @@ Firmware for reading EPUB and TXT on the **Metalio E-Ink 4 Plus** (`metalio4.7`,
   <img src="docs/screenshots/showcase/hero.jpg" width="460" alt="dpReader on Metalio E-Ink 4 Plus">
 </p>
 
-[Web Flash in English](https://dephia31.github.io/dpReader31/?lang=en) · [Download firmware 1.8.1](https://github.com/dephia31/dpReader31/releases/tag/v1.8.1-vn)
+[Web Flash in English](https://dephia31.github.io/dpReader31/?lang=en) · [Download firmware 1.8.2](https://github.com/dephia31/dpReader31/releases/tag/v1.8.2-vn)
 
-### What's new in 1.8.1
+### What's new in 1.8.2
 
-- **800ms passive chapter-turn debounce (no background tasks)**: Prevents accidental double page turns right after a chapter transition without adding background tasks.
-- **TXT KOSync & EPUB font preloading fix**: Adds KOSync progress sync for TXT books and fixes EPUB font preloading.
-- **Backup V43, OPDS auth isolation, TPS65185, BLE & key shortcuts**: Saves `dpMetal Dark` and the bookmark folder in V43 backups; isolates OPDS credentials, guards TPS65185 display rails, improves BLE stability, and refines key shortcuts.
+- **Improved reading and standby battery life**: Automatically enters deeper power saving when pausing on a page.
+- **Lower idle battery drain**: Powers down unused USB hardware on battery power to reduce standby drain.
+- **Smoother and more reliable page turns**: Improves screen consistency when turning pages after waking from idle.
 
 ### 1. Lock Screens: Cover Collage (5 styles, incl. Book Desk & Ring) & Current Book Cover (B1/B3)
 
@@ -109,7 +109,7 @@ Adjust fonts, text size, margins, line spacing and page-turn buttons. **Reading 
 3. Choose **Application update** for dpReader 1.4.2 or later with the compatible 256 KiB NVS layout. Choose **Full install** when switching from other firmware, upgrading from 1.4.1 or earlier, or recovering a device. Full installation erases internal storage and preserves the microSD card.
 4. Check the firmware version after restart. Devices with a compatible layout can update over Wi-Fi from 1.4.3 or use the microSD update package.
 
-[Full USB bundle](releases/dpReader-metalio47-1.8.1-vn-USB.zip) · [Love Book USB bundle](releases/love-book/dpReader-metalio47-1.8.1-love-vn-USB.zip) · [Backup guide in Vietnamese](docs/BACKUP_AND_RESTORE.md)
+[Full USB bundle](releases/dpReader-metalio47-1.8.2-vn-USB.zip) · [Love Book USB bundle](releases/love-book/dpReader-metalio47-1.8.2-love-vn-USB.zip) · [Backup guide in Vietnamese](docs/BACKUP_AND_RESTORE.md)
 
 ## Transfer books and change language
 
