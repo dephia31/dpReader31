@@ -2,6 +2,41 @@
   "schema": 1,
   "releases": [
     {
+      "version": "1.8.1-love-vn",
+      "source_commit": "2ab35fe0ed4283ae42cf2d1c68b1d9857d31c020",
+      "path": "releases/love-book/1.8.1-love-vn",
+      "files": {
+        "dpReader_metalio47_firmware.bin": {
+          "size": 3927904,
+          "sha256": "bb919817e2dfc60406753a06aeeb81523cdc58a850aae71b4d944979f2d8e437"
+        },
+        "bootloader.bin": {
+          "size": 18688,
+          "sha256": "79acb4e0084f1d9193d4369fb0dcf9b710e65f2830965a59fa81f29bda8a9903"
+        },
+        "partitions.bin": {
+          "size": 3072,
+          "sha256": "5fb13c31d7bb5501fe7fbe00b34b12adfe1b304be8b3ce87f277efb613281ade"
+        },
+        "storage-empty.bin": {
+          "size": 5898240,
+          "sha256": "bf489fa9a88c86427b624bb4d95276b94353c471fb8b2c20bbf28b0a9f9010a5"
+        },
+        "dpReader-metalio47-1.8.1-love-vn-USB.zip": {
+          "size": 8098095,
+          "sha256": "b2ec7c384200f9dec8d19586888816ea78292cf48a9b7594645bd69bb58e9913"
+        },
+        "SHA256SUMS.txt": {
+          "size": 625,
+          "sha256": "fd3682c19488fb5ebdc8880a1411c4bd339c9260f522cad053e42345d99843c9"
+        },
+        "metalio-s31-update.json": {
+          "size": 1855,
+          "sha256": "483040edd9b849d7ceea482d9063a3fcbe5ce354e18fe8a169446434f084828d"
+        }
+      }
+    },
+    {
       "version": "1.8.0-love-vn",
       "source_commit": "ae88ef7ee92cfbabf93d0b4eb3a353af6464f6a3",
       "path": "releases/love-book/1.8.0-love-vn",
@@ -1559,5 +1594,5 @@
       }
     }
   ],
-  "previous_version": "1.8.0-love-vn"
+  "previous_version": "1.8.1-love-vn"
 }
