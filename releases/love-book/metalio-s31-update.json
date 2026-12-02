@@ -1,14 +1,14 @@
 {
   "schema": 1,
   "edition": "love-book",
-  "version": "1.8.1-love-vn",
+  "version": "1.8.2-love-vn",
   "project": "Kiikoread_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "layout": "metalio-s31-dual-5m-v1",
   "minimum_base_version": "1.4.2",
   "usb_only": false,
   "url": "https://dephia31.github.io/dpReader31/releases/love-book/dpReader_metalio47_firmware.bin",
-  "notes": "1.8.1: Chặn lật trùng 800ms khi qua chương (không thêm tác vụ ngầm); hỗ trợ KOSync file TXT, nạp font EPUB, sao lưu V43 (dpMetal đậm & thư mục bookmark); vá bảo mật OPDS, khóa nguồn màn hình TPS65185, ổn định BLE và thao tác phím.",
+  "notes": "Tối ưu pin khi đọc sách và khi khóa máy, tự nghỉ sâu hơn lúc dừng đọc trang.\nTự ngắt cổng USB lúc chạy pin để giảm hao pin chờ.\nCải thiện độ mượt và độ ổn định màn hình khi lật trang.",
   "usb_parts": {
     "bootloader.bin": {
       "size": 18688,
@@ -22,18 +22,18 @@
     },
     "storage-empty.bin": {
       "size": 5898240,
-      "sha256": "bf489fa9a88c86427b624bb4d95276b94353c471fb8b2c20bbf28b0a9f9010a5",
-      "md5": "33cab504e5c15a71851ec140f3fa9f68"
+      "sha256": "6b66a875f6f1c29d748e1e46b2508b0afecf58757dafc6b1c93d52fccd2765e6",
+      "md5": "aca5261df4a30afb02f2c869e2a4fb87"
     }
   },
-  "size": 3927904,
-  "sha256": "bb919817e2dfc60406753a06aeeb81523cdc58a850aae71b4d944979f2d8e437",
-  "md5": "2776f0baa09d179816522b3fff6608de",
+  "size": 3931312,
+  "sha256": "25e90cc001a6f74628e858fa89263308623c9292b8a566c4a4b814ca115d461f",
+  "md5": "98f1adc728ecf6cbfacc056efb1690fd",
   "clean_image": {
-    "sha256": "fbe117dc4ef744549659d5d59daadd4be392f6979c4c40b950fe744056b5b7cd",
-    "md5": "a71ff419f816d489d89284c898a0c345"
+    "sha256": "784e5db5df9195364098b8b1e34a1a6c97f462a2a19cd6b5813aed885c6b54e9",
+    "md5": "6bebf988da6c36297d681022ff0a04e9"
   },
   "flash_page": "https://dephia31.github.io/dpReader31/",
-  "previous_version": "1.8.0-love-vn",
-  "notes_en": "1.8.1: 800ms passive chapter-turn debounce (no background tasks); added TXT KOSync, fixed EPUB font preloading, backup V43 (dpMetal dark & bookmark folder), OPDS auth isolation, TPS65185 rail guards, BLE stability, and key shortcuts."
+  "previous_version": "1.8.1-love-vn",
+  "notes_en": "Improved reading and standby battery life with deeper automatic power saving.\nPowers down unused USB hardware on battery to reduce idle drain.\nSmoother and more reliable page turns after waking from idle."
 }
