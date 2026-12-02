@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "edition": "love-book",
+  "version": "1.8.2-love-vn",
+  "project": "Kiikoread_Metalio_S31",
+  "board": "Metalio-EINK4-Plus-S31",
+  "layout": "metalio-s31-dual-5m-v1",
+  "minimum_base_version": "1.4.2",
+  "usb_only": false,
+  "url": "https://dephia31.github.io/dpReader31/releases/love-book/dpReader_metalio47_firmware.bin",
+  "notes": "Tối ưu pin khi đọc sách và khi khóa máy, tự nghỉ sâu hơn lúc dừng đọc trang.\nTự ngắt cổng USB lúc chạy pin để giảm hao pin chờ.\nCải thiện độ mượt và độ ổn định màn hình khi lật trang.",
+  "usb_parts": {
+    "bootloader.bin": {
+      "size": 18688,
+      "sha256": "79acb4e0084f1d9193d4369fb0dcf9b710e65f2830965a59fa81f29bda8a9903",
+      "md5": "2b0956f43d656f28f3727fbd9ee8c60e"
+    },
+    "partitions.bin": {
+      "size": 3072,
+      "sha256": "5fb13c31d7bb5501fe7fbe00b34b12adfe1b304be8b3ce87f277efb613281ade",
+      "md5": "94ea2f661d23db44c71445b089ce5279"
+    },
+    "storage-empty.bin": {
+      "size": 5898240,
+      "sha256": "6b66a875f6f1c29d748e1e46b2508b0afecf58757dafc6b1c93d52fccd2765e6",
+      "md5": "aca5261df4a30afb02f2c869e2a4fb87"
+    }
+  },
+  "size": 3931312,
+  "sha256": "25e90cc001a6f74628e858fa89263308623c9292b8a566c4a4b814ca115d461f",
+  "md5": "98f1adc728ecf6cbfacc056efb1690fd",
+  "clean_image": {
+    "sha256": "784e5db5df9195364098b8b1e34a1a6c97f462a2a19cd6b5813aed885c6b54e9",
+    "md5": "6bebf988da6c36297d681022ff0a04e9"
+  },
+  "flash_page": "https://dephia31.github.io/dpReader31/",
+  "previous_version": "1.8.1-love-vn",
+  "notes_en": "Improved reading and standby battery life with deeper automatic power saving.\nPowers down unused USB hardware on battery to reduce idle drain.\nSmoother and more reliable page turns after waking from idle."
+}
