@@ -1,3 +1,12 @@
+## dpReader 1.8.6 · Metalio 4.7 (ESP32-S31) · Full & Love Book
+
+- Mức pin được cập nhật từ bộ đo pin, kể cả khi đang dừng ở một trang sách.
+- Duy trì chế độ tự ngắt sạc khi khóa màn hình.
+- Battery readings come from the fuel gauge and update while a book page is open.
+- Automatic charge termination stays enabled while the screen is locked.
+
+Firmware source commit `ceb677fd4534c5d4a35eba27a30b19851344154b`.
+
 ## dpReader 1.8.5 · Metalio 4.7 (ESP32-S31) · Full & Love Book
 
 - **Sạc pin nhanh & báo % pin chính xác hơn**: Cải thiện tốc độ, độ ổn định khi sạc pin và hiển thị mức phần trăm pin sát với điện áp thực tế.

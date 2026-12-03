@@ -2,6 +2,41 @@
   "schema": 1,
   "releases": [
     {
+      "version": "1.8.5-vn",
+      "source_commit": "5d790ba57f85aa3c1abeb456f8dfcacdb875def9",
+      "path": "releases/1.8.5-vn",
+      "files": {
+        "dpReader_metalio47_firmware.bin": {
+          "size": 4053696,
+          "sha256": "1f4e6f49404ffb9e90176d29a1c8032558990a274cba73cd630412c9834097c7"
+        },
+        "bootloader.bin": {
+          "size": 18688,
+          "sha256": "fe235789f90d1d7a8226a55a380eb41ed75d6f1a4bc5710ea45f94d92cf9851b"
+        },
+        "partitions.bin": {
+          "size": 3072,
+          "sha256": "5fb13c31d7bb5501fe7fbe00b34b12adfe1b304be8b3ce87f277efb613281ade"
+        },
+        "storage-empty.bin": {
+          "size": 5898240,
+          "sha256": "60b94267bc96c3be7ac042c5811065b1228f7983e938cb9fe649ae878157989f"
+        },
+        "dpReader-metalio47-1.8.5-vn-USB.zip": {
+          "size": 8348273,
+          "sha256": "654f7cabdbf8f1e67f5f08b04040641ab1b11dc8da87e68333b2c302eb291066"
+        },
+        "SHA256SUMS.txt": {
+          "size": 620,
+          "sha256": "3fbd1ee316102206ceea00eb81c8244c7874c9fc632cf04d68c984594bc6b292"
+        },
+        "metalio-s31-update.json": {
+          "size": 1940,
+          "sha256": "310e6b500c9eedada2144c12d08839ecd5de1687ad52aef16f504e035ebb3e9d"
+        }
+      }
+    },
+    {
       "version": "1.8.4-vn",
       "source_commit": "43f4df3e69331034a7ffa6f4e8b0f9c5166f1dc5",
       "path": "releases/1.8.4-vn",
@@ -2090,5 +2125,5 @@
       }
     }
   ],
-  "previous_version": "1.8.4-vn"
+  "previous_version": "1.8.5-vn"
 }
