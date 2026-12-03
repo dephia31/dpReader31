@@ -46,7 +46,7 @@ function automaticLayoutSelected() {
 function syncInstallationGuide() {
   const automatic = automaticLayoutSelected();
   const version = document.getElementById("release-version")?.value ||
-    (editionSelect?.value === "love-book" ? "1.8.5-love-vn" : "1.8.5-vn");
+    (editionSelect?.value === "love-book" ? "1.8.6-love-vn" : "1.8.6-vn");
   const archivedTransition = /^1\.4\.2(?:-love)?-vn$/.test(version);
   document.getElementById("flash-modes").hidden = archivedTransition;
   document.getElementById("legacy-downloads").hidden = automatic;
@@ -206,7 +206,8 @@ function snapshotReleaseOptions() {
 releaseOptions.set(previousEdition, snapshotReleaseOptions());
 releaseOptions.set("love-book", [
   {value: "", text: t("Mới nhất", "Latest")},
-  {value: "1.8.4-love-vn", text: t("1.8.4-love-vn — bản chính thức trước", "1.8.4-love-vn — previous release")},
+  {value: "1.8.5-love-vn", text: t("1.8.5-love-vn — bản chính thức trước", "1.8.5-love-vn — previous release")},
+  {value: "1.8.4-love-vn", text: "1.8.4-love-vn"},
   {value: "1.8.3-love-vn", text: "1.8.3-love-vn"},
   {value: "1.8.2-love-vn", text: "1.8.2-love-vn"},
   {value: "1.8.1-love-vn", text: "1.8.1-love-vn"},

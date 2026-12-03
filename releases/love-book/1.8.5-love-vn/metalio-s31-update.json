@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "edition": "love-book",
+  "version": "1.8.5-love-vn",
+  "project": "Kiikoread_Metalio_S31",
+  "board": "Metalio-EINK4-Plus-S31",
+  "layout": "metalio-s31-dual-5m-v1",
+  "minimum_base_version": "1.4.2",
+  "usb_only": false,
+  "url": "https://dephia31.github.io/dpReader31/releases/love-book/dpReader_metalio47_firmware.bin",
+  "notes": "Sạc pin nhanh, ổn định hơn và hiển thị phần trăm pin chính xác theo điện áp thực tế.\nLật trang mượt hơn, mở sách, chuyển chương, mở kệ sách và dùng trợ lý AI phản hồi nhanh hơn.\nGiảm hao pin khi đọc sách, ở chế độ chờ và lúc khóa màn hình, đồng thời dọn gọn hệ thống.",
+  "usb_parts": {
+    "bootloader.bin": {
+      "size": 18688,
+      "sha256": "802b71107c92d5888b18599b4a2641ff523a455b7df5374bf9e1b2e5d7db32ac",
+      "md5": "c188a359b8d9885da45e068c2b815e7a"
+    },
+    "partitions.bin": {
+      "size": 3072,
+      "sha256": "5fb13c31d7bb5501fe7fbe00b34b12adfe1b304be8b3ce87f277efb613281ade",
+      "md5": "94ea2f661d23db44c71445b089ce5279"
+    },
+    "storage-empty.bin": {
+      "size": 5898240,
+      "sha256": "db06c5cd58559fdc340e243cc5de159fc1e9f8235f182e9c23b8f1713dd41fff",
+      "md5": "69333bc2da149e7a69f4e45b5f8d9943"
+    }
+  },
+  "size": 3983136,
+  "sha256": "e039c2fe2572587162be6a7ec8f8a8237af93f48bc803ae723e876dc8676cb95",
+  "md5": "2971837df1cc7b9d624925f79270fd80",
+  "clean_image": {
+    "sha256": "174415277baa215cc61919cb97656b437e431cdbfc414a3bef59cd18e2ab5acd",
+    "md5": "573c53bdd50425534cefa3d4825921ff"
+  },
+  "flash_page": "https://dephia31.github.io/dpReader31/",
+  "previous_version": "1.8.4-love-vn",
+  "notes_en": "Faster, more reliable battery charging with more accurate battery percentage reporting.\nSmoother page turns and quicker book opening, bookshelf browsing, and AI assistant response.\nLower battery drain while reading, idle, or locked, plus general system cleanup."
+}
