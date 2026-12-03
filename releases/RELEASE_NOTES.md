@@ -1,3 +1,14 @@
+## dpReader 1.8.4 · Metalio 4.7 (ESP32-S31) · Full & Love Book
+
+- **Giữ độ đậm chữ & hiển thị e-ink sắc nét hơn**: Khắc phục lỗi chữ bị mảnh sau khi đóng/mở sách hoặc sau khi máy ngủ dậy, tinh chỉnh hiển thị chữ 4 mức xám và giữ đường cong đèn nền dịu mắt ở mức thấp.
+- **Sửa thao tác Cài đặt & màn hình Chào mừng**: Khắc phục chạm bật/tắt AI trong Cài đặt và hiển thị đúng màn hình Chào mừng sau khi khôi phục cài đặt gốc.
+- **Ổn định hệ thống & tiết kiệm pin**: Sửa lỗi văng máy (crash), tối ưu thu hồi bộ nhớ phông chữ và loại bỏ các vòng lặp chờ gây hao pin ngầm khi tháo thẻ nhớ, dùng trang chuyển BLE hoặc mất kết nối Wi-Fi.
+- **(EN) Consistent text boldness & crisper e-ink text**: Fixes thin-stroke regression after reopening books or waking from sleep, refines 4-level grayscale text rendering, and keeps the soft low-brightness frontlight curve.
+- **(EN) Settings & Welcome screen fixes**: Fixes the Settings AI touch toggle and restores the Welcome screen after factory reset.
+- **(EN) System stability & battery savings**: Fixes crash bugs, improves font cache reclamation, and removes background spin loops on SD removal, BLE page turners, or offline AI requests.
+
+Firmware source commit `43f4df3e69331034a7ffa6f4e8b0f9c5166f1dc5`.
+
 ## dpReader 1.8.3 · Metalio 4.7 (ESP32-S31) · Full & Love Book
 
 - **Trợ lý AI đọc sách**: Giải nghĩa, tóm tắt từ đầu sách tới trang đang đọc và hỏi đáp trực tiếp ngay khi đọc; gắn sẵn vào nút AI và Menu thao tác nhanh, kèm hướng dẫn lấy API key trên máy và qua trình duyệt.

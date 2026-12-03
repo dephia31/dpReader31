@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "edition": "full",
+  "version": "1.8.3-vn",
+  "project": "Kiikoread_Metalio_S31",
+  "board": "Metalio-EINK4-Plus-S31",
+  "layout": "metalio-s31-dual-5m-v1",
+  "minimum_base_version": "1.4.2",
+  "usb_only": false,
+  "url": "https://dephia31.github.io/dpReader31/releases/dpReader_metalio47_firmware.bin",
+  "notes": "Thêm Trợ lý AI hỗ trợ giải nghĩa, tóm tắt sách và hỏi đáp trực tiếp khi đọc, gắn sẵn vào nút AI và Menu thao tác nhanh.\nTối ưu mạnh tốc độ mở sách, đóng sách và chuyển chương mượt hơn.\nCải thiện phím bấm Tủ sách, hướng dẫn lấy API key trên máy và độ ổn định lưu tiến độ.",
+  "usb_parts": {
+    "bootloader.bin": {
+      "size": 18688,
+      "sha256": "13687fe69e3d090121fcc678dc47c5b6eb0777608319bd1cbb340839541fe334",
+      "md5": "e1ee6afbe3f73ce6672e9cfe9a6d74a2"
+    },
+    "partitions.bin": {
+      "size": 3072,
+      "sha256": "5fb13c31d7bb5501fe7fbe00b34b12adfe1b304be8b3ce87f277efb613281ade",
+      "md5": "94ea2f661d23db44c71445b089ce5279"
+    },
+    "storage-empty.bin": {
+      "size": 5898240,
+      "sha256": "a6359355e4589f14d980f748e1f8f943569c3cb6b776abb7c9f04c7c42ee6b22",
+      "md5": "ff5228650422f7b5c30c7ab963b3a4d8"
+    }
+  },
+  "size": 4048048,
+  "sha256": "da57c990d511934e4644d8e409ff0c843722d3f749972e143934ff10cf6d91e3",
+  "md5": "b44124d59ef484c43a3a8d29deb360d0",
+  "clean_image": {
+    "sha256": "cb0c88b2ed4542385b611fd8240abc8d893b5d5eaa2b7b66e2eed7c90256129a",
+    "md5": "603134d1396c73f5c95ab0889da0678a"
+  },
+  "flash_page": "https://dephia31.github.io/dpReader31/",
+  "previous_version": "1.8.2-vn",
+  "notes_en": "Added AI Reading Assistant for in-book explanations, story recaps, and Q&A, mapped by default to the AI button and Quick Actions.\nFaster book opening, book closing, and chapter transitions.\nMore responsive Bookshelf buttons, on-device API key guide, and improved progress reliability."
+}
