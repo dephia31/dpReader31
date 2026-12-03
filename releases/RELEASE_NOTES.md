@@ -1,3 +1,14 @@
+## dpReader 1.8.5 · Metalio 4.7 (ESP32-S31) · Full & Love Book
+
+- **Sạc pin nhanh & báo % pin chính xác hơn**: Cải thiện tốc độ, độ ổn định khi sạc pin và hiển thị mức phần trăm pin sát với điện áp thực tế.
+- **Mượt mà & phản hồi nhanh hơn**: Lật trang êm và nhanh hơn (kể cả chế độ tối), mở sách, chuyển chương, duyệt kệ sách và tương tác trợ lý AI mượt hơn.
+- **Tiết kiệm pin & gọn nhẹ hơn**: Giảm tiêu hao pin khi đọc sách, chờ rảnh và khóa màn hình; đồng thời dọn dẹp mã nguồn thừa giúp hệ thống vận hành ổn định hơn.
+- **(EN) Faster charging & accurate battery percentage**: Improved charging speed and stability with more accurate battery level reporting.
+- **(EN) Smoother & more responsive experience**: Faster, smoother page turns (including dark mode) plus quicker book opening, chapter switching, bookshelf browsing, and AI assistant replies.
+- **(EN) Better battery life & cleaner system**: Lower power drain while reading, idle, or locked, alongside codebase cleanup for improved everyday reliability.
+
+Firmware source commit `5d790ba57f85aa3c1abeb456f8dfcacdb875def9`.
+
 ## dpReader 1.8.4 · Metalio 4.7 (ESP32-S31) · Full & Love Book
 
 - **Giữ độ đậm chữ & hiển thị e-ink sắc nét hơn**: Khắc phục lỗi chữ bị mảnh sau khi đóng/mở sách hoặc sau khi máy ngủ dậy, tinh chỉnh hiển thị chữ 4 mức xám và giữ đường cong đèn nền dịu mắt ở mức thấp.

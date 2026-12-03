@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "edition": "full",
-  "version": "1.8.4-vn",
+  "version": "1.8.5-vn",
   "project": "Kiikoread_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "layout": "metalio-s31-dual-5m-v1",
   "minimum_base_version": "1.4.2",
   "usb_only": false,
   "url": "https://dephia31.github.io/dpReader31/releases/dpReader_metalio47_firmware.bin",
-  "notes": "Giữ đúng độ đậm chữ khi đóng mở sách hoặc sau khi máy ngủ dậy.\nHiển thị chữ 4 mức xám rõ nét hơn, giữ độ sáng đèn nền dịu mắt.\nSửa chạm bật tắt AI trong Cài đặt, hiện lại màn chào mừng và sửa các lỗi văng máy, hao pin.",
+  "notes": "Sạc pin nhanh, ổn định hơn và hiển thị phần trăm pin chính xác theo điện áp thực tế.\nLật trang mượt hơn, mở sách, chuyển chương, mở kệ sách và dùng trợ lý AI phản hồi nhanh hơn.\nGiảm hao pin khi đọc sách, ở chế độ chờ và lúc khóa màn hình, đồng thời dọn gọn hệ thống.",
   "usb_parts": {
     "bootloader.bin": {
       "size": 18688,
-      "sha256": "dc81277ec7519ee0cfe40a8145f349f9991db9aa9fa4b72cc4d4f6398dacc08d",
-      "md5": "6c00824545ff0e5e8a2c62c3876684f1"
+      "sha256": "fe235789f90d1d7a8226a55a380eb41ed75d6f1a4bc5710ea45f94d92cf9851b",
+      "md5": "e8f4e7e710f4e22fd0ad9b5cbc0ee888"
     },
     "partitions.bin": {
       "size": 3072,
@@ -22,18 +22,18 @@
     },
     "storage-empty.bin": {
       "size": 5898240,
-      "sha256": "648fe6e4334fbeb7396dacb36c8e6e6c78e8a7c761179df12a573d131d99b665",
-      "md5": "5d73bf51d06ec70c03504cdf4b5fc4cc"
+      "sha256": "60b94267bc96c3be7ac042c5811065b1228f7983e938cb9fe649ae878157989f",
+      "md5": "9803407d9a3655b2d1f6a72364e9cb0b"
     }
   },
-  "size": 4049504,
-  "sha256": "e08dfbb853da88885275f9ad5dfecab576d0eebc4bb7bdaefbe510033b389ba1",
-  "md5": "6d57f97463fc7f769f3717314c99fcee",
+  "size": 4053696,
+  "sha256": "1f4e6f49404ffb9e90176d29a1c8032558990a274cba73cd630412c9834097c7",
+  "md5": "d82ccdda291a7921d4a0d13afffd5f6d",
   "clean_image": {
-    "sha256": "527860a637910e16aa4da3df3e5be66b8969311e201ff965755793b04354b742",
-    "md5": "04bb27457a30516b665a471ff7c807d5"
+    "sha256": "441f1d628f2d527d0e4116c364aac4f68e6813d04ace727d17a50ab56a44fd0d",
+    "md5": "b688fbef4e16230d5c7c192f7117bc5e"
   },
   "flash_page": "https://dephia31.github.io/dpReader31/",
-  "previous_version": "1.8.3-vn",
-  "notes_en": "Keep selected text boldness after reopening books or waking from sleep.\nCrisper 4-level grayscale text rendering with the soft frontlight curve kept.\nFixed Settings AI toggle, welcome screen reset flow, and crash or battery-drain bugs."
+  "previous_version": "1.8.4-vn",
+  "notes_en": "Faster, more reliable battery charging with more accurate battery percentage reporting.\nSmoother page turns and quicker book opening, bookshelf browsing, and AI assistant response.\nLower battery drain while reading, idle, or locked, plus general system cleanup."
 }
