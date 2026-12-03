@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "edition": "love-book",
-  "version": "1.8.3-love-vn",
+  "version": "1.8.4-love-vn",
   "project": "Kiikoread_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "layout": "metalio-s31-dual-5m-v1",
   "minimum_base_version": "1.4.2",
   "usb_only": false,
   "url": "https://dephia31.github.io/dpReader31/releases/love-book/dpReader_metalio47_firmware.bin",
-  "notes": "Thêm Trợ lý AI hỗ trợ giải nghĩa, tóm tắt sách và hỏi đáp trực tiếp khi đọc, gắn sẵn vào nút AI và Menu thao tác nhanh.\nTối ưu mạnh tốc độ mở sách, đóng sách và chuyển chương mượt hơn.\nCải thiện phím bấm Tủ sách, hướng dẫn lấy API key trên máy và độ ổn định lưu tiến độ.",
+  "notes": "Giữ đúng độ đậm chữ khi đóng mở sách hoặc sau khi máy ngủ dậy.\nHiển thị chữ 4 mức xám rõ nét hơn, giữ độ sáng đèn nền dịu mắt.\nSửa chạm bật tắt AI trong Cài đặt, hiện lại màn chào mừng và sửa các lỗi văng máy, hao pin.",
   "usb_parts": {
     "bootloader.bin": {
       "size": 18688,
-      "sha256": "048fd1bc36082c2c79e1ff6c29df76b7146825998b1f73a7c68dba3852d6f516",
-      "md5": "83589cc6f7133d71a5670263a8792f0a"
+      "sha256": "1ca609f7fd3a13c6e85f0b82e0bf1bf377eb745ddee2b629ea2a9d6b5edcf729",
+      "md5": "a43583f856274ee457db6d9b73bda9a8"
     },
     "partitions.bin": {
       "size": 3072,
@@ -22,18 +22,18 @@
     },
     "storage-empty.bin": {
       "size": 5898240,
-      "sha256": "f80b55d6a3f146c9a0f40b52f14799fad21bd3b1e90200b58134d0bbe64416e1",
-      "md5": "79868d8bc2a256f52fd72ca1d10a1e99"
+      "sha256": "22a88fa98c5ac62bf476c308f4a993f159da8a496f690182673a02408d72c73f",
+      "md5": "34e1360ea6aa1dbacfe9d2af289c494f"
     }
   },
-  "size": 3978160,
-  "sha256": "70f4a9c435ee85bdb29ae02b3620425276ee14f17674b962f322297caf6e6c1d",
-  "md5": "9b9c56e25a1e03145233c38ad517bdd0",
+  "size": 3978912,
+  "sha256": "d1b027fb171eb6bad130780d652db72a9509e43992fb2cf0d5408872de6c4d0f",
+  "md5": "3fcdb113edea571fa17f8f6428fe52ec",
   "clean_image": {
-    "sha256": "053483526c5a3ccb16e33870cc420b6fcb098a429462553d1e2ba1e3e085d99f",
-    "md5": "9b68a948bd744adf842d7648801399d0"
+    "sha256": "037bdafd0d1328f83d14d4828964ed4d6cb4bd1e3d89f42429b9847c43658a37",
+    "md5": "1723ccd8e6c997cf70a2f73d44ec1397"
   },
   "flash_page": "https://dephia31.github.io/dpReader31/",
-  "previous_version": "1.8.2-love-vn",
-  "notes_en": "Added AI Reading Assistant for in-book explanations, story recaps, and Q&A, mapped by default to the AI button and Quick Actions.\nFaster book opening, book closing, and chapter transitions.\nMore responsive Bookshelf buttons, on-device API key guide, and improved progress reliability."
+  "previous_version": "1.8.3-love-vn",
+  "notes_en": "Keep selected text boldness after reopening books or waking from sleep.\nCrisper 4-level grayscale text rendering with the soft frontlight curve kept.\nFixed Settings AI toggle, welcome screen reset flow, and crash or battery-drain bugs."
 }
