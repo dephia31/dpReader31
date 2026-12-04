@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "edition": "full",
-  "version": "1.8.6-vn",
+  "version": "1.8.8-vn",
   "project": "Kiikoread_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "layout": "metalio-s31-dual-5m-v1",
   "minimum_base_version": "1.4.2",
   "usb_only": false,
   "url": "https://dephia31.github.io/dpReader31/releases/dpReader_metalio47_firmware.bin",
-  "notes": "Mức pin được cập nhật từ bộ đo pin, kể cả khi đang dừng ở một trang sách.\nDuy trì chế độ tự ngắt sạc khi khóa màn hình.",
+  "notes": "Thêm mục Góp ý & Báo lỗi trực tuyến và trang Giới thiệu Firmware kèm mã QR Web Flash.\nChữ và đường khung Cài đặt, Tập tin đen đậm hơn; sửa lỗi nháy và kẹt trắng màn hình.\nCải tiến chạm/vuốt lật trang, giữ 3 nút cảm ứng mặt trước khi khóa chạm, lưu đệm Tủ sách/Tập tin và hỗ trợ tay lật JX-11.",
   "usb_parts": {
     "bootloader.bin": {
       "size": 18688,
-      "sha256": "4dcdd231259fe54c4a4f4ba2670e5de8c402b0e1f7495ca885ba9a7927b50837",
-      "md5": "c91a5d6af804d041cc14548c85919164"
+      "sha256": "416413d3c5d58966f48574a67431986dda8dcc4ea7424dc975467202fab9c2af",
+      "md5": "e69a26a5a9ce88922bdc287b537dd124"
     },
     "partitions.bin": {
       "size": 3072,
@@ -22,18 +22,18 @@
     },
     "storage-empty.bin": {
       "size": 5898240,
-      "sha256": "40c40a4431506bd57f0661e99259ad527b8dd8b31246f2740ae426d14efb3050",
-      "md5": "2a502046dc1b7b38fc08bb6b432c08ec"
+      "sha256": "64c95d97aff0b8e189bae4db65487ad43a3486767a55c13faeac21f27bda9e09",
+      "md5": "03ffc56e0c0357ca6566adb204054699"
     }
   },
-  "size": 4053232,
-  "sha256": "ba4b85c47f439ce1fd42f5decb48102aac2faea9166ddba428656534e0bcf82d",
-  "md5": "d9214b22f488ff9ae64a66f2c7eeacf2",
+  "size": 4093648,
+  "sha256": "e2d6167ead9afe394d30e0f33cc83d6eb8a5d097e64ca0c7fedfb261cc39dfcc",
+  "md5": "6cab8a5ca278683a3fa24d351149c1f1",
   "clean_image": {
-    "sha256": "1ebc4fb64a4d02ff8c037264b773587e0c61d3159933b980b4adb0072a371e28",
-    "md5": "3071761abd198ce21ba09af0158d11b1"
+    "sha256": "da1a428d64ac3b8db39745a13ccef3d79b3953b6e6819a7c0d98e2fa7cd2b417",
+    "md5": "c144e142e3d088078fa2809937fe207c"
   },
   "flash_page": "https://dephia31.github.io/dpReader31/",
-  "previous_version": "1.8.5-vn",
-  "notes_en": "Battery readings come from the fuel gauge and update while a book page is open.\nAutomatic charge termination stays enabled while the screen is locked."
+  "previous_version": "1.8.6-vn",
+  "notes_en": "Adds online Feedback & Bug Report and About Firmware with a Web Flash QR code.\nMakes Settings/Files text and borders darker and fixes white-screen flash lockups.\nRefines page-turn taps/swipes, keeps 3 front keys active under Touch Lock, caches Library/Files, and supports JX-11 turners."
 }

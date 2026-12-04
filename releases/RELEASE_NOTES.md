@@ -1,3 +1,16 @@
+## dpReader 1.8.8 · Metalio 4.7 (ESP32-S31) · Full & Love Book
+
+- Thêm mục **Góp ý & Báo lỗi** trực tuyến (tự động đính kèm nhật ký khi cần) và trang **Giới thiệu Firmware** kèm mã QR mở nhanh Web Flash `dpreader.pages.dev`; gom nhóm **Bảo Trì - Báo Lỗi** gọn gàng hơn.
+- Chữ và đường khung trên các trang **Cài đặt** và **Tập tin** đen đậm, sắc nét hơn; khắc phục dứt điểm lỗi nháy và kẹt trắng màn hình khi điều hướng Cài đặt.
+- Cải tiến thao tác đọc sách: chế độ lật trang trái/phải dùng 1/4 mép trái cho trang trước, hỗ trợ vuốt sang phải (kể cả vuốt chéo) để lùi trang, và vẫn bấm được 3 nút cảm ứng mặt trước khi bật Khóa cảm ứng.
+- **Tủ sách** và **Tập tin** lưu đệm danh sách & bìa để mở lại tức thì, siêu tiết kiệm pin; bổ sung thống kê đọc sách trong ngày, hỗ trợ tay lật trang Bluetooth **JX-11** và tăng tốc kiểm tra/tải bản cập nhật OTA qua Cloudflare Pages.
+- Adds online **Feedback & Bug Report** (with optional diagnostic log upload) and an **About Firmware** page with a quick Web Flash QR code (`dpreader.pages.dev`), organizing tools under **Maintenance - Bug Report**.
+- Makes **Settings** and **Files** text and borders crisper and darker black, and fixes white-screen / black-white flash lockups when navigating Settings.
+- Refines reading controls: left/right tap mode reserves the left 1/4 for previous page, right/diagonal-right swipes turn back, and the 3 front capacitive keys stay active under Touch Lock.
+- Caches **Library** and **Files** listings for instant reopening and lower battery drain, adds today's reading stats, supports the **JX-11** Bluetooth page turner, and speeds up OTA updates via Cloudflare Pages.
+
+Firmware source commit `3269a000f7be6d8c23bea4febbcbf6fca5548351`.
+
 ## dpReader 1.8.6 · Metalio 4.7 (ESP32-S31) · Full & Love Book
 
 - Mức pin được cập nhật từ bộ đo pin, kể cả khi đang dừng ở một trang sách.
