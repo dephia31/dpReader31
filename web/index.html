@@ -7,7 +7,7 @@
   <meta http-equiv="Pragma" content="no-cache">
   <meta http-equiv="Expires" content="0">
   <title>dpReader Metalio Plus Flasher - Trình Nạp Firmware Web</title>
-  <link rel="stylesheet" href="red-studio.css?v=8">
+  <link rel="stylesheet" href="red-studio.css?v=9">
 </head>
 <body>
   <div class="container">
@@ -269,14 +269,132 @@
       </div>
     </div>
 
-
+    <!-- GÓP Ý & BÁO LỖI -->
+    <div class="card card-feedback" id="feedback">
+      <div class="card-title">
+        <div>💬 Góp ý &amp; Báo lỗi Firmware</div>
+      </div>
+      <p style="color: var(--text-secondary); margin-bottom: 14px; font-size: 14px;">
+        Gửi góp ý tính năng hoặc đính kèm file <code>dpreader_log.txt</code> / <code>dpreader_crash_*.txt</code> từ thẻ nhớ về cho nhóm phát triển.
+      </p>
+      <form id="dp-feedback-form">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="fb-category">Chủ đề</label>
+            <select id="fb-category">
+              <option value="bug">Báo lỗi</option>
+              <option value="suggestion">Góp ý tính năng</option>
+              <option value="power">Pin / Bluetooth BLE</option>
+              <option value="display">Hiển thị / Đọc sách</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="fb-version">Phiên bản trên máy</label>
+            <input id="fb-version" type="text" placeholder="Ví dụ: 1.8.6-vn" maxlength="32">
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="fb-email">Email liên hệ lại (tùy chọn)</label>
+          <input id="fb-email" type="email" placeholder="ten@gmail.com" maxlength="95">
+        </div>
+        <div class="form-group">
+          <label for="fb-message">Nội dung mô tả</label>
+          <textarea id="fb-message" rows="4" maxlength="1500" placeholder="Mô tả lỗi gặp phải hoặc góp ý của bạn..."></textarea>
+        </div>
+        <div class="form-group">
+          <label for="fb-log-file">Đính kèm file log trên thẻ nhớ (tùy chọn)</label>
+          <input id="fb-log-file" type="file" accept=".txt,.log">
+        </div>
+        <button id="fb-submit-btn" type="submit" class="btn btn-primary btn-large">Gửi góp ý / báo lỗi</button>
+        <p id="fb-status" class="feedback-status" role="status" aria-live="polite"></p>
+      </form>
+    </div>
 
     <footer>
       Dự án <a href="https://github.com/dephia31/dpReader31" target="_blank">dpReader31</a> · Firmware Metalio 4.7 Plus (ESP32-S31) · Mã nguồn mở Apache-2.0
     </footer>
   </div>
 
-  <script src="red-studio-language.js?v=2"></script>
+  <script src="red-studio-language.js?v=3"></script>
   <script type="module" src="red-studio-app.js?v=29"></script>
+  <script>
+  (() => {
+    const ENDPOINT = "https://dpreader-feedback.dephia31.workers.dev/v1/report";
+    const en = document.documentElement.lang === "en";
+    const params = new URLSearchParams(location.search);
+    const verInput = document.getElementById("fb-version");
+    if (params.get("v") && verInput) verInput.value = params.get("v");
+
+    const scrollToFeedback = () => {
+      if (location.hash !== "#feedback") return;
+      const el = document.getElementById("feedback");
+      if (el) setTimeout(() => el.scrollIntoView({ behavior: "smooth" }), 200);
+    };
+    scrollToFeedback();
+    window.addEventListener("hashchange", scrollToFeedback);
+
+    const form = document.getElementById("dp-feedback-form");
+    const statusEl = document.getElementById("fb-status");
+    if (!form) return;
+
+    form.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const btn = document.getElementById("fb-submit-btn");
+      const catEl = document.getElementById("fb-category");
+      const msg = document.getElementById("fb-message").value.trim();
+      const email = document.getElementById("fb-email").value.trim();
+      const fileInput = document.getElementById("fb-log-file");
+      let logText = "";
+      if (fileInput.files && fileInput.files[0]) {
+        logText = (await fileInput.files[0].text()).slice(0, 48 * 1024);
+      }
+      statusEl.className = "feedback-status";
+      if (!msg && !logText) {
+        statusEl.className = "feedback-status err";
+        statusEl.textContent = en
+          ? "Please enter a description or attach a log file."
+          : "Vui lòng nhập nội dung hoặc chọn file log.";
+        return;
+      }
+      btn.disabled = true;
+      statusEl.textContent = en ? "Sending report…" : "Đang gửi báo cáo...";
+      try {
+        const resp = await fetch(ENDPOINT, {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            "X-DpReader-Client": "dpReader-WebFlash-v1",
+          },
+          body: JSON.stringify({
+            app: "dpReader",
+            category: catEl.value,
+            category_label: catEl.options[catEl.selectedIndex].text,
+            message: msg,
+            reply_email: email,
+            attach_log: Boolean(logText),
+            log_text: logText,
+            device: {
+              device_id: "WEB-FLASH",
+              board: "metalio47",
+              version: verInput.value.trim() || "web",
+            },
+          }),
+        });
+        const data = await resp.json().catch(() => ({}));
+        if (!resp.ok) throw new Error(data.error || `HTTP ${resp.status}`);
+        statusEl.className = "feedback-status ok";
+        statusEl.textContent = en
+          ? "Sent successfully! Thank you for your feedback."
+          : "Đã gửi thành công! Cảm ơn góp ý của bạn.";
+        document.getElementById("fb-message").value = "";
+      } catch (err) {
+        statusEl.className = "feedback-status err";
+        statusEl.textContent = (en ? "Failed to send: " : "Gửi thất bại: ") + err.message;
+      } finally {
+        btn.disabled = false;
+      }
+    });
+  })();
+  </script>
 </body>
 </html>

@@ -99,7 +99,20 @@
   "Dự án": "Project",
   "· Firmware Metalio 4.7 Plus (ESP32-S31) · Mã nguồn mở Apache-2.0": "· Firmware for Metalio 4.7 Plus (ESP32-S31) · Apache-2.0",
   "Giao diện Home": "Home layouts",
-  "Đầy đủ": "Full"
+  "Đầy đủ": "Full",
+  "💬 Góp ý & Báo lỗi Firmware": "💬 Firmware Feedback & Bug Report",
+  "Gửi góp ý tính năng hoặc đính kèm file": "Send feature suggestions or attach",
+  "từ thẻ nhớ về cho nhóm phát triển.": "from your microSD card to the developer.",
+  "Chủ đề": "Category",
+  "Báo lỗi": "Bug report",
+  "Góp ý tính năng": "Feature suggestion",
+  "Pin / Bluetooth BLE": "Battery / Bluetooth BLE",
+  "Hiển thị / Đọc sách": "Display / Reader",
+  "Phiên bản trên máy": "Firmware version",
+  "Email liên hệ lại (tùy chọn)": "Reply email (optional)",
+  "Nội dung mô tả": "Description",
+  "Đính kèm file log trên thẻ nhớ (tùy chọn)": "Attach log file from microSD (optional)",
+  "Gửi góp ý / báo lỗi": "Send feedback / report"
 }));
   // Translate text nodes without replacing controls or changing firmware URLs.
   const nodes = document.createTreeWalker(document.documentElement, NodeFilter.SHOW_TEXT);
@@ -111,4 +124,10 @@
     if (translation !== undefined) node.nodeValue = node.nodeValue.replace(value, translation);
   }
   document.getElementById("language-switch").setAttribute("aria-label", "Page language");
+  const fbVer = document.getElementById("fb-version");
+  const fbEmail = document.getElementById("fb-email");
+  const fbMsg = document.getElementById("fb-message");
+  if (fbVer) fbVer.placeholder = "e.g. 1.8.6-vn";
+  if (fbEmail) fbEmail.placeholder = "name@example.com";
+  if (fbMsg) fbMsg.placeholder = "Describe the issue or share your suggestion…";
 })();
