@@ -15,6 +15,7 @@ body{font:14px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
     "connect firmware"
     "flash firmware"
     "help help"
+    "feedback feedback"
     "footer footer";
   gap: 22px;
 }
@@ -24,6 +25,7 @@ body{font:14px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
 .card-firmware { grid-area: firmware; }
 .card-flash { grid-area: flash; }
 .card-help { grid-area: help; }
+.card-feedback { grid-area: feedback; }
 header{border-bottom:1px solid var(--border-color);padding:0 0 28px;margin-bottom:5px}
 .brand{font-size:26px;letter-spacing:-1px;line-height:1.2;margin-bottom:32px}
 .brand span{color:var(--accent-color)}
@@ -40,8 +42,8 @@ header p{color:var(--text-secondary);max-width:660px}
 .card-title{font-size:17px;font-weight:500;margin-bottom:18px}
 .step{display:inline-grid;place-items:center;width:26px;height:26px;background:#ff3c5015;color:var(--accent-color);border-radius:7px;font:12px ui-monospace,monospace;margin-right:8px}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;font-size:14px;font-weight:500;line-height:1.4;padding:11px 16px;border-radius:8px;border:1px solid var(--border-color);cursor:pointer;background:#1a1a22;color:var(--text-primary)}
-button,input,select{font:inherit}
-button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--accent-color);outline-offset:3px}
+button,input,select,textarea{font:inherit}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--accent-color);outline-offset:3px}
 .btn-primary{background:var(--accent-color);border-color:var(--accent-color);color:#fff}
 .btn-primary:hover:not(:disabled){background:var(--accent-hover)}
 .btn-danger{color:var(--danger-color);background:#291820}
@@ -66,6 +68,10 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid 
 .form-group{flex:1;min-width:0;margin-bottom:14px}
 .form-group label{display:block;color:var(--text-secondary);font-size:12px;margin-bottom:7px}
 .form-group input,.form-group select{width:100%;min-width:0;min-height:44px;padding:10px 12px;border:1px solid #35353f;border-radius:8px;background:#1a1a22;color:var(--text-primary)}
+.form-group textarea{width:100%;min-width:0;min-height:110px;padding:10px 12px;border:1px solid #35353f;border-radius:8px;background:#1a1a22;color:var(--text-primary);resize:vertical}
+.feedback-status{margin-top:10px;font-size:13px;color:var(--text-secondary)}
+.feedback-status.ok{color:var(--success-color)}
+.feedback-status.err{color:var(--danger-color)}
 .form-row{display:flex;gap:12px;flex-wrap:wrap}
 .form-group p{font-size:12px;margin-top:10px}
 a{color:#ff9eaa;text-underline-offset:3px;overflow-wrap:anywhere}
@@ -93,7 +99,7 @@ footer{font-size:11px;color:var(--text-muted);padding:10px 0 18px}
 code{overflow-wrap:anywhere}
 @media(max-width:740px){.container {
   grid-template-columns: minmax(0, 1fr);
-  grid-template-areas: "language" "header" "showcase" "connect" "firmware" "flash" "help" "footer";
+  grid-template-areas: "language" "header" "showcase" "connect" "firmware" "flash" "help" "feedback" "footer";
   gap: 16px;
 }
 body{padding:20px 12px}
