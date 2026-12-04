@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://dephia31.github.io/dpReader31/?lang=en"><img src="https://img.shields.io/badge/Web%20Flash-Install%20from%20your%20browser-D52843?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Open Web Flash to install dpReader"></a>
-  <a href="https://github.com/dephia31/dpReader31/releases/tag/v1.8.6-vn"><img src="https://img.shields.io/badge/dpReader-1.8.6-222?style=for-the-badge&amp;logo=github" alt="dpReader 1.8.6"></a>
+  <a href="https://github.com/dephia31/dpReader31/releases/tag/v1.8.7-vn"><img src="https://img.shields.io/badge/dpReader-1.8.7-222?style=for-the-badge&amp;logo=github" alt="dpReader 1.8.7"></a>
 </p>
 
 **Install or update dpReader directly in Chrome or Edge.** Connect your Metalio with a USB-C data cable and open Web Flash. No desktop installer is required.
@@ -13,7 +13,7 @@
 | :---: | :---: | :---: | :---: |
 | Full Home | I Love Book | New Home | Library |
 
-## dpReader 1.8.6
+## dpReader 1.8.7
 
 Firmware for reading EPUB and TXT on the **Metalio E-Ink 4 Plus** (`metalio4.7`, 4.7 inches, ESP32-S31, 16 MB flash).
 
@@ -21,12 +21,14 @@ Firmware for reading EPUB and TXT on the **Metalio E-Ink 4 Plus** (`metalio4.7`,
   <img src="docs/screenshots/showcase/hero.jpg" width="460" alt="dpReader on Metalio E-Ink 4 Plus">
 </p>
 
-[Web Flash in English](https://dephia31.github.io/dpReader31/?lang=en) · [Download firmware 1.8.6](https://github.com/dephia31/dpReader31/releases/tag/v1.8.6-vn)
+[Web Flash in English](https://dephia31.github.io/dpReader31/?lang=en) · [Download firmware 1.8.7](https://github.com/dephia31/dpReader31/releases/tag/v1.8.7-vn)
 
-### What's new in 1.8.6
+### What's new in 1.8.7
 
-- Battery readings come from the fuel gauge and update while a book page is open.
-- Automatic charge termination stays enabled while the screen is locked.
+- Refined reader text tones and page-turn effects.
+- More compact default layout while preserving saved preferences.
+- Improved AI controls and slow-response messages.
+- Clock and battery update with page turns.
 
 ### 1. Lock Screens: Cover Collage (5 styles, incl. Book Desk & Ring) & Current Book Cover (B1/B3)
 
@@ -108,7 +110,7 @@ Adjust fonts, text size, margins, line spacing and page-turn buttons. **Reading 
 3. Choose **Application update** for dpReader 1.4.2 or later with the compatible 256 KiB NVS layout. Choose **Full install** when switching from other firmware, upgrading from 1.4.1 or earlier, or recovering a device. Full installation erases internal storage and preserves the microSD card.
 4. Check the firmware version after restart. Devices with a compatible layout can update over Wi-Fi from 1.4.3 or use the microSD update package.
 
-[Full USB bundle](releases/dpReader-metalio47-1.8.6-vn-USB.zip) · [Love Book USB bundle](releases/love-book/dpReader-metalio47-1.8.6-love-vn-USB.zip) · [Backup guide in Vietnamese](docs/BACKUP_AND_RESTORE.md)
+[Full USB bundle](releases/dpReader-metalio47-1.8.7-vn-USB.zip) · [Love Book USB bundle](releases/love-book/dpReader-metalio47-1.8.7-love-vn-USB.zip) · [Backup guide in Vietnamese](docs/BACKUP_AND_RESTORE.md)
 
 ## Transfer books and change language
 
