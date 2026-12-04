@@ -1,14 +1,14 @@
 {
   "schema": 1,
   "edition": "full",
-  "version": "1.8.6-vn",
+  "version": "1.8.7-vn",
   "project": "Kiikoread_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "layout": "metalio-s31-dual-5m-v1",
   "minimum_base_version": "1.4.2",
   "usb_only": false,
   "url": "https://dephia31.github.io/dpReader31/releases/dpReader_metalio47_firmware.bin",
-  "notes": "Mức pin được cập nhật từ bộ đo pin, kể cả khi đang dừng ở một trang sách.\nDuy trì chế độ tự ngắt sạc khi khóa màn hình.",
+  "notes": "Tinh chỉnh sắc độ và hiệu ứng lật trang chữ.\nBố cục đọc mặc định gọn hơn, giữ các tùy chọn đã lưu.\nCải thiện thao tác AI và thông báo phản hồi chậm.\nĐồng hồ và pin cập nhật cùng lần lật trang.",
   "usb_parts": {
     "bootloader.bin": {
       "size": 18688,
@@ -22,18 +22,18 @@
     },
     "storage-empty.bin": {
       "size": 5898240,
-      "sha256": "40c40a4431506bd57f0661e99259ad527b8dd8b31246f2740ae426d14efb3050",
-      "md5": "2a502046dc1b7b38fc08bb6b432c08ec"
+      "sha256": "1fb1059a8cbe865e2fb5b118574d33d6822493e7047da5011c6d754b2b8596fd",
+      "md5": "a387c3aaee8a144ad144876147430160"
     }
   },
-  "size": 4053232,
-  "sha256": "ba4b85c47f439ce1fd42f5decb48102aac2faea9166ddba428656534e0bcf82d",
-  "md5": "d9214b22f488ff9ae64a66f2c7eeacf2",
+  "size": 4054992,
+  "sha256": "d18f039a3ccd910ef6a9f6e6e6011f6b89581cf428a79dadeeaa1d84850a7176",
+  "md5": "687970b01e7451b52f198f3107f0540e",
   "clean_image": {
-    "sha256": "1ebc4fb64a4d02ff8c037264b773587e0c61d3159933b980b4adb0072a371e28",
-    "md5": "3071761abd198ce21ba09af0158d11b1"
+    "sha256": "c8cda3f8a6d47d9709e87ff7f2fad07740abb21ba01e2a521cc3603133097464",
+    "md5": "18f68332eaea7afe006e5da00dc0e110"
   },
   "flash_page": "https://dephia31.github.io/dpReader31/",
-  "previous_version": "1.8.5-vn",
-  "notes_en": "Battery readings come from the fuel gauge and update while a book page is open.\nAutomatic charge termination stays enabled while the screen is locked."
+  "previous_version": "1.8.6-vn",
+  "notes_en": "Refined reader text tones and page-turn effects.\nMore compact default layout while preserving saved preferences.\nImproved AI controls and slow-response messages.\nClock and battery update with page turns."
 }
