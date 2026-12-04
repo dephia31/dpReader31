@@ -1,14 +1,14 @@
 {
   "schema": 1,
   "edition": "love-book",
-  "version": "1.8.7-love-vn",
+  "version": "1.8.6-love-vn",
   "project": "Kiikoread_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "layout": "metalio-s31-dual-5m-v1",
   "minimum_base_version": "1.4.2",
   "usb_only": false,
   "url": "https://dephia31.github.io/dpReader31/releases/love-book/dpReader_metalio47_firmware.bin",
-  "notes": "Tinh chỉnh sắc độ và hiệu ứng lật trang chữ.\nBố cục đọc mặc định gọn hơn, giữ các tùy chọn đã lưu.\nCải thiện thao tác AI và thông báo phản hồi chậm.\nĐồng hồ và pin cập nhật cùng lần lật trang.",
+  "notes": "Mức pin được cập nhật từ bộ đo pin, kể cả khi đang dừng ở một trang sách.\nDuy trì chế độ tự ngắt sạc khi khóa màn hình.",
   "usb_parts": {
     "bootloader.bin": {
       "size": 18688,
@@ -22,18 +22,18 @@
     },
     "storage-empty.bin": {
       "size": 5898240,
-      "sha256": "235df306b50b20c289fe6a2ed482ce5ef275d6e82c73891a6a016f72e2b84388",
-      "md5": "6eb33f26d57b3a4018b792f02b664f56"
+      "sha256": "6b3349d9afcb4324aa90393d1da662150729c83bf18ded3b6329949c2b8b7036",
+      "md5": "b61f27b77bc4d47f7f68ef793b3dd57e"
     }
   },
-  "size": 3984432,
-  "sha256": "7f20293a31aa66f373a8cef3a403eb2f7bae27bfe6e6270b5c36099572f2c18b",
-  "md5": "8397ca299960dba248a0d8c80d317fc3",
+  "size": 3982656,
+  "sha256": "31e50a8f11bbbb19c4c7ae323b85257be7c4e68e3b158064039625bd5472d5a1",
+  "md5": "b18000c9613e3ca3c4a772e0ed10224a",
   "clean_image": {
-    "sha256": "231f33746a6474ac9e592758692bb1534f94799097c8130146285526317c4fb5",
-    "md5": "5b70d207a8ca5a771b033cf1f6d63ac0"
+    "sha256": "0816f93b3e14283929747b60a58acbed050f4c77cc798eec657761ed390a331c",
+    "md5": "de7269e266750218a86c9a1d0bd8d875"
   },
   "flash_page": "https://dephia31.github.io/dpReader31/",
-  "previous_version": "1.8.6-love-vn",
-  "notes_en": "Refined reader text tones and page-turn effects.\nMore compact default layout while preserving saved preferences.\nImproved AI controls and slow-response messages.\nClock and battery update with page turns."
+  "previous_version": "1.8.5-love-vn",
+  "notes_en": "Battery readings come from the fuel gauge and update while a book page is open.\nAutomatic charge termination stays enabled while the screen is locked."
 }
