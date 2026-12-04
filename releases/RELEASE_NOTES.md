@@ -1,14 +1,3 @@
-## dpReader 1.8.7 · Metalio 4.7 (ESP32-S31) · Full & Love Book
-
-- Tinh chỉnh sắc độ và hiệu ứng lật trang chữ trong trình đọc; căn lại phần trăm pin, biểu tượng pin và đồng hồ. Đồng hồ và pin trên trang đọc được cập nhật cùng lần lật trang.
-- Bố cục đọc mặc định gọn hơn với lề 12 px, giãn dòng −20%, giãn ký tự −1 px, giãn đoạn 10% và khoảng cách từ −3 px; giữ các tùy chọn đã lưu.
-- Tăng vùng chạm thao tác AI, báo rõ khi hủy yêu cầu hoặc máy chủ phản hồi chậm và tăng thời gian chờ phản hồi. Tăng tương phản chữ ở trang Thống kê đọc sách.
-- Refines reader text tones and page-turn effects, aligns battery and clock indicators, and updates the reading-page clock and battery together with page turns.
-- Uses a more compact default reading layout: 12 px margins, −20% line spacing, −1 px character spacing, 10% paragraph spacing and −3 px word spacing; saved preferences are preserved.
-- Enlarges AI action touch targets, clarifies cancellation and slow-server messages, and allows more response time. Increases text contrast on Reading Statistics.
-
-Firmware source commit `cf9ce9af29ae41e928372e56ecb1bac6c0171f97`.
-
 ## dpReader 1.8.6 · Metalio 4.7 (ESP32-S31) · Full & Love Book
 
 - Mức pin được cập nhật từ bộ đo pin, kể cả khi đang dừng ở một trang sách.
