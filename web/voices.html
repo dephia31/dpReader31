@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
+  <title>dpReader Voices &amp; Hướng dẫn cài đặt AI — dpVTTS &amp; API Key</title>
+  <link rel="stylesheet" href="red-studio.css?v=10">
+</head>
+<body>
+  <div class="guide-container">
+    <div class="guide-topbar">
+      <a id="back-to-flasher" class="guide-back" href="./index.html" data-en="← Back to Web Flasher">← Quay lại Trình nạp Firmware</a>
+      <nav id="language-switch" class="language-switch" style="margin-block:0" aria-label="Ngôn ngữ trang">
+        <a id="language-vi" href="?lang=vi" lang="vi">Tiếng Việt</a>
+        <a id="language-en" href="?lang=en" lang="en">English</a>
+      </nav>
+    </div>
+
+    <header style="margin-bottom:0">
+      <div class="brand"><img class="brand-logo" src="assets/dpreader-logo-red-studio.png" width="512" height="176" alt="dpReader"><small>VOICES &amp; AI GUIDE</small></div>
+      <div class="hero-eyebrow" data-en="DPVTTS OFFLINE VOICES · CUSTOM .VTTS · AI API SETUP">GIỌNG ĐỌC OFFLINE DPVTTS · TỰ TẠO .VTTS · CÀI ĐẶT API TRỢ LÝ AI</div>
+      <h1 data-en="Voices Pack &amp; AI Assistant Setup Guide">Tải Voices &amp; Hướng dẫn cài đặt Voices, API AI</h1>
+      <p data-en="Download offline Vietnamese &amp; bilingual Vietnamese–English voices for dpReader Plus, learn how to install or create custom .vtts voice models, and configure your AI Assistant API key in 15 seconds.">Tải trọn bộ giọng đọc offline Tiếng Việt &amp; Việt–Anh cho dpReader Plus, xem hướng dẫn chép vào máy / tự tạo giọng <code>.vtts</code> riêng, và cài API Key cho Trợ lý AI trong 15 giây.</p>
+      <div class="guide-nav">
+        <a href="#download-voices" data-en="1. Download Voices">1. Tải bộ Voices</a>
+        <a href="#install-voices" data-en="2. Install onto Reader">2. Cài Voices vào máy</a>
+        <a href="#make-voices" data-en="3. Create Custom .vtts">3. Cách tự làm Voices (.vtts)</a>
+        <a href="#setup-ai" data-en="4. AI API Key Setup">4. Lấy &amp; Cài API AI</a>
+      </div>
+    </header>
+
+    <!-- 1. TẢI BỘ VOICES -->
+    <section id="download-voices" class="card">
+      <div class="card-title">
+        <div><span class="step">1</span> <span data-en="Download Offline dpVTTS Voices Pack">Tải bộ giọng đọc Offline dpVTTS (Plus)</span></div>
+      </div>
+
+      <div class="voices-hero" style="margin-bottom:16px">
+        <div class="voices-hero-top">
+          <div class="voices-hero-copy">
+            <div class="voices-hero-eyebrow" data-en="ALL-IN-ONE BUNDLE (RECOMMENDED)">GÓI ĐẦY ĐỦ (KHUYÊN DÙNG)</div>
+            <h2 data-en="dpReader-voices-vtts.zip (4 Voices + English Lexicon)">dpReader-voices-vtts.zip (Đủ 4 giọng + Từ điển Anh)</h2>
+            <p data-en="Extracts directly into a ready-to-copy voices/ folder containing all 4 quantized .vtts voices, lex_en.bin, and setup notes. Size: 7.54 MiB (7,904,819 bytes).">Giải nén ra sẵn thư mục <code>voices/</code> chứa đủ 4 giọng đọc + <code>lex_en.bin</code> + hướng dẫn. Dung lượng: <strong>7.54 MiB</strong> (7,904,819 bytes).</p>
+          </div>
+          <div class="voices-hero-actions">
+            <a class="btn btn-primary" href="./voices/dpReader-voices-vtts.zip" download data-en="⬇ Download Full ZIP (7.54 MiB)">⬇ Tải trọn bộ ZIP (7.54 MiB)</a>
+          </div>
+        </div>
+        <div class="provider-meta">SHA-256: 3d7103798c08a909cb222491e11571af3dca218328635fef82561491ac435f71</div>
+      </div>
+
+      <p style="color:var(--text-secondary);font-size:13px" data-en="Or download individual files below (recommended for Wi-Fi Transfer if you only want 1–2 voices):">Hoặc tải lẻ từng tệp bên dưới (tiện khi muốn upload nhanh 1–2 giọng qua Wi-Fi):</p>
+
+      <div class="voice-table-wrap">
+        <table class="voice-table">
+          <thead>
+            <tr>
+              <th data-en="File">Tệp tin</th>
+              <th data-en="Description">Mô tả</th>
+              <th data-en="Size">Dung lượng</th>
+              <th data-en="Download">Tải về</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>vtts-vien-nuen-m-v0.13.q8.vtts</code></td>
+              <td data-en="Female Vietnamese–English (M · richer prosody, recommended; requires lex_en.bin)">Nữ Việt–Anh bản M (ngữ điệu hay, khuyên dùng · cần kèm <code>lex_en.bin</code>)</td>
+              <td>2.46 MiB</td>
+              <td><a href="./voices/vtts-vien-nuen-m-v0.13.q8.vtts" download data-en="Download">Tải xuống</a></td>
+            </tr>
+            <tr>
+              <td><code>vtts-vien-nuen-s-v0.13.q8.vtts</code></td>
+              <td data-en="Female Vietnamese–English (S · lightweight &amp; fastest; requires lex_en.bin)">Nữ Việt–Anh bản S (nhẹ, phản hồi nhanh nhất · cần kèm <code>lex_en.bin</code>)</td>
+              <td>1.15 MiB</td>
+              <td><a href="./voices/vtts-vien-nuen-s-v0.13.q8.vtts" download data-en="Download">Tải xuống</a></td>
+            </tr>
+            <tr>
+              <td><code>vtts-vien-nu10-m-v0.11.q8.vtts</code></td>
+              <td data-en="Female Vietnamese-only (M · natural Vietnamese reading)">Nữ Tiếng Việt bản M (đọc thuần tiếng Việt tự nhiên)</td>
+              <td>2.46 MiB</td>
+              <td><a href="./voices/vtts-vien-nu10-m-v0.11.q8.vtts" download data-en="Download">Tải xuống</a></td>
+            </tr>
+            <tr>
+              <td><code>vtts-vien-nu10-s-v0.11.q8.vtts</code></td>
+              <td data-en="Female Vietnamese-only (S · compact &amp; fast)">Nữ Tiếng Việt bản S (gọn nhẹ, tốc độ cao)</td>
+              <td>1.15 MiB</td>
+              <td><a href="./voices/vtts-vien-nu10-s-v0.11.q8.vtts" download data-en="Download">Tải xuống</a></td>
+            </tr>
+            <tr>
+              <td><code>lex_en.bin</code></td>
+              <td data-en="English pronunciation lexicon (required in /sdcard/voices/ for nuen bilingual voices)">Từ điển phát âm tiếng Anh (bắt buộc có trong <code>/sdcard/voices/</code> khi dùng giọng Việt–Anh <code>nuen</code>)</td>
+              <td>1.77 MiB</td>
+              <td><a href="./voices/lex_en.bin" download data-en="Download">Tải xuống</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="note-box">
+        <strong data-en="Checksums &amp; Open-Source Licenses:">Kiểm tra mã băm &amp; Giấy phép mã nguồn mở:</strong>
+        <a href="./voices/SHA256SUMS.txt" target="_blank">SHA256SUMS.txt</a> ·
+        <a href="./voices/HUONG_DAN_CAI_VOICE.txt" target="_blank">HUONG_DAN_CAI_VOICE.txt</a> ·
+        <a href="./voices/LICENSE-vtts.txt" target="_blank">LICENSE-vtts.txt (Apache-2.0)</a> ·
+        <a href="./voices/NOTICE-vtts.txt" target="_blank">NOTICE-vtts.txt</a> ·
+        <a href="./voices/cmudict.txt" target="_blank">cmudict.txt (BSD-2)</a>
+      </div>
+    </section>
+
+    <!-- 2. CÁCH CÀI VOICES VÀO MÁY -->
+    <section id="install-voices" class="card">
+      <div class="card-title">
+        <div><span class="step">2</span> <span data-en="How to Install Voices onto Your dpReader">Cách cài đặt bộ Voices vào máy đọc sách</span></div>
+      </div>
+
+      <div class="guide-toc-grid">
+        <div class="provider-card">
+          <h4><span data-en="Method 1 — Via microSD Card">Cách 1 — Chép qua thẻ nhớ microSD</span> <span class="provider-badge" data-en="Fastest">Khuyên dùng</span></h4>
+          <ol class="step-list">
+            <li data-en="Download dpReader-voices-vtts.zip above and extract it on your computer.">Tải gói <code>dpReader-voices-vtts.zip</code> ở trên rồi giải nén ra thư mục <code>voices/</code>.</li>
+            <li data-en="Insert your reader's microSD card into your computer.">Tháo thẻ nhớ microSD từ máy đọc sách gắn vào máy tính.</li>
+            <li data-en="Copy the voices folder directly to the root of the microSD card so the path is /sdcard/voices/*.vtts and /sdcard/voices/lex_en.bin (do not nest /voices/voices/).">Chép thư mục <code>voices</code> vào <strong>thư mục gốc</strong> của thẻ nhớ sao cho đường dẫn đúng là <code>/sdcard/voices/*.vtts</code> và <code>/sdcard/voices/lex_en.bin</code> (tránh lồng nhầm <code>/voices/voices/</code>).</li>
+            <li data-en="Re-insert the card, open any book, and tap the Play (▶) button at the bottom-right above the menu bar.">Lắp thẻ lại vào máy, mở sách bất kỳ và bấm nút <strong>Play (▶)</strong> ở góc dưới phải (phía trên thanh menu đọc sách) để nghe đọc.</li>
+          </ol>
+        </div>
+
+        <div class="provider-card">
+          <h4><span data-en="Method 2 — Wireless via Wi-Fi Transfer">Cách 2 — Tải không dây qua Truyền sách Wi-Fi</span></h4>
+          <ol class="step-list">
+            <li data-en="On the reader, open Wi-Fi Transfer from the Home screen.">Trên máy đọc sách, mở tính năng <strong>Truyền sách Wi-Fi</strong>.</li>
+            <li data-en="Open the http://192.168.x.x address shown on screen from your phone or PC browser.">Dùng trình duyệt trên điện thoại hoặc máy tính mở địa chỉ <code>http://192.168.x.x</code> hiển thị trên màn hình máy.</li>
+            <li data-en="Switch to the SD Card tab, click New Folder, and name it voices.">Chuyển sang tab <strong>Thẻ nhớ</strong>, bấm <strong>Tạo thư mục mới</strong> và đặt tên đúng là <code>voices</code>.</li>
+            <li data-en="Open /voices and upload your chosen *.vtts files plus lex_en.bin.">Mở thư mục <code>/voices</code> vừa tạo và tải lần lượt các tệp <code>*.vtts</code> cùng <code>lex_en.bin</code> lên.</li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="note-box">
+        <strong data-en="Switching Voices &amp; Bluetooth Audio:">Đổi giọng đọc &amp; Kết nối tai nghe Bluetooth:</strong>
+        <span data-en="While listening, tap the bottom TTS bar or go to Settings → Audio &amp; BT Headphones to switch voices, adjust reading speed (0.75x–1.50x), pair Bluetooth headphones, or enable Pocket Listen (screen off while reading aloud).">Khi đang nghe TTS, chạm thanh điều khiển TTS hoặc vào <strong>Cài đặt → Âm thanh &amp; Tai nghe BT</strong> để đổi giọng, chỉnh tốc độ đọc, ghép đôi tai nghe Bluetooth hoặc bật chế độ Nghe bỏ túi (tắt màn hình vẫn đọc tiếp).</span>
+      </div>
+    </section>
+
+    <!-- 3. CÁCH TỰ LÀM VOICES (.VTTS) -->
+    <section id="make-voices" class="card">
+      <div class="card-title">
+        <div><span class="step">3</span> <span data-en="How to Create Your Own Custom .vtts Voice Model">Hướng dẫn cụ thể cách tự làm / đóng gói Voices (.vtts)</span></div>
+      </div>
+
+      <p style="color:var(--text-secondary);font-size:13.5px;margin-bottom:12px" data-en="dpReader's offline TTS engine is powered by the open-source tuanpmt/vtts runtime (VITS distilled + Vocos 22.05 kHz decoder, int8 per-channel quantized). Anyone can train or export a custom voice and drop the .vtts file into /sdcard/voices/.">Bộ đọc offline <strong>dpVTTS</strong> trên dpReader sử dụng nhân mã nguồn mở <a href="https://github.com/tuanpmt/vtts" target="_blank" rel="noopener">tuanpmt/vtts</a> (kiến trúc VITS chưng cất + bộ giải mã Vocos <strong>22,050 Hz</strong>, trọng số lượng tử hóa <code>int8</code>). Bạn hoàn toàn có thể tự huấn luyện giọng đọc cá nhân hóa hoặc chuyển đổi mô hình và chép vào <code>/sdcard/voices/</code>.</p>
+
+      <div class="note-box" style="margin-top:0;margin-bottom:14px">
+        <strong data-en="Firmware Requirements for Custom .vtts Files:">Yêu cầu kỹ thuật để máy nhận diện tệp <code>.vtts</code>:</strong>
+        <ul class="step-list" style="margin-top:8px;margin-bottom:0">
+          <li data-en="File format: VTTS v1 binary (.vtts), Vocos streaming decoder, 22,050 Hz sample rate, int8 quantized (q8)."><strong>Định dạng:</strong> Nhị phân <code>VTTS</code> v1 (<code>.vtts</code>), bộ giải mã <code>Vocos</code> (hỗ trợ streaming), tần số lấy mẫu <code>22,050 Hz</code>, lượng tử hóa <code>int8</code> (<code>q8</code>).</li>
+          <li data-en="Token set supported out of the box: v1 (65 tokens, Vietnamese-only) or vi-en (107 tokens, bilingual Vietnamese–English; requires lex_en.bin in /sdcard/voices/)."><strong>Bộ âm vị hỗ trợ:</strong> <code>v1</code> (65 token thuần Tiếng Việt) hoặc <code>vi-en</code> (107 token song ngữ Việt–Anh, đặt kèm <code>lex_en.bin</code> trong <code>/sdcard/voices/</code>).</li>
+          <li data-en="File size &amp; naming: 64 KB to 8 MB max (S model ~1.15 MB, M model ~2.46 MB). Name must end with .vtts and live directly in /sdcard/voices/ (or /sdcard/tts/)."><strong>Dung lượng &amp; vị trí:</strong> Từ <strong>64 KB đến tối đa 8 MB</strong> (khuyên dùng bản <code>s</code> ~1.15 MB hoặc <code>m</code> ~2.46 MB để đọc mượt không giật). Đặt trực tiếp trong <code>/sdcard/voices/ten-giong.vtts</code>.</li>
+        </ul>
+      </div>
+
+      <ol class="step-list">
+        <li>
+          <strong data-en="Step 1 — Prepare clean voice recordings &amp; transcript:">Bước 1 — Chuẩn bị dữ liệu thu âm &amp; văn bản (Dataset):</strong>
+          <span data-en="Record 1–5 hours of clean speech in a quiet room (no background music/echo), split into 2–10 second sentences in WAV mono 22,050 Hz 16-bit PCM format, paired with a UTF-8 metadata.csv file (filename|normalized sentence text).">Thu âm khoảng <strong>1–5 giờ</strong> giọng đọc rõ ràng trong phòng yên tĩnh (không tạp âm, không tiếng vang), cắt thành từng câu dài 2–10 giây ở chuẩn <code>WAV mono · 22,050 Hz · 16-bit PCM</code>, kèm tệp danh sách UTF-8 <code>metadata.csv</code> dạng <code>ten_file|nội dung câu đã chuẩn hóa</code>.</span>
+        </li>
+        <li>
+          <strong data-en="Step 2 — Set up the vtts training toolchain (PC with NVIDIA GPU):">Bước 2 — Cài đặt bộ công cụ <code>vtts</code> trên máy tính có GPU:</strong>
+          <div class="code-block">git clone https://github.com/tuanpmt/vtts.git
+cd vtts
+python3 -m venv .venv &amp;&amp; source .venv/bin/activate
+pip install -e ".[train]"</div>
+        </li>
+        <li>
+          <strong data-en="Step 3 — Preprocess &amp; train/distill a VITS-Vocos model (size s or m):">Bước 3 — Tiền xử lý &amp; huấn luyện / chưng cất (distill) sang kích thước <code>s</code> hoặc <code>m</code>:</strong>
+          <span data-en="Use the vi-en (bilingual, 107 tokens + prosody) or v1 (65 tokens) front-end in vtts to prepare phoneme IDs, then train a student VITS-Vocos checkpoint following the repository's training/distillation pipeline (s = ~1.15 MB fastest on ESP32-S31, m = ~2.46 MB richer prosody).">Chọn front-end <code>vi-en</code> (107 token Việt–Anh có nhánh ngữ điệu <code>prosody</code>) hoặc <code>v1</code> (65 token thuần Việt) để chuyển văn bản sang chuỗi âm vị, sau đó huấn luyện hoặc chưng cất từ mô hình giáo viên VITS theo pipeline của <code>tuanpmt/vtts</code> với cấu hình nhẹ (<code>s</code> hoặc <code>m</code>) để vừa RAM/tốc độ của chip ESP32-S31.</span>
+        </li>
+        <li>
+          <strong data-en="Step 4 — Quantize to int8 (.q8.vtts) &amp; test on PC:">Bước 4 — Xuất &amp; lượng tử hóa sang <code>int8</code> (<code>.q8.vtts</code>), nghe thử trước trên PC:</strong>
+          <span data-en="Export the trained PyTorch checkpoint to VTTS v1 format with per-channel int8 quantization (q8) and Vocos decoder, then test locally with the vtts_say CLI (passing lex_en.bin if vi-en) to verify pronunciation, speed, and volume before copying to the reader.">Xuất checkpoint sang định dạng nhị phân <code>VTTS</code> v1 với lượng tử hóa <code>int8</code> theo kênh (<code>q8</code>) và bộ giải mã <code>Vocos</code>. Chạy thử bằng công cụ dòng lệnh <code>vtts_say</code> trên máy tính (kèm <code>lex_en.bin</code> nếu là giọng <code>vi-en</code>) để kiểm tra phát âm, độ tự nhiên và độ ổn định trước khi chép vào máy đọc sách.</span>
+        </li>
+        <li>
+          <strong data-en="Step 5 — Copy .vtts to /sdcard/voices/ on your dpReader:">Bước 5 — Chép vào <code>/sdcard/voices/</code> trên thẻ nhớ:</strong>
+          <span data-en="Ensure the file size is under 8 MB, rename it clearly (e.g. my-voice-m.q8.vtts), copy it into /sdcard/voices/ (alongside lex_en.bin if using vi-en), and select it in Settings → Audio &amp; BT Headphones or the Reader TTS panel.">Đảm bảo tệp nặng <strong>dưới 8 MB</strong>, đặt tên dễ nhớ kết thúc bằng <code>.vtts</code> (ví dụ <code>giong-cua-toi.q8.vtts</code>), chép vào <code>/sdcard/voices/</code> (cùng <code>lex_en.bin</code> nếu là giọng Việt–Anh) rồi chọn giọng mới trong <strong>Cài đặt → Âm thanh &amp; Tai nghe BT</strong> hoặc ngay trong bảng TTS khi đọc sách.</span>
+        </li>
+      </ol>
+    </section>
+
+    <!-- 4. HƯỚNG DẪN LẤY & CÀI API CHO AI -->
+    <section id="setup-ai" class="card">
+      <div class="card-title">
+        <div><span class="step">4</span> <span data-en="How to Get an AI API Key &amp; Configure dpReader AI">Hướng dẫn lấy API Key &amp; Cài đặt Trợ lý AI</span></div>
+      </div>
+
+      <p style="color:var(--text-secondary);font-size:13.5px" data-en="dpReader AI lets you look up words/passages while reading, chat freely on any topic, and talk hands-free with Push-to-Talk voice (Plus). Choose one of the 4 supported providers below (Google Gemini or Groq offer generous free tiers):">Trợ lý AI trên dpReader hỗ trợ tra cứu từ/đoạn văn ngay trong sách, chat tự do mọi chủ đề, và đàm thoại bằng giọng nói <strong>Push-to-Talk</strong> (trên bản Plus). Chọn 1 trong 4 nhà cung cấp dưới đây để lấy API Key (<strong>Gemini</strong> và <strong>Groq</strong> đều có gói miễn phí rất hào phóng):</p>
+
+      <div class="provider-grid">
+        <div class="provider-card">
+          <h4><span>1. Google Gemini</span> <span class="provider-badge" data-en="Recommended · Free">Khuyên dùng · Miễn phí</span></h4>
+          <div class="provider-meta">Link: <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">aistudio.google.com/apikey ↗</a></div>
+          <div class="provider-meta">Preset: Gemini Native · Model: <code>gemini-flash-lite-latest</code></div>
+          <ol class="step-list" style="margin-top:4px">
+            <li data-en="Open Google AI Studio and sign in with your Google account.">Mở link trên và đăng nhập bằng tài khoản Google.</li>
+            <li data-en="Click Create API key → select or create a Google Cloud project.">Bấm <strong>Create API key</strong> → chọn hoặc tạo mới 1 Project.</li>
+            <li data-en="Copy the key starting with AIza.... Supports Google Search + direct voice Push-to-Talk.">Copy mã bắt đầu bằng <code>AIza...</code>. Hỗ trợ cả Tìm kiếm Google và Push-to-Talk trực tiếp.</li>
+          </ol>
+        </div>
+
+        <div class="provider-card">
+          <h4><span>2. Groq Cloud</span> <span class="provider-badge" data-en="Ultra Fast · Free">Siêu nhanh · Miễn phí</span></h4>
+          <div class="provider-meta">Link: <a href="https://console.groq.com/keys" target="_blank" rel="noopener">console.groq.com/keys ↗</a></div>
+          <div class="provider-meta">Preset: Groq · Model: <code>llama-3.3-70b-versatile</code></div>
+          <ol class="step-list" style="margin-top:4px">
+            <li data-en="Open Groq Console and sign in with Google or GitHub.">Mở link trên và đăng nhập bằng Google hoặc GitHub.</li>
+            <li data-en="Go to API Keys → click Create API Key and give it a name.">Vào mục <strong>API Keys</strong> → bấm <strong>Create API Key</strong>.</li>
+            <li data-en="Copy the gsk_... key. Also supports fast Whisper voice transcription automatically.">Copy mã bắt đầu bằng <code>gsk_...</code>. Tự hỗ trợ nhận giọng nói <code>whisper-large-v3-turbo</code>.</li>
+          </ol>
+        </div>
+
+        <div class="provider-card">
+          <h4><span>3. OpenRouter</span> <span class="provider-badge" data-en="Multi-model · Free/Paid">Đa model · Có bản Free</span></h4>
+          <div class="provider-meta">Link: <a href="https://openrouter.ai/keys" target="_blank" rel="noopener">openrouter.ai/keys ↗</a></div>
+          <div class="provider-meta">Preset: OpenRouter · Model: <code>google/gemini-2.5-flash</code></div>
+          <ol class="step-list" style="margin-top:4px">
+            <li data-en="Sign in at OpenRouter → open Keys → click Create Key.">Đăng nhập OpenRouter → vào mục <strong>Keys</strong> → bấm <strong>Create Key</strong>.</li>
+            <li data-en="Copy the sk-or-v1-... token.">Copy mã bắt đầu bằng <code>sk-or-v1-...</code>.</li>
+            <li data-en="Tip: append :free to supported model IDs for free usage.">Mẹo: thêm hậu tố <code>:free</code> vào tên model nếu muốn dùng các model miễn phí.</li>
+          </ol>
+        </div>
+
+        <div class="provider-card">
+          <h4><span>4. OpenAI Platform</span> <span class="provider-badge paid" data-en="Pay-as-you-go">Trả phí theo lượt</span></h4>
+          <div class="provider-meta">Link: <a href="https://platform.openai.com/api-keys" target="_blank" rel="noopener">platform.openai.com/api-keys ↗</a></div>
+          <div class="provider-meta">Preset: OpenAI · Model: <code>gpt-4o-mini</code></div>
+          <ol class="step-list" style="margin-top:4px">
+            <li data-en="Sign in to OpenAI → Settings → Billing to add credits (min $5).">Đăng nhập OpenAI → vào <strong>Settings → Billing</strong> nạp tối thiểu $5.</li>
+            <li data-en="Go to API keys → click Create new secret key.">Vào mục <strong>API keys</strong> → bấm <strong>Create new secret key</strong>.</li>
+            <li data-en="Copy the sk-... key. Supports gpt-4o-mini and Whisper STT.">Copy mã bắt đầu bằng <code>sk-...</code>. Hỗ trợ cả <code>whisper-1</code> cho giọng nói.</li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="guide-toc-grid" style="margin-top:16px">
+        <div class="provider-card">
+          <h4><span data-en="Enter Key via Phone (Fastest · 15s)">Cách A — Dán Key từ điện thoại qua Wi-Fi</span> <span class="provider-badge" data-en="Recommended">Nhanh nhất</span></h4>
+          <ol class="step-list">
+            <li data-en="On the reader, go to Settings → AI Assistant → Configure via Web (WiFi Transfer).">Trên máy đọc sách vào <strong>Cài đặt → Trợ lý AI → Cấu hình qua Web (WiFi Transfer)</strong>.</li>
+            <li data-en="Open the http://192.168.x.x URL on your phone/PC (same Wi-Fi network).">Mở địa chỉ <code>http://192.168.x.x</code> trên điện thoại hoặc máy tính (cùng Wi-Fi).</li>
+            <li data-en="Select the AI Assistant section, check Enable AI Assistant, pick your Provider Preset, paste your API Key, and click Save AI Config.">Mở mục <strong>Trợ lý AI</strong> trên web, tích <strong>Bật Trợ lý AI</strong>, chọn <strong>Preset</strong> tương ứng, dán <strong>API Key</strong> và bấm <strong>Lưu cấu hình AI</strong>.</li>
+            <li data-en="Tap Test AI Connection on the reader to confirm!">Bấm <strong>Kiểm tra kết nối AI</strong> trên máy đọc sách để xác nhận thông suốt.</li>
+          </ol>
+        </div>
+
+        <div class="provider-card">
+          <h4><span data-en="Enter Key Directly &amp; Use AI on Device">Cách B — Nhập trên máy &amp; Mẹo sử dụng AI</span></h4>
+          <ol class="step-list">
+            <li data-en="Go to Settings → AI Assistant → enable AI Assistant → tap a Preset button (Gemini / Groq / OpenRouter / OpenAI) → tap API Key to type it in → tap Test AI Connection.">Vào <strong>Cài đặt → Trợ lý AI</strong> → bật <strong>Bật Trợ lý AI</strong> → chạm nút Preset (<code>Gemini</code> / <code>Groq</code> / <code>OpenRouter</code> / <code>OpenAI</code>) → chạm dòng <strong>API Key</strong> để nhập → bấm <strong>Kiểm tra kết nối AI</strong>.</li>
+            <li data-en="While reading: highlight any word/paragraph and tap Ask AI, or open the Reader menu → AI icon to ask anything freely."><strong>Khi đọc sách:</strong> bôi đen từ/đoạn văn bấm <strong>Hỏi AI</strong>, hoặc bấm biểu tượng <strong>AI</strong> trong menu đọc sách để hỏi đáp tự do.</li>
+            <li data-en="Voice Push-to-Talk (Plus): open AI Assistant and tap Speak (or hold the side AI button) to ask by voice, and enable the Speaker icon for offline dpVTTS read-aloud replies."><strong>Đàm thoại giọng nói (Plus):</strong> bấm nút <strong>Nói</strong> (hoặc nhấn giữ phím cứng <strong>AI</strong> bên hông) để hỏi bằng giọng nói, và bật biểu tượng <strong>Loa</strong> để AI tự đọc câu trả lời bằng giọng <code>dpVTTS</code>.</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <span data-en="Project">Dự án</span> <a href="https://github.com/dephia31/dpReader31" target="_blank">dpReader31</a> · Firmware Metalio 4.7 Plus (ESP32-S31) · <span data-en="Open Source Apache-2.0">Mã nguồn mở Apache-2.0</span>
+    </footer>
+  </div>
+
+  <script>
+  (() => {
+    const url = new URL(window.location.href);
+    const english = url.searchParams.get("lang") === "en";
+    for (const language of ["vi", "en"]) {
+      const link = document.getElementById(`language-${language}`);
+      const dest = new URL(url);
+      if (language === "en") dest.searchParams.set("lang", "en");
+      else dest.searchParams.delete("lang");
+      link.href = dest.href;
+      if (english === (language === "en")) link.setAttribute("aria-current", "page");
+    }
+    if (!english) return;
+    document.documentElement.lang = "en";
+    document.title = "dpReader Voices Pack & AI API Setup Guide";
+    const back = document.getElementById("back-to-flasher");
+    if (back) back.href = "./index.html?lang=en";
+    document.querySelectorAll("[data-en]").forEach((el) => {
+      el.textContent = el.getAttribute("data-en");
+    });
+    document.getElementById("language-switch").setAttribute("aria-label", "Page language");
+  })();
+  </script>
+</body>
+</html>

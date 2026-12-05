@@ -112,7 +112,18 @@
   "Email liên hệ lại (tùy chọn)": "Reply email (optional)",
   "Nội dung mô tả": "Description",
   "Đính kèm file log trên thẻ nhớ (tùy chọn)": "Attach log file from microSD (optional)",
-  "Gửi góp ý / báo lỗi": "Send feedback / report"
+  "Gửi góp ý / báo lỗi": "Send feedback / report",
+  "DPVTTS OFFLINE & TRỢ LÝ AI": "DPVTTS OFFLINE & AI ASSISTANT",
+  "🔊 Tải bộ giọng đọc Voices & Hướng dẫn cài đặt AI": "🔊 Download Voices Pack & AI Setup Guide",
+  "Tải trọn bộ 4 giọng đọc Tiếng Việt & Việt–Anh tự nhiên chạy offline trên máy, kèm hướng dẫn chép/tự tạo Voices (.vtts) và lấy API Key cho Trợ lý AI.": "Download 4 natural offline Vietnamese & Vietnamese–English voices, plus step-by-step guides to install or create custom .vtts voices and set up AI API keys.",
+  "⬇ Tải trọn bộ Voices (.zip · 7.5 MB)": "⬇ Download Full Voices Pack (.zip · 7.5 MB)",
+  "📖 Hướng dẫn làm Voices & Cài API AI →": "📖 Voices & AI API Guide →",
+  "Tải lẻ nhanh:": "Quick single files:",
+  "Nữ Việt–Anh M (2.5 MB)": "Female VI–EN M (2.5 MB)",
+  "Nữ Việt–Anh S (1.1 MB)": "Female VI–EN S (1.1 MB)",
+  "Nữ Tiếng Việt M (2.5 MB)": "Female VI M (2.5 MB)",
+  "Nữ Tiếng Việt S (1.1 MB)": "Female VI S (1.1 MB)",
+  "Từ điển Anh lex_en.bin (1.8 MB)": "English Lexicon lex_en.bin (1.8 MB)"
 }));
   // Translate text nodes without replacing controls or changing firmware URLs.
   const nodes = document.createTreeWalker(document.documentElement, NodeFilter.SHOW_TEXT);
@@ -124,6 +135,8 @@
     if (translation !== undefined) node.nodeValue = node.nodeValue.replace(value, translation);
   }
   document.getElementById("language-switch").setAttribute("aria-label", "Page language");
+  const voicesGuideLink = document.getElementById("voices-guide-link");
+  if (voicesGuideLink) voicesGuideLink.href = "./voices.html?lang=en";
   const fbVer = document.getElementById("fb-version");
   const fbEmail = document.getElementById("fb-email");
   const fbMsg = document.getElementById("fb-message");
