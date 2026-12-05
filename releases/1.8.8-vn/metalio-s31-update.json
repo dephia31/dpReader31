@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "edition": "full",
+  "version": "1.8.8-vn",
+  "project": "Kiikoread_Metalio_S31",
+  "board": "Metalio-EINK4-Plus-S31",
+  "layout": "metalio-s31-dual-5m-v1",
+  "minimum_base_version": "1.4.2",
+  "usb_only": false,
+  "url": "https://dephia31.github.io/dpReader31/releases/dpReader_metalio47_firmware.bin",
+  "notes": "Thêm mục Góp ý & Báo lỗi trực tuyến và trang Giới thiệu Firmware kèm mã QR Web Flash.\nChữ và đường khung Cài đặt, Tập tin đen đậm hơn; sửa lỗi nháy và kẹt trắng màn hình.\nCải tiến chạm/vuốt lật trang, giữ 3 nút cảm ứng mặt trước khi khóa chạm, lưu đệm Tủ sách/Tập tin và hỗ trợ tay lật JX-11.",
+  "usb_parts": {
+    "bootloader.bin": {
+      "size": 18688,
+      "sha256": "416413d3c5d58966f48574a67431986dda8dcc4ea7424dc975467202fab9c2af",
+      "md5": "e69a26a5a9ce88922bdc287b537dd124"
+    },
+    "partitions.bin": {
+      "size": 3072,
+      "sha256": "5fb13c31d7bb5501fe7fbe00b34b12adfe1b304be8b3ce87f277efb613281ade",
+      "md5": "94ea2f661d23db44c71445b089ce5279"
+    },
+    "storage-empty.bin": {
+      "size": 5898240,
+      "sha256": "64c95d97aff0b8e189bae4db65487ad43a3486767a55c13faeac21f27bda9e09",
+      "md5": "03ffc56e0c0357ca6566adb204054699"
+    }
+  },
+  "size": 4093648,
+  "sha256": "e2d6167ead9afe394d30e0f33cc83d6eb8a5d097e64ca0c7fedfb261cc39dfcc",
+  "md5": "6cab8a5ca278683a3fa24d351149c1f1",
+  "clean_image": {
+    "sha256": "da1a428d64ac3b8db39745a13ccef3d79b3953b6e6819a7c0d98e2fa7cd2b417",
+    "md5": "c144e142e3d088078fa2809937fe207c"
+  },
+  "flash_page": "https://dephia31.github.io/dpReader31/",
+  "previous_version": "1.8.6-vn",
+  "notes_en": "Adds online Feedback & Bug Report and About Firmware with a Web Flash QR code.\nMakes Settings/Files text and borders darker and fixes white-screen flash lockups.\nRefines page-turn taps/swipes, keeps 3 front keys active under Touch Lock, caches Library/Files, and supports JX-11 turners."
+}

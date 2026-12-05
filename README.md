@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://dpreader.pages.dev/"><img src="https://img.shields.io/badge/Web%20Flash-C%C3%A0i%20ngay%20tr%C3%AAn%20tr%C3%ACnh%20duy%E1%BB%87t-D52843?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Mở Web Flash để cài dpReader"></a>
-  <a href="https://github.com/dephia31/dpReader31/releases/tag/v1.8.8-vn"><img src="https://img.shields.io/badge/dpReader-1.8.8-222?style=for-the-badge&amp;logo=github" alt="dpReader 1.8.8"></a>
+  <a href="https://github.com/dephia31/dpReader31/releases/tag/v1.8.9-vn"><img src="https://img.shields.io/badge/dpReader-1.8.9-222?style=for-the-badge&amp;logo=github" alt="dpReader 1.8.9"></a>
 </p>
 
 **Cài hoặc cập nhật dpReader ngay trên Chrome hoặc Edge.** Kết nối Metalio bằng cáp USB-C có truyền dữ liệu rồi mở Web Flash. Bạn có thể nạp trực tiếp từ trình duyệt.
@@ -13,7 +13,7 @@
 | :---: | :---: | :---: | :---: |
 | Đầy đủ | I Love Book | New Home | Tủ sách |
 
-## dpReader 1.8.8
+## dpReader 1.8.9
 
 Firmware đọc EPUB và TXT dành cho **Metalio E-Ink 4 Plus 4,7 inch** (`metalio4.7`, ESP32-S31, flash 16 MB).
 
@@ -21,14 +21,14 @@ Firmware đọc EPUB và TXT dành cho **Metalio E-Ink 4 Plus 4,7 inch** (`metal
   <img src="docs/screenshots/showcase/hero.jpg" width="460" alt="dpReader trên Metalio E-Ink 4 Plus">
 </p>
 
-[Web Flash](https://dpreader.pages.dev/) · [Tải firmware 1.8.8](https://github.com/dephia31/dpReader31/releases/tag/v1.8.8-vn)
+[Web Flash](https://dpreader.pages.dev/) · [Tải firmware 1.8.9](https://github.com/dephia31/dpReader31/releases/tag/v1.8.9-vn)
 
-### Điểm mới trên 1.8.8
+### Điểm mới trên 1.8.9
 
-- Thêm mục **Góp ý & Báo lỗi** trực tuyến và trang **Giới thiệu Firmware** kèm mã QR mở nhanh Web Flash.
-- Chữ và đường khung trên **Cài đặt** / **Tập tin** đen đậm, sắc nét hơn; khắc phục dứt điểm lỗi nháy và kẹt trắng màn hình khi điều hướng Cài đặt.
-- Cải tiến chạm 1/4 mép trái để lùi trang, vuốt sang phải/chéo để lùi trang và giữ 3 nút cảm ứng mặt trước hoạt động khi bật Khóa cảm ứng.
-- Lưu đệm **Tủ sách** & **Tập tin** để mở lại tức thì, bổ sung thống kê đọc trong ngày, hỗ trợ tay lật **JX-11** và tăng tốc OTA qua Cloudflare Pages.
+- **Đọc sách ngoại tuyến tiếng Việt & tiếng Anh trên bản Plus**: Hỗ trợ phát qua loa ngoài và tai nghe Bluetooth, kèm điều khiển phát, hẹn giờ tắt và tải bộ giọng đọc Voices ngay trên Web Flash.
+- **Bổ sung `dpMetal Dark 2` & làm mới `dpMetal Bold`**: Nét chữ đều, đậm đẹp hơn mà vẫn giữ tốc độ lật trang nhanh.
+- **Trợ lý AI ổn định & hỏi đáp giọng nói**: Giữ kết nối Wi-Fi ổn định trong suốt phiên AI, hỗ trợ hỏi đáp bằng giọng nói trên bản Plus và làm mới trang **Góp ý**.
+- **Hai phiên bản `Standard` & `Plus`**: Cả hai phiên bản đều giữ giao diện **I Love Book**; nâng cấp OTA từ **Full** tự chuyển lên **Plus**, còn **Love Book** tự chuyển sang **Standard**.
 
 ### 1. Màn hình khóa mới: Ghép bìa Tủ sách (5 kiểu, gồm Bàn Sách & Vòng Tròn) & Bìa sách đang đọc (B1/B3)
 
@@ -90,9 +90,9 @@ Firmware đọc EPUB và TXT dành cho **Metalio E-Ink 4 Plus 4,7 inch** (`metal
   <img src="docs/screenshots/showcase/editions.jpg" width="760" alt="Ba giao diện trang chủ Full Home, Love Book và New Home">
 </p>
 
-- **Full** có Tủ sách dạng bìa, tìm kiếm, sách yêu thích, lịch sử, công cụ quản lý và màn hình khóa **Ghép bìa Tủ sách**. Home Đầy đủ hiển thị sách đang đọc, tiện ích và sách gần đây.
-- **Love Book** dùng trình chọn tệp để mở sách. I Love Book tập trung vào cuốn đang đọc với bìa hé mở, tiến độ và màn hình khóa **Bìa sách đang đọc**.
-- **New Home** có trên cả hai phiên bản. Chạm **Đọc tiếp** để mở sách hoặc chạm vùng **Hôm nay** để xem thống kê. Chọn tại **Cài đặt → Cá nhân hóa → Giao diện**.
+- **Standard** gồm đầy đủ Tủ sách dạng bìa, tìm kiếm, sách yêu thích, lịch sử, trình đọc EPUB/TXT, trợ lý AI (nhập văn bản) và hỗ trợ đủ các kiểu trang chủ (**Đầy đủ**, **I Love Book**, **New Home**).
+- **Plus** kế thừa toàn bộ tính năng của **Standard** và bổ sung **đọc sách ngoại tuyến tiếng Việt & tiếng Anh** qua loa ngoài / tai nghe Bluetooth cùng **hỏi đáp AI bằng giọng nói**.
+- **Giao diện Trang chủ**: Cả **Standard** và **Plus** đều giữ đầy đủ **Đầy đủ**, **I Love Book** và **New Home**. Chạm **Đọc tiếp** để mở sách hoặc chạm vùng **Hôm nay** để xem thống kê. Chọn tại **Cài đặt → Cá nhân hóa → Giao diện**.
 
 ## Đọc sách và theo dõi tiến độ
 
@@ -106,11 +106,11 @@ Tùy chỉnh phông chữ, cỡ chữ, lề, giãn dòng và phím lật trang. 
 ## Cài đặt và cập nhật
 
 1. Sao lưu cấu hình ra microSD. Nếu có thể cần quay về 1.5.1, giữ riêng bản sao lưu trước khi nâng cấp. Bản sao lưu có lựa chọn ngôn ngữ của 1.5.2 dùng định dạng V33.
-2. Mở **Web Flash** bằng trình duyệt hỗ trợ Web Serial, kết nối máy bằng cáp USB-C có truyền dữ liệu và chọn Full hoặc Love Book. Nếu máy không hiện trong danh sách cổng, làm theo hướng dẫn vào BOOT trên trang.
+2. Mở **Web Flash** bằng trình duyệt hỗ trợ Web Serial, kết nối máy bằng cáp USB-C có truyền dữ liệu và chọn **Standard** hoặc **Plus**. Nếu máy không hiện trong danh sách cổng, làm theo hướng dẫn vào BOOT trên trang.
 3. Chọn **Cập nhật ứng dụng** nếu máy đang chạy dpReader 1.4.2 trở lên với bố cục NVS 256 KiB. Chọn **Nạp toàn phần** khi chuyển từ firmware khác, từ 1.4.1 trở xuống hoặc khi cần cứu máy. Nạp toàn phần xóa bộ nhớ trong và giữ nguyên thẻ microSD.
 4. Kiểm tra phiên bản sau khi máy khởi động lại. Với máy đã dùng bố cục tương thích, có thể cập nhật qua Wi-Fi từ 1.4.3 hoặc dùng gói cập nhật microSD.
 
-[Bộ USB Full](releases/dpReader-metalio47-1.8.8-vn-USB.zip) · [Bộ USB Love Book](releases/love-book/dpReader-metalio47-1.8.8-love-vn-USB.zip) · [Hướng dẫn sao lưu](docs/BACKUP_AND_RESTORE.md)
+[Bộ USB Standard](releases/standard/dpReader-metalio47-1.8.9-vn-USB.zip) · [Bộ USB Plus](releases/plus/dpReader-metalio47-1.8.9-plus-vn-USB.zip) · [Hướng dẫn sao lưu](docs/BACKUP_AND_RESTORE.md)
 
 ## Chép sách và đổi ngôn ngữ
 
@@ -122,6 +122,6 @@ Màn Welcome cho chọn **Tiếng Việt** hoặc **English** khi cài mới. Đ
 
 ## English overview
 
-dpReader is EPUB and TXT reading firmware for the **Metalio E-Ink 4 Plus (4.7-inch, ESP32-S31)**. Version **1.7.4** adds the built-in **Vietnamese Telex keyboard**, expands Cover-collage lock screens to **5 styles** (adding **Book Desk** and **Ring** full-bleed multi-cover layouts), adds configurable power-button actions with a **Quick action menu** (Lock / Restart / Power off / Maintenance), and vertically centers rendered book page ink alongside performance optimizations. Choose **Full** for the cover library or **Love Book** for a simpler file-based reading experience.
+dpReader is EPUB and TXT reading firmware for the **Metalio E-Ink 4 Plus (4.7-inch, ESP32-S31)**. Version **1.8.9** introduces the **Standard** and **Plus** editions (both preserving the **I Love Book** home layout), adding **offline Vietnamese and English TTS** over speaker and Bluetooth headphones plus **voice AI** on **Plus**, along with crisp **dpMetal Dark 2** and refreshed **dpMetal Bold** typography, steadier AI Wi-Fi sessions, and a refreshed Feedback screen. Choose **Standard** for core reading and text AI, or **Plus** for offline TTS and voice AI.
 
 [Read the full English guide](README.en.md) · [Open Web Flash in English](https://dephia31.github.io/dpReader31/?lang=en)

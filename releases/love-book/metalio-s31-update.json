@@ -1,39 +1,18 @@
 {
   "schema": 1,
   "edition": "love-book",
-  "version": "1.8.8-love-vn",
+  "version": "1.8.9-love-vn",
   "project": "Kiikoread_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "layout": "metalio-s31-dual-5m-v1",
   "minimum_base_version": "1.4.2",
   "usb_only": false,
-  "url": "https://dephia31.github.io/dpReader31/releases/love-book/dpReader_metalio47_firmware.bin",
-  "notes": "Thêm mục Góp ý & Báo lỗi trực tuyến và trang Giới thiệu Firmware kèm mã QR Web Flash.\nChữ và đường khung Cài đặt, Tập tin đen đậm hơn; sửa lỗi nháy và kẹt trắng màn hình.\nCải tiến chạm/vuốt lật trang, giữ 3 nút cảm ứng mặt trước khi khóa chạm, lưu đệm Tủ sách/Tập tin và hỗ trợ tay lật JX-11.",
-  "usb_parts": {
-    "bootloader.bin": {
-      "size": 18688,
-      "sha256": "9f4f603261588f9138a2ea675fa23cb9b77f9f2dee4dbf30c93ad801824554f0",
-      "md5": "bd395f5cec560a3a8d4b6c410c302d87"
-    },
-    "partitions.bin": {
-      "size": 3072,
-      "sha256": "5fb13c31d7bb5501fe7fbe00b34b12adfe1b304be8b3ce87f277efb613281ade",
-      "md5": "94ea2f661d23db44c71445b089ce5279"
-    },
-    "storage-empty.bin": {
-      "size": 5898240,
-      "sha256": "b947127cbbb73a656fc8536cdafcdc0c08da4f389512a5c492594fe7d885ad0a",
-      "md5": "0ce36118c377c6dd5b16d53b3a31af86"
-    }
-  },
-  "size": 4019712,
-  "sha256": "42f374c6068965637d46f8deea9097d9172864a8860700e32c557b714224b046",
-  "md5": "57feb20017aab8eec1a4f43d423c4fb9",
-  "clean_image": {
-    "sha256": "0f0cc689a9224197e1d4874a639312ff4e31bc42ffb56a6419f6913b482c9523",
-    "md5": "7e1e80180410ae2b0cdd2d0f7eeaf089"
-  },
+  "url": "https://dephia31.github.io/dpReader31/releases/love-book/dpReader_metalio47_standard_ota.bin",
+  "size": 4109040,
+  "sha256": "2185223fcd8f5c5d6ce5a6addfc98df6762eb52fdc7754095cbe108d53e07a75",
+  "md5": "3a7ff27427b606fe4bda0a399f44610b",
+  "notes": "Chuyển sang nhánh Standard và giữ nguyên giao diện I Love Book quen thuộc.\nBổ sung kiểu chữ dpMetal Dark 2 nét đều và làm mới dpMetal Bold đậm đẹp, lật trang nhanh.\nCải thiện phiên Wi-Fi trợ lý AI, trang Góp ý dễ nhìn hơn và có thể chuyển sang Plus để dùng TTS tiếng Việt/Anh.",
+  "notes_en": "Migrates Love Book to Standard while preserving the familiar I Love Book home layout.\nAdds crisp dpMetal Dark 2 and refreshed dpMetal Bold typography with fast page turns.\nImproves AI Wi-Fi sessions, refreshes the Feedback UI, and lets you switch to Plus for Vietnamese/English TTS.",
   "flash_page": "https://dephia31.github.io/dpReader31/",
-  "previous_version": "1.8.6-love-vn",
-  "notes_en": "Adds online Feedback & Bug Report and About Firmware with a Web Flash QR code.\nMakes Settings/Files text and borders darker and fixes white-screen flash lockups.\nRefines page-turn taps/swipes, keeps 3 front keys active under Touch Lock, caches Library/Files, and supports JX-11 turners."
+  "previous_version": "1.8.8-love-vn"
 }

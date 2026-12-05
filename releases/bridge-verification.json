@@ -1,0 +1,77 @@
+{
+  "edition": "plus",
+  "board": "metalio47",
+  "target": "esp32s31",
+  "chip_id": 32,
+  "project": "Kiikoread_Metalio_S31",
+  "version": "1.8.9-vn",
+  "size": 4283808,
+  "sha256": "5dddf194d6ca6347e34d6502f5468ad2e5ac9f0712327582f0ab8ef13ed7db16",
+  "partitions": {
+    "otadata": [
+      1,
+      0,
+      53248,
+      8192
+    ],
+    "phy_init": [
+      1,
+      1,
+      61440,
+      4096
+    ],
+    "ota_0": [
+      0,
+      16,
+      65536,
+      5242880
+    ],
+    "ota_1": [
+      0,
+      17,
+      5308416,
+      5242880
+    ],
+    "storage": [
+      1,
+      129,
+      10551296,
+      5898240
+    ],
+    "nvs": [
+      1,
+      2,
+      16449536,
+      262144
+    ],
+    "coredump": [
+      1,
+      3,
+      16711680,
+      65536
+    ]
+  },
+  "bootloader_offset": 8192,
+  "esptool_stub": false,
+  "free_app_bytes": 959072,
+  "firmware_bin": "dpReader_metalio47_firmware.bin",
+  "experimental_pie_pixels": true,
+  "experimental_text_ripple": true,
+  "dpmetal_white": false,
+  "dpplus_frontlight": true,
+  "experimental_reader_panel37": false,
+  "experimental_shelf37": false,
+  "experimental_fast_reader_panels": false,
+  "experimental_network_probe": false,
+  "experimental_sleep_p14": false,
+  "local_transfer_start_test": false,
+  "automatic_backup": true,
+  "automatic_restore": false,
+  "runtime_memory_validation": "not_performed_by_build",
+  "built": true,
+  "device_flashed": false,
+  "published": false,
+  "freertos_tick_hz": 100,
+  "storage_layout": "nvs256-clean",
+  "usb_clean_install_required_from_legacy": true
+}

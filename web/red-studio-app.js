@@ -37,17 +37,28 @@ let editionReady = false;
 const editionSelect = document.getElementById("firmware-edition");
 const riskAccepted = document.getElementById("risk-accepted");
 const flashReadiness = document.getElementById("flash-readiness");
+function canonicalEdition(value) {
+  if (value === "plus" || value === "love-book") return value;
+  return "standard";
+}
+function versionMatchesEdition(version, edition) {
+  const ed = canonicalEdition(edition);
+  if (ed === "plus") return version.includes("-plus-vn");
+  if (ed === "love-book") return version.includes("-love-vn");
+  return !version.includes("-plus-vn") && !version.includes("-love-vn");
+}
 function automaticLayoutSelected() {
   const version = document.getElementById("release-version")?.value ?? "";
-  const parts = /^(\d+)\.(\d+)\.(\d+)(?:-love)?-vn$/.exec(version);
+  const parts = /^(\d+)\.(\d+)\.(\d+)(?:-(?:plus|love))?-vn$/.exec(version);
   return version === "" || Boolean(parts && (+parts[1] > 1 || (+parts[1] === 1 &&
     (+parts[2] > 4 || (+parts[2] === 4 && +parts[3] >= 2)))));
 }
 function syncInstallationGuide() {
   const automatic = automaticLayoutSelected();
+  const ed = canonicalEdition(editionSelect?.value);
   const version = document.getElementById("release-version")?.value ||
-    (editionSelect?.value === "love-book" ? "1.8.8-love-vn" : "1.8.8-vn");
-  const archivedTransition = /^1\.4\.2(?:-love)?-vn$/.test(version);
+    (ed === "plus" ? "1.8.9-plus-vn" : ed === "love-book" ? "1.8.8-love-vn" : "1.8.9-vn");
+  const archivedTransition = /^1\.4\.2(?:-(?:plus|love))?-vn$/.test(version);
   document.getElementById("flash-modes").hidden = archivedTransition;
   document.getElementById("legacy-downloads").hidden = automatic;
   for (const id of ["nvs256-guide", "nvs256-download"]) document.getElementById(id).hidden = !automatic;
@@ -194,32 +205,28 @@ let currentReleaseInfo = null;
 // English: Allow only archived versions so current and previous firmware install independently.
 function selectedReleaseFolder() {
   const version = document.getElementById("release-version")?.value || "";
-  const base = editionSelect?.value === "love-book" ? "releases/love-book" : "releases";
-  return /^\d+\.\d+\.\d+(?:-love)?-vn$/.test(version) ? `${base}/${version}` : base;
+  const ed = canonicalEdition(editionSelect?.value);
+  if (ed === "plus") return /^\d+\.\d+\.\d+-plus-vn$/.test(version) ? `releases/plus/${version}` : "releases/plus";
+  if (ed === "love-book") return /^\d+\.\d+\.\d+-love-vn$/.test(version) ? `releases/love-book/${version}` : "releases/love-book";
+  if (!version) return "releases/standard";
+  const m = /^(\d+)\.(\d+)\.(\d+)-vn$/.exec(version);
+  if (!m) return "releases/standard";
+  const isStandardDir = +m[1] > 1 || (+m[1] === 1 && (+m[2] > 8 || (+m[2] === 8 && +m[3] >= 9)));
+  return isStandardDir ? `releases/standard/${version}` : `releases/${version}`;
 }
 const releaseVersionSelect = document.getElementById("release-version");
-let previousEdition = editionSelect?.value || "full";
+let previousEdition = canonicalEdition(editionSelect?.value);
 const releaseOptions = new Map();
 function snapshotReleaseOptions() {
   return Array.from(releaseVersionSelect?.options || [], option => ({value: option.value, text: option.textContent}));
 }
 releaseOptions.set(previousEdition, snapshotReleaseOptions());
+releaseOptions.set("plus", [
+  {value: "", text: t("Mới nhất", "Latest")},
+]);
 releaseOptions.set("love-book", [
   {value: "", text: t("Mới nhất", "Latest")},
-  {value: "1.8.6-love-vn", text: t("1.8.6-love-vn — bản chính thức trước", "1.8.6-love-vn — previous release")},
-  {value: "1.8.5-love-vn", text: "1.8.5-love-vn"},
-  {value: "1.8.4-love-vn", text: "1.8.4-love-vn"},
-  {value: "1.8.3-love-vn", text: "1.8.3-love-vn"},
-  {value: "1.8.2-love-vn", text: "1.8.2-love-vn"},
-  {value: "1.8.1-love-vn", text: "1.8.1-love-vn"},
-  {value: "1.8.0-love-vn", text: "1.8.0-love-vn"},
-  {value: "1.7.9-love-vn", text: "1.7.9-love-vn"},
-  {value: "1.7.8-love-vn", text: "1.7.8-love-vn"},
-  {value: "1.7.7-love-vn", text: "1.7.7-love-vn"},
-  {value: "1.7.6-love-vn", text: "1.7.6-love-vn"},
-  {value: "1.7.5-love-vn", text: "1.7.5-love-vn"},
-  {value: "1.5.9-love-vn", text: "1.5.9-love-vn"},
-  {value: "1.5.1-love-vn", text: "1.5.1-love-vn"},
+  {value: "1.5.1-love-vn", text: t("1.5.1-love-vn — bản chính thức trước", "1.5.1-love-vn — previous release")},
   {value: "1.5.0-love-vn", text: "1.5.0-love-vn"},
   {value: "1.4.9-love-vn", text: "1.4.9-love-vn"},
   {value: "1.4.8-love-vn", text: "1.4.8-love-vn"},
@@ -234,7 +241,7 @@ function releaseSelectionChanged() {
   syncInstallationGuide();
   resetRiskAgreement();
   const folder = selectedReleaseFolder();
-  document.getElementById("release-tf-download").hidden = true;
+  document.getElementById("release-tf-download").href = `./${folder}/dpReader_metalio47_firmware.bin`;
   document.getElementById("release-usb-download").href = `./${folder}/dpReader_metalio47_full.bin`;
   editionReady = false;
   updateFlashReadiness();
@@ -243,7 +250,7 @@ function releaseSelectionChanged() {
 releaseVersionSelect?.addEventListener("change", releaseSelectionChanged);
 editionSelect?.addEventListener("change", () => {
   releaseOptions.set(previousEdition, snapshotReleaseOptions());
-  previousEdition = editionSelect.value;
+  previousEdition = canonicalEdition(editionSelect.value);
   if (releaseVersionSelect) {
     const options = releaseOptions.get(previousEdition) || [{value:"", text:t("Mới nhất", "Latest")}];
     releaseVersionSelect.replaceChildren(...options.map(item => {
@@ -276,10 +283,11 @@ async function fetchLatestRelease() {
       } catch (_) {}
     }
 
-    if ((!data || !data.version) && editionSelect?.value !== "love-book") {
+    if ((!data || !data.version) && canonicalEdition(editionSelect?.value) === "standard") {
       try {
         const selectedVer = document.getElementById("release-version")?.value;
-        const targetTag = selectedReleaseFolder() === "releases" ? "latest" : `tags/v${selectedVer}`;
+        const folder = selectedReleaseFolder();
+        const targetTag = (folder === "releases/standard" || folder === "releases") ? "latest" : `tags/v${selectedVer}`;
         const ghRes = await fetch(`https://api.github.com/repos/dephia31/dpReader31/releases/${targetTag}`);
         if (ghRes.ok) {
           const ghData = await ghRes.json();
@@ -293,7 +301,7 @@ async function fetchLatestRelease() {
     }
 
     if (requestedFolder !== selectedReleaseFolder()) return;
-    if (data && (!requestedVersion || data.version === requestedVersion) && typeof data.version === "string" && /^\d+\.\d+\.\d+(?:-love)?-vn$/.test(data.version) && Number.isSafeInteger(data.size) && data.size > 0 && /^[a-f0-9]{64}$/i.test(data.sha256 || "") && ((data.version.includes("-love-vn")) === (editionSelect?.value === "love-book"))) {
+    if (data && (!requestedVersion || data.version === requestedVersion) && typeof data.version === "string" && /^\d+\.\d+\.\d+(?:-(?:plus|love))?-vn$/.test(data.version) && Number.isSafeInteger(data.size) && data.size > 0 && /^[a-f0-9]{64}$/i.test(data.sha256 || "") && versionMatchesEdition(data.version, editionSelect?.value)) {
       if (automaticLayoutSelected() && !data.usb_parts) throw new Error(t("Thiếu thông tin cài đặt NVS 256 KiB", "Missing 256 KiB NVS installation metadata."));
       editionReady = true;
       currentReleaseInfo = data;
@@ -310,7 +318,7 @@ async function fetchLatestRelease() {
       }
 
       // Tự động đồng bộ và chọn đúng bản mới nhất trong dropdown
-      if ((requestedFolder === "releases" || requestedFolder === "releases/love-book") && releaseVersionSelect) {
+      if ((requestedFolder === "releases/standard" || requestedFolder === "releases" || requestedFolder === "releases/plus" || requestedFolder === "releases/love-book") && releaseVersionSelect) {
         const firstOpt = releaseVersionSelect.options[0];
         if (firstOpt && firstOpt.value === "") {
           firstOpt.textContent = t(`${data.version} — mới nhất`, `${data.version} — latest`);
@@ -332,7 +340,7 @@ async function fetchLatestRelease() {
       if (latestVerSize) latestVerSize.textContent = "";
       if (latestVerNotes) latestVerNotes.textContent = t("Chưa có gói cho phiên bản đã chọn.", "No package is available for this release.");
     }
-    document.getElementById("release-tf-download").hidden = !editionReady || data.usb_only === true;
+    document.getElementById("release-tf-download").hidden = !editionReady || (data && data.usb_only === true);
     document.getElementById("release-usb-download").hidden = !editionReady || automaticLayoutSelected();
     document.getElementById("release-installer-download").hidden = !editionReady || !automaticLayoutSelected();
     updateFlashReadiness();
@@ -445,7 +453,7 @@ async function fetchBinary(primaryUrl, fallbackUrl) {
 
 // 核对实际应用头和哈希，防止选择正确但下载了另一分支。/ Verify actual app identity/hash before any writes.
 async function verifySelectedFirmware(buffer, appOffset, release, edition) {
-  if (!release || !/^\d+\.\d+\.\d+(?:-love)?-vn$/.test(release.version)) throw new Error(t("Web Flash chỉ nhận bản chính thức, không nạp RC.", "Web Flash accepts official releases only."));
+  if (!release || !/^\d+\.\d+\.\d+(?:-(?:plus|love))?-vn$/.test(release.version)) throw new Error(t("Web Flash chỉ nhận bản chính thức, không nạp RC.", "Web Flash accepts official releases only."));
   const bytes = new Uint8Array(buffer);
   const app = bytes.subarray(appOffset, appOffset + release.size);
   const view = new DataView(app.buffer, app.byteOffset, app.byteLength);
@@ -453,8 +461,8 @@ async function verifySelectedFirmware(buffer, appOffset, release, edition) {
   if (app.length !== release.size || app.length < 288 || app[0] !== 0xe9 ||
       view.getUint16(12, true) !== 32 || view.getUint32(32, true) !== 0xabcd5432 ||
       field(48) !== release.version || field(80) !== "Kiikoread_Metalio_S31" ||
-      field(48).includes("-love-vn") !== (edition === "love-book")) {
-    throw new Error(t("Firmware không khớp bản Full/Love Book, phiên bản hoặc chip đã chọn.", "Firmware does not match the selected edition, version or chip."));
+      !versionMatchesEdition(field(48), edition)) {
+    throw new Error(t("Firmware không khớp bản Standard/Plus, phiên bản hoặc chip đã chọn.", "Firmware does not match the selected edition, version or chip."));
   }
   const digest = Array.from(new Uint8Array(await crypto.subtle.digest("SHA-256", app)), value => value.toString(16).padStart(2, "0")).join("");
   if (digest !== release.sha256.toLowerCase()) throw new Error(t("SHA-256 firmware không khớp. Đã dừng trước khi ghi.", "Firmware SHA-256 mismatch. Stopped before writing."));
