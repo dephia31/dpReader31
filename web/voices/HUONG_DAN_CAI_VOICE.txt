@@ -1,0 +1,21 @@
+HƯỚNG DẪN CÀI ĐẶT GÓI GIỌNG ĐỌC OFFLINE (dpVTTS)
+
+1. Cách 1 — Chép trực tiếp vào thẻ nhớ (khuyên dùng):
+   - Rút thẻ nhớ microSD khỏi máy đọc sách và gắn vào máy tính.
+   - Tạo thư mục `voices` ở thư mục gốc của thẻ nhớ (đường dẫn trên máy: `/sdcard/voices/`).
+   - Chép toàn bộ các tệp `*.vtts` và tệp `lex_en.bin` trong thư mục này vào thư mục `/voices` trên thẻ nhớ:
+       • vtts-vien-nuen-m-v0.13.q8.vtts  (Giọng nữ Việt-Anh bản M)
+       • vtts-vien-nuen-s-v0.13.q8.vtts  (Giọng nữ Việt-Anh bản S)
+       • vtts-vien-nu10-m-v0.11.q8.vtts  (Giọng nữ Tiếng Việt bản M)
+       • vtts-vien-nu10-s-v0.11.q8.vtts  (Giọng nữ Tiếng Việt bản S)
+       • lex_en.bin                      (Từ điển phát âm tiếng Anh cho chế độ Việt-Anh)
+   - Lắp lại thẻ nhớ vào máy, mở sách và bật Đọc thành tiếng (TTS) để sử dụng giọng offline.
+
+2. Cách 2 — Tải lên qua Wi-Fi trên máy:
+   - Mở tính năng **Truyền sách Wi-Fi** trên máy đọc sách.
+   - Truy cập địa chỉ web hiển thị trên màn hình máy, chọn mục **Thẻ nhớ**.
+   - Mở (hoặc tạo mới) thư mục `voices` trên thẻ nhớ rồi tải lần lượt các tệp `*.vtts` và `lex_en.bin` vào thư mục `/voices`.
+
+Lưu ý:
+- Các tệp `LICENSE-vtts.txt`, `NOTICE-vtts.txt`, `cmudict.txt` là thông tin giấy phép và ghi công đi kèm gói giọng đọc; không cần chép vào thẻ nhớ (nếu chép cũng không ảnh hưởng).
+- Nếu dùng giọng Việt-Anh (`vtts-vien-nuen-*.vtts`), cần có tệp `lex_en.bin` trong cùng thư mục `/voices` trên thẻ nhớ để đọc từ tiếng Anh chính xác.
