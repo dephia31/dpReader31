@@ -2,7 +2,7 @@ name: Publish web flasher
 on:
   push:
     branches: [main]
-    paths: [web/**, releases/**, metalio-s31-update.json, .github/workflows/pages.yml]
+    paths: [web/**, releases/**, metalio-s31-update.json, dpreader-s31-update.json, .github/workflows/pages.yml]
   release:
     types: [published]
   workflow_dispatch:
@@ -27,7 +27,7 @@ jobs:
       - name: Stage redirect pages and slim legacy OTA bundle
         shell: bash
         run: |
-          mkdir -p public/releases/love-book
+          mkdir -p public/releases/standard public/releases/plus public/releases/love-book
 
           cat <<'EOF' > public/index.html
           <!DOCTYPE html>
@@ -86,23 +86,37 @@ jobs:
           </html>
           EOF
 
-          if [ -f "source/metalio-s31-update.json" ]; then
-            cp "source/metalio-s31-update.json" "public/metalio-s31-update.json"
-          fi
+          for name in metalio-s31-update.json dpreader-s31-update.json; do
+            if [ -f "source/$name" ]; then
+              cp "source/$name" "public/$name"
+            fi
+          done
 
-          for name in dpReader_metalio47_firmware.bin dpreader-s31-update.json metalio-s31-update.json feedback-endpoint.json SHA256SUMS.txt verification.json releases.json; do
+          for name in dpReader_metalio47_plus_ota.bin dpreader-s31-update.json metalio-s31-update.json feedback-endpoint.json SHA256SUMS.txt bridge-verification.json releases.json; do
             if [ -f "source/releases/$name" ]; then
               cp "source/releases/$name" "public/releases/$name"
             fi
           done
 
-          for name in dpReader_metalio47_firmware.bin dpreader-s31-update.json metalio-s31-update.json SHA256SUMS.txt; do
+          for name in dpreader-s31-update.json metalio-s31-update.json SHA256SUMS.txt; do
             if [ -f "source/releases/$name" ]; then
               cp "source/releases/$name" "public/$name"
             fi
           done
 
-          for name in dpReader_metalio47_firmware.bin dpreader-s31-update.json metalio-s31-update.json SHA256SUMS.txt verification.json releases.json; do
+          for name in dpReader_metalio47_firmware.bin metalio-s31-update.json SHA256SUMS.txt verification.json releases.json; do
+            if [ -f "source/releases/standard/$name" ]; then
+              cp "source/releases/standard/$name" "public/releases/standard/$name"
+            fi
+          done
+
+          for name in dpReader_metalio47_firmware.bin metalio-s31-update.json SHA256SUMS.txt verification.json releases.json; do
+            if [ -f "source/releases/plus/$name" ]; then
+              cp "source/releases/plus/$name" "public/releases/plus/$name"
+            fi
+          done
+
+          for name in dpReader_metalio47_standard_ota.bin dpreader-s31-update.json metalio-s31-update.json SHA256SUMS.txt bridge-verification.json releases.json; do
             if [ -f "source/releases/love-book/$name" ]; then
               cp "source/releases/love-book/$name" "public/releases/love-book/$name"
             fi

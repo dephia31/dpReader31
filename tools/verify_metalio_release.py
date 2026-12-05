@@ -20,12 +20,55 @@ def clean_image_identity(folder, app):
     image[0x10000:0x10000+len(app)] = app
     return dict(sha256=hashlib.sha256(image).hexdigest(), md5=hashlib.md5(image).hexdigest())
 
-def verify(folder=None, edition="full"):
+def verify_legacy_bridge(folder, expected_version, expected_edition, expected_bin, expected_relative):
+    folder = Path(folder)
+    manifest = json.loads((folder / 'metalio-s31-update.json').read_text())
+    assert manifest['schema'] == 1
+    assert manifest['version'] == expected_version
+    assert manifest['project'] == 'Kiikoread_Metalio_S31'
+    assert manifest['board'] == 'Metalio-EINK4-Plus-S31'
+    assert manifest['layout'] == 'metalio-s31-dual-5m-v1'
+    assert manifest['minimum_base_version'] == '1.4.2'
+    assert manifest.get('usb_only') is False
+    assert manifest['url'] == 'https://dephia31.github.io/dpReader31/' + expected_relative + expected_bin
+    assert len(manifest['notes'].encode()) < 384
+    if 'notes_en' in manifest:
+        assert len(manifest['notes_en'].encode()) < 384
+    app = (folder / expected_bin).read_bytes()
+    assert app[0] == 0xe9 and struct.unpack_from('<H', app, 12)[0] == 32
+    assert app[48:80].split(b'\0')[0].decode() == expected_version
+    assert app[80:112].split(b'\0')[0] == b'Kiikoread_Metalio_S31'
+    assert len(app) == manifest['size'] <= 0x500000
+    assert hashlib.sha256(app).hexdigest() == manifest['sha256']
+    if (folder / 'dpreader-s31-update.json').exists():
+        assert (folder / 'dpreader-s31-update.json').read_bytes() == (folder / 'metalio-s31-update.json').read_bytes()
+    vpath = folder / 'bridge-verification.json'
+    assert vpath.is_file(), f'Missing required bridge-verification.json in {folder}'
+    info = json.loads(vpath.read_text())
+    assert info.get('edition') == expected_edition
+    assert info.get('version') == expected_version
+    assert info.get('sha256') == manifest['sha256']
+    assert info.get('experimental_pie_pixels') is True
+    assert info.get('experimental_text_ripple') is True
+    assert info.get('dpmetal_white') is False
+    allowed_exp = {'experimental_pie_pixels', 'experimental_text_ripple'}
+    assert not any(v for k, v in info.items() if (k.startswith('experimental_') and k not in allowed_exp) or k == 'local_transfer_start_test')
+    print('Verified legacy OTA bridge:', expected_relative + expected_bin, 'version=', expected_version, 'edition=', expected_edition)
+    return manifest
+
+
+def verify(folder=None, edition="standard"):
+    if edition == 'full':
+        edition = 'standard'
     folder=Path(folder or ROOT/'releases')
     manifest=json.loads((folder/'metalio-s31-update.json').read_text())
-    version=manifest['version'];assert re.fullmatch(r'\d+\.\d+\.\d+'+('-love-vn' if edition=='love-book' else '-vn'),version)
-    assert manifest.get('edition',edition)==edition
+    suffix = '-plus-vn' if edition == 'plus' else '-love-vn' if edition == 'love-book' else '-vn'
+    version=manifest['version'];assert re.fullmatch(r'\d+\.\d+\.\d+'+suffix,version)
+    allowed_editions = ('standard', 'full') if edition == 'standard' else (edition,)
+    assert manifest.get('edition',edition) in allowed_editions
     assert len(manifest['notes'].encode())<384
+    if 'notes_en' in manifest:
+        assert len(manifest['notes_en'].encode())<384
     info=json.loads((folder/'verification.json').read_text())
     usb_only=manifest.get('usb_only') is True
     app=(folder/('web-firmware.bin' if usb_only else 'dpReader_metalio47_firmware.bin')).read_bytes()
@@ -44,7 +87,14 @@ def verify(folder=None, edition="full"):
         if usb_only:
             assert not (folder/'dpReader_metalio47_firmware.bin').exists()
         else:
-            relative = 'releases/love-book/' if edition == 'love-book' else 'releases/'
+            if edition == 'plus':
+                relative = 'releases/plus/'
+            elif edition == 'love-book':
+                relative = 'releases/love-book/'
+            elif folder.resolve() == (ROOT/'releases/standard').resolve():
+                relative = 'releases/standard/'
+            else:
+                relative = 'releases/'
             assert manifest['minimum_base_version']=='1.4.2'
             assert manifest['url']=='https://dephia31.github.io/dpReader31/'+relative+'dpReader_metalio47_firmware.bin'
             assert manifest['clean_image']==clean_image_identity(folder,app)
@@ -62,12 +112,13 @@ def verify(folder=None, edition="full"):
     assert not any(v for k, v in info.items() if (k.startswith('experimental_') and k not in allowed_exp) or k == 'local_transfer_start_test')
     previous=manifest.get('previous_version')
     if previous:
-        assert previous!=version and re.fullmatch(r'\d+\.\d+\.\d+'+('-love-vn' if edition=='love-book' else '-vn'),previous)
-        old=json.loads((folder/previous/'metalio-s31-update.json').read_text())
-        old_app=(folder/previous/('web-firmware.bin' if old.get('usb_only') else 'dpReader_metalio47_firmware.bin')).read_bytes()
+        assert previous!=version and re.fullmatch(r'\d+\.\d+\.\d+'+suffix,previous)
+        prev_dir = folder/previous if (folder/previous/'metalio-s31-update.json').exists() else ROOT/'releases'/previous
+        old=json.loads((prev_dir/'metalio-s31-update.json').read_text())
+        old_app=(prev_dir/('web-firmware.bin' if old.get('usb_only') else 'dpReader_metalio47_firmware.bin')).read_bytes()
         assert len(old_app)==old['size'] and hashlib.sha256(old_app).hexdigest()==old['sha256']
     else:
-        assert edition=='love-book', 'Full must retain a previous release'
+        assert edition in ('plus', 'love-book'), 'Standard must retain a previous release'
 
     for kind in (('USB',) if nvs256 else ('USB','TF')):
         with zipfile.ZipFile(folder/f'dpReader-metalio47-{version}-{kind}.zip') as z:
@@ -88,12 +139,28 @@ def verify(folder=None, edition="full"):
     print('Verified official S31 release:',version,'app bytes=',len(app))
     return manifest
 def verify_all():
-    full=verify()
+    std_folder = ROOT/'releases/standard'
+    has_std = (std_folder/'metalio-s31-update.json').exists()
+    standard = verify(std_folder if has_std else ROOT/'releases', edition='standard')
+    base = tuple(int(x) for x in standard['version'].removesuffix('-vn').split('.'))
+    if base >= (1,8,9):
+        assert has_std, '1.8.9+ Standard must live under releases/standard/'
+        plus_folder=ROOT/'releases/plus'
+        assert (plus_folder/'metalio-s31-update.json').exists(), '1.8.9+ requires releases/plus/'
+        plus=verify(plus_folder,'plus')
+        assert plus['version'].removesuffix('-plus-vn')==standard['version'].removesuffix('-vn')
+        ver_base = standard['version'].removesuffix('-vn')
+        verify_legacy_bridge(ROOT/'releases', ver_base + '-vn', 'plus', 'dpReader_metalio47_plus_ota.bin', 'releases/')
+        assert (ROOT/'metalio-s31-update.json').read_bytes() == (ROOT/'releases/metalio-s31-update.json').read_bytes()
+        if (ROOT/'dpreader-s31-update.json').exists():
+            assert (ROOT/'dpreader-s31-update.json').read_bytes() == (ROOT/'releases/metalio-s31-update.json').read_bytes()
+        verify_legacy_bridge(ROOT/'releases/love-book', ver_base + '-love-vn', 'standard', 'dpReader_metalio47_standard_ota.bin', 'releases/love-book/')
+        return standard,plus
     love_folder=ROOT/'releases/love-book'
-    required=tuple(int(x) for x in full['version'].removesuffix('-vn').split('.')) >= (1,3,3)
+    required=base >= (1,3,3)
     love=verify(love_folder,'love-book') if required or love_folder.exists() else None
     if love:
-        assert love['version'].removesuffix('-love-vn')==full['version'].removesuffix('-vn')
-    return full,love
+        assert love['version'].removesuffix('-love-vn')==standard['version'].removesuffix('-vn')
+    return standard,love
 
 if __name__=='__main__':verify_all()

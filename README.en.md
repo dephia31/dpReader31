@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://dpreader.pages.dev/?lang=en"><img src="https://img.shields.io/badge/Web%20Flash-Install%20from%20your%20browser-D52843?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Open Web Flash to install dpReader"></a>
-  <a href="https://github.com/dephia31/dpReader31/releases/tag/v1.8.8-vn"><img src="https://img.shields.io/badge/dpReader-1.8.8-222?style=for-the-badge&amp;logo=github" alt="dpReader 1.8.8"></a>
+  <a href="https://github.com/dephia31/dpReader31/releases/tag/v1.8.9-vn"><img src="https://img.shields.io/badge/dpReader-1.8.9-222?style=for-the-badge&amp;logo=github" alt="dpReader 1.8.9"></a>
 </p>
 
 **Install or update dpReader directly in Chrome or Edge.** Connect your Metalio with a USB-C data cable and open Web Flash. No desktop installer is required.
@@ -13,7 +13,7 @@
 | :---: | :---: | :---: | :---: |
 | Full Home | I Love Book | New Home | Library |
 
-## dpReader 1.8.8
+## dpReader 1.8.9
 
 Firmware for reading EPUB and TXT on the **Metalio E-Ink 4 Plus** (`metalio4.7`, 4.7 inches, ESP32-S31, 16 MB flash).
 
@@ -21,14 +21,14 @@ Firmware for reading EPUB and TXT on the **Metalio E-Ink 4 Plus** (`metalio4.7`,
   <img src="docs/screenshots/showcase/hero.jpg" width="460" alt="dpReader on Metalio E-Ink 4 Plus">
 </p>
 
-[Web Flash in English](https://dpreader.pages.dev/?lang=en) · [Download firmware 1.8.8](https://github.com/dephia31/dpReader31/releases/tag/v1.8.8-vn)
+[Web Flash in English](https://dpreader.pages.dev/?lang=en) · [Download firmware 1.8.9](https://github.com/dephia31/dpReader31/releases/tag/v1.8.9-vn)
 
-### What's new in 1.8.8
+### What's new in 1.8.9
 
-- Adds online **Feedback & Bug Report** and an **About Firmware** page with a quick Web Flash QR code.
-- Makes **Settings** and **Files** text and borders crisper and darker black, and fixes white-screen flash lockups when navigating Settings.
-- Refines reading controls (left 1/4 tap zone for previous page, right/diagonal-right swipe back, and active front capacitive keys under Touch Lock).
-- Caches **Library** & **Files** for instant reopening, adds today's reading stats, supports **JX-11** BLE page turners, and speeds up OTA via Cloudflare Pages.
+- **Offline Vietnamese & English TTS on Plus**: Listen over the built-in speaker or Bluetooth headphones with playback controls, sleep timer, and downloadable voice packs on Web Flash.
+- **New `dpMetal Dark 2` & refreshed `dpMetal Bold`**: Balanced, bolder ink strokes while keeping fast page turns.
+- **Steadier AI Wi-Fi & voice AI**: Keeps Wi-Fi stable throughout AI sessions, adds voice AI on Plus, and refreshes the **Feedback & Bug Report** screen.
+- **Two editions (`Standard` & `Plus`)**: Both editions preserve the **I Love Book** home layout; existing **Full** devices migrate automatically via OTA to **Plus**, and **Love Book** devices migrate to **Standard**.
 
 ### 1. Lock Screens: Cover Collage (5 styles, incl. Book Desk & Ring) & Current Book Cover (B1/B3)
 
@@ -90,9 +90,9 @@ Firmware for reading EPUB and TXT on the **Metalio E-Ink 4 Plus** (`metalio4.7`,
   <img src="docs/screenshots/showcase/editions.jpg" width="760" alt="Full Home, I Love Book, and New Home layouts">
 </p>
 
-- **Full** includes a cover library, search, favorites, history, book management, and the **Cover Collage** lock screen. Full Home shows your current book, shortcuts and recent books.
-- **Love Book** opens books from a file picker. The I Love Book layout centers on the current book, with a partly open cover, progress, and **Current Book Cover** lock screen.
-- **New Home** is available in both editions. Tap **Continue reading** to open your book or tap **Today** to see your statistics. Change layouts under **Settings → Personalization → Home layout**.
+- **Standard** includes the cover library, search, favorites, history, EPUB/TXT reader, text AI assistant, and all Home layouts (**Full Home**, **I Love Book**, **New Home**).
+- **Plus** includes everything in **Standard** plus **offline Vietnamese and English text-to-speech** (speaker and Bluetooth headphones) and **voice AI**.
+- **Home layouts**: Both **Standard** and **Plus** retain **Full Home**, **I Love Book**, and **New Home**. Tap **Continue reading** to open your book or tap **Today** to see your statistics. Change layouts under **Settings → Personalization → Home layout**.
 
 ## Reading and progress
 
@@ -106,11 +106,11 @@ Adjust fonts, text size, margins, line spacing and page-turn buttons. **Reading 
 ## Install or update
 
 1. Back up your settings to microSD. Keep a separate copy of your pre-upgrade backup if you may return to 1.5.1. Backups carrying a language choice in 1.5.2 use format V33.
-2. Open **Web Flash** in a browser with Web Serial support, connect using a USB-C data cable and choose Full or Love Book. If the device does not appear, follow the page's BOOT instructions.
+2. Open **Web Flash** in a browser with Web Serial support, connect using a USB-C data cable and choose **Standard** or **Plus**. If the device does not appear, follow the page's BOOT instructions.
 3. Choose **Application update** for dpReader 1.4.2 or later with the compatible 256 KiB NVS layout. Choose **Full install** when switching from other firmware, upgrading from 1.4.1 or earlier, or recovering a device. Full installation erases internal storage and preserves the microSD card.
 4. Check the firmware version after restart. Devices with a compatible layout can update over Wi-Fi from 1.4.3 or use the microSD update package.
 
-[Full USB bundle](releases/dpReader-metalio47-1.8.8-vn-USB.zip) · [Love Book USB bundle](releases/love-book/dpReader-metalio47-1.8.8-love-vn-USB.zip) · [Backup guide in Vietnamese](docs/BACKUP_AND_RESTORE.md)
+[Standard USB bundle](releases/standard/dpReader-metalio47-1.8.9-vn-USB.zip) · [Plus USB bundle](releases/plus/dpReader-metalio47-1.8.9-plus-vn-USB.zip) · [Backup guide in Vietnamese](docs/BACKUP_AND_RESTORE.md)
 
 ## Transfer books and change language
 

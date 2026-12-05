@@ -31,8 +31,8 @@
   "Thiết bị": "Device",
   "Lựa chọn Firmware & Chế độ nạp": "Select firmware and installation mode",
   "Phiên bản firmware": "Firmware edition",
-  "Full — đầy đủ tính năng và thư viện": "Full — all features and the library",
-  "Love Book — I Love Book, mở sách bằng file, không TTS/kệ sách": "Love Book — simplified Home and file picker",
+  "Standard — đầy đủ tính năng đọc sách và thư viện": "Standard — full reading experience and library",
+  "Plus — thêm âm thanh, Bluetooth tai nghe, đọc sách dpVTTS và Push-to-Talk AI": "Plus — adds audio, Bluetooth headphones, dpVTTS reading, and Push-to-Talk AI",
   "Cập nhật dpReader qua USB": "Update dpReader over USB",
   "Đang dùng 1.4.1 trở xuống hoặc firmware khác": "Running 1.4.1 or earlier, or other firmware",
   "· Chọn ô": "· Select",
@@ -44,7 +44,7 @@
   "Cập nhật ứng dụng": "Application update",
   "để cập nhật bằng Web Flash. Bạn cũng có thể dùng bộ cài USB. Khi nhận diện đúng phân vùng NVS 256 KiB, trang chỉ nạp ứng dụng và giữ cài đặt. Từ 1.4.3 có thể cập nhật qua Wi-Fi.": "to update in this browser. The USB installer also works. With a compatible 256 KiB NVS layout, only the application is written and settings are kept. Wi-Fi updates are available from 1.4.3.",
   "Bản 1.4.2 được chọn trong danh sách luôn cài sạch toàn phần.": "Selecting the archived 1.4.2 build always performs a full install.",
-  "Chọn Full hoặc Love Book, kết nối Metalio 4.7 S31 ở chế độ BOOT và bấm": "Choose Full or Love Book, connect the Metalio 4.7 S31 in BOOT mode and click",
+  "Chọn Standard hoặc Plus, kết nối Metalio 4.7 S31 ở chế độ BOOT và bấm": "Choose Standard or Plus, connect the Metalio 4.7 S31 in BOOT mode and click",
   "Bắt đầu nạp firmware": "Start flashing",
   ". Với bộ cài tải về, chạy": ". For the downloadable installer, run",
   "trên macOS hoặc": "on macOS or",
@@ -140,7 +140,7 @@
   const fbVer = document.getElementById("fb-version");
   const fbEmail = document.getElementById("fb-email");
   const fbMsg = document.getElementById("fb-message");
-  if (fbVer) fbVer.placeholder = "e.g. 1.8.8-vn";
+  if (fbVer) fbVer.placeholder = "e.g. 1.8.9-plus-vn";
   if (fbEmail) fbEmail.placeholder = "name@example.com";
   if (fbMsg) fbMsg.placeholder = "Describe the issue or share your suggestion…";
 })();

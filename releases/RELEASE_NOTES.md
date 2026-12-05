@@ -1,3 +1,16 @@
+## dpReader 1.8.9 · Metalio 4.7 (ESP32-S31) · Standard & Plus
+
+- **Đọc sách ngoại tuyến trên bản Plus**: Hỗ trợ đọc sách tiếng Việt và tiếng Anh qua loa ngoài và tai nghe Bluetooth, kèm bảng điều khiển phát, hẹn giờ tắt và tải bộ giọng đọc Voices trên trang Web Flash.
+- **Hiển thị chữ mới**: Bổ sung kiểu chữ **dpMetal Dark 2** nét đều, sắc nét và làm mới **dpMetal Bold** đậm đẹp hơn trong khi vẫn giữ tốc độ lật trang nhanh.
+- **Trợ lý AI & Góp ý**: Giữ kết nối Wi-Fi ổn định trong suốt phiên trợ lý AI, bổ sung hỏi đáp AI bằng giọng nói trên bản Plus và làm mới giao diện trang **Góp ý & Báo lỗi**.
+- **Chuyển đổi phiên bản OTA tự động**: Máy đang chạy **Full** tự động nâng cấp lên **Plus**; máy đang chạy **Love Book** tự động chuyển sang **Standard** và giữ nguyên giao diện **I Love Book**.
+- **Offline TTS on Plus**: Reads Vietnamese and English books offline over speaker and Bluetooth headphones, with playback controls, sleep timer, and downloadable voice packs on Web Flash.
+- **New typography**: Adds crisp, balanced **dpMetal Dark 2** and refreshes **dpMetal Bold** for bolder strokes while keeping page turns fast.
+- **AI Assistant & Feedback**: Keeps Wi-Fi stable throughout AI sessions, adds voice AI on Plus, and refreshes the **Feedback & Bug Report** screen.
+- **Automatic OTA edition migration**: Existing **Full** devices migrate automatically to **Plus**, and **Love Book** devices migrate to **Standard** while preserving the **I Love Book** home layout.
+
+Firmware source commit `23f24b67c10b0018c5b77c4ac43df6dd45d9f7c9`.
+
 ## dpReader 1.8.8 · Metalio 4.7 (ESP32-S31) · Full & Love Book
 
 - Thêm mục **Góp ý & Báo lỗi** trực tuyến (tự động đính kèm nhật ký khi cần) và trang **Giới thiệu Firmware** kèm mã QR mở nhanh Web Flash `dpreader.pages.dev`; gom nhóm **Bảo Trì - Báo Lỗi** gọn gàng hơn.
