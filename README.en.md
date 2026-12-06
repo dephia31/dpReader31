@@ -29,7 +29,16 @@ Firmware for reading EPUB and TXT on the **Metalio E-Ink 4 Plus** (`metalio4.7`,
 - **Consistent `dpMetal Bold` & aligned status bar**: Keeps **dpMetal Bold** stroke weight uniform across all frontlight levels (`0%–100%`) when the tier-2 boost is off, and aligns the book title cleanly with the clock and battery indicators on the reader status bar (in both portrait and landscape).
 - **`0.9x` `dpVTTS` speed & lower idle Bluetooth power drain (Plus)**: Replaces the `0.75x` reading speed with a more natural **`0.9x`**, and releases idle Bluetooth audio links when cancelling scan/connect or leaving the audio settings screen.
 
-### 1. Lock Screens: Cover Collage (5 styles, incl. Book Desk & Ring) & Current Book Cover (B1/B3)
+### 1. Artistic Page Borders (8 Styles) & Adjustable Inner Margins
+
+<p align="center">
+  <img src="docs/screenshots/showcase/page-borders.jpg" width="680" alt="8 artistic page border styles (default Ruyi Cloud) and adjustable inner margins">
+</p>
+
+- **8 crisp, deep-black artistic borders**: Pick directly under **Reader Tools → Font → Customize → Page Border** — **None**, **Classic**, **Botanical**, **Vintage**, **Modern**, **Soft Round**, **Ruyi Cloud** (default), and **Art Deco** — keeping full page-turn speed without extra flicker.
+- **Independent inner margins & image protection**: Fine-tune **Left / Right** and **Top / Bottom** spacing (`10–58 px`) between book text and the border frame, while automatically preserving borders around book illustrations and in landscape mode.
+
+### 2. Lock Screens: Cover Collage (5 styles, incl. Book Desk & Ring) & Current Book Cover (B1/B3)
 
 <p align="center">
   <img src="docs/screenshots/showcase/lock-collage.jpg" width="680" alt="Cover Collage Lock Screen — C3 & C4">
@@ -43,7 +52,7 @@ Firmware for reading EPUB and TXT on the **Metalio E-Ink 4 Plus** (`metalio4.7`,
 
 - **Current Book Cover**: Displays your active book cover, chapter, `%` progress bar, and personal signature in 2 styles: **B1** (floating rounded card) and **B3** (translucent dark info band above a solid black signature strip).
 
-### 2. Print-Sharp Text: `dpMetal Core`, `dpMetal Bold`, `dpMetal Dark` & `dpMetal Dark 2`
+### 3. Print-Sharp Text: `dpMetal Core`, `dpMetal Bold`, `dpMetal Dark` & `dpMetal Dark 2`
 
 <p align="center">
   <img src="docs/screenshots/showcase/dpmetal-macro.jpg" width="680" alt="dpMetal macro typography rendered on E-Ink">
@@ -54,7 +63,7 @@ Firmware for reading EPUB and TXT on the **Metalio E-Ink 4 Plus** (`metalio4.7`,
 - **`dpMetal Bold` & crisp UI labels**: Uniform black strokes across all font sizes without end-of-turn dark flashes; reading menus, TOC, choice popups, and Quick Settings use `dpMetal Bold` label rasterization.
 - **Smart defaults**: Keeps **`dpMetal Core`** as default, enables **Large raised Drop Cap**, and turns **Embedded book fonts** off by default.
 
-### 3. Dual Water-Ripple Turns (22-Phase & 37-Phase), SRAM Safety & Swipe Back
+### 4. Dual Water-Ripple Turns (22-Phase & 37-Phase), SRAM Safety & Swipe Back
 
 <p align="center">
   <img src="docs/screenshots/showcase/menus.jpg" width="680" alt="Fast reading menus and page-turn options">
@@ -64,7 +73,7 @@ Firmware for reading EPUB and TXT on the **Metalio E-Ink 4 Plus** (`metalio4.7`,
 - **Internal SRAM safety & power protection**: Places I2C, touch, I/O-expander, and accelerometer structures in internal SRAM (`CONFIG_I2C_ISR_IRAM_SAFE=y`), adds critical-battery safe shutdown (saving progress and syncing SD), and cleanly tears down I/O, haptics, and display clocks for Deep Sleep.
 - **Fast reading menus & left-edge swipe back**: Opens and closes top/bottom toolbars in a single refresh pass without touching body text; swipe right from the left edge to go back across all reading menus (portrait & landscape) and TOC.
 
-### 4. Quick Settings & Soft-Start Frontlight Wake
+### 5. Quick Settings & Soft-Start Frontlight Wake
 
 <p align="center">
   <img src="docs/screenshots/showcase/quick-settings.jpg" width="460" alt="Quick Settings 10 toggles and 3 custom frontlight presets">
@@ -73,7 +82,7 @@ Firmware for reading EPUB and TXT on the **Metalio E-Ink 4 Plus** (`metalio4.7`,
 - Pull down from the top edge for **Quick Settings** with **10 quick toggles**, **3 custom frontlight presets** (UTF-8 Vietnamese renameable), and **brightness / warmth sliders**.
 - **Soft-start frontlight ramp** unified across both **Light Sleep** and **Deep Sleep** wake.
 
-### 5. In-Book Search, Smart TOC & Connectivity
+### 6. In-Book Search, Smart TOC & Connectivity
 
 <p align="center">
   <img src="docs/screenshots/showcase/search-toc.jpg" width="680" alt="In-book search and Table of Contents">
@@ -83,11 +92,23 @@ Firmware for reading EPUB and TXT on the **Metalio E-Ink 4 Plus** (`metalio4.7`,
 - **Nested TOC & percentage (%) jump**: Full portrait and landscape support.
 - **Connectivity**: **KOSync** progress sync, **OPDS** catalogs, **Wi-Fi / Hotspot / USB** transfers, **Bluetooth page-turner** support (including **JX-11**), and online **Feedback & Bug Report**.
 
-### 6. Offline `dpVTTS` Reading & Voice AI Assistant (Plus)
+### 7. Offline `dpVTTS` Reading & Bluetooth Audio (Plus)
 
-- **Offline Vietnamese & English Text-to-Speech**: Listen directly through the built-in speaker or Bluetooth headphones with adjustable speed, sleep timer, sentence skipping, continuous per-line active paragraph underline, and screen-off **Pocket Listen** mode.
-- **Voice AI & in-book AI questions**: Plus supports Push-to-Talk voice questions and spoken AI replies; both Standard and Plus support asking AI about highlighted passages.
-- **Voices Pack & AI Setup Guide**: Download all offline voices or follow the setup guide at [Web Flash · Voices](https://dpreader.pages.dev/voices.html?lang=en) or via the on-device QR code.
+<p align="center">
+  <img src="docs/screenshots/showcase/dpvtts-audio.jpg" width="680" alt="Offline dpVTTS reading with continuous paragraph underline, floating controls, and Bluetooth audio settings">
+</p>
+
+- **Offline Vietnamese & English Text-to-Speech**: Listen directly through the built-in speaker or Bluetooth headphones with **`0.9x`–`1.75x`** speed pills, sleep timer, sentence skipping, continuous per-line active paragraph underline, and screen-off **Pocket Listen** mode.
+- **Idle Bluetooth power savings & QR Voices setup**: Automatically releases idle Bluetooth links when cancelling scan or stopping playback; the **Audio & BT Headphones** screen includes a QR code straight to [Web Flash · Voices](https://dpreader.pages.dev/voices.html?lang=en).
+
+### 8. In-Book AI Assistant & Push-to-Talk Voice AI
+
+<p align="center">
+  <img src="docs/screenshots/showcase/ai-assistant.jpg" width="680" alt="In-book AI Assistant passage explanation and Push-to-Talk voice questions on Plus">
+</p>
+
+- **In-book passage & catch-up queries**: Run **Explain**, **Translate**, **Vocabulary**, or **Summarize** on any selected passage (and save directly to Notes or Vocabulary), or use spoiler-free **Story Catch-up** (**Recap so far**, **Characters**).
+- **Push-to-Talk Voice AI (Plus) & instant Wi-Fi teardown**: Hold the AI key to ask questions by voice and hear spoken AI replies; Wi-Fi runs only during active sessions and tears down immediately on exit or lock.
 
 ## Choose an edition and a Home layout
 
