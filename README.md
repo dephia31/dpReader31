@@ -29,7 +29,16 @@ Firmware đọc EPUB và TXT dành cho **Metalio E-Ink 4 Plus 4,7 inch** (`metal
 - **Chữ `dpMetal Bold` đồng nhất & căn thẳng thanh trạng thái**: Giữ độ đậm nét chữ **dpMetal Bold** ổn định ở mọi mức đèn nền (`0%–100%`) khi tắt tự tăng độ đậm mức 2; căn thẳng hàng tên sách với đồng hồ và pin trên thanh trạng thái trang đọc (kể cả khi xoay ngang).
 - **Đọc sách nói `dpVTTS` `0.9x` & tiết kiệm pin âm thanh Bluetooth (bản Plus)**: Đổi mức tốc độ đọc `0.75x` thành **`0.9x`** tự nhiên dễ nghe hơn; khắc phục kẹt trạng thái và tự giải phóng kết nối chờ Bluetooth khi hủy quét/kết nối hoặc rời màn hình âm thanh để tiết kiệm pin lúc máy nghỉ.
 
-### 1. Màn hình khóa mới: Ghép bìa Tủ sách (5 kiểu, gồm Bàn Sách & Vòng Tròn) & Bìa sách đang đọc (B1/B3)
+### 1. Khung viền trang sách nghệ thuật (8 kiểu) & Tùy chỉnh lề tới khung
+
+<p align="center">
+  <img src="docs/screenshots/showcase/page-borders.jpg" width="680" alt="Khung viền trang sách 8 kiểu (mặc định Vân mây Như Ý) và chỉnh lề tới khung">
+</p>
+
+- **8 mẫu khung viền đen đậm sắc nét**: Chọn trực tiếp trong **Công cụ đọc sách → Phông chữ → Tùy chỉnh → Khung viền trang**, gồm **Không viền**, **Cổ điển**, **Hoa lá**, **Hoài cổ**, **Hiện đại**, **Bo góc mềm**, **Vân mây Như Ý** (mặc định) và **Art Deco** — hiển thị sắc nét mà vẫn giữ nguyên tốc độ lật trang nhanh.
+- **Chỉnh riêng lề tới khung & bảo vệ viền khi xem ảnh**: Tùy chỉnh độc lập **Lề trái / phải** và **Lề trên / dưới** (`10–58 px`) giữa nội dung sách và khung viền; tự động giữ nguyên khung viền khi trang sách có ảnh minh họa hoặc khi xoay ngang màn hình.
+
+### 2. Màn hình khóa mới: Ghép bìa Tủ sách (5 kiểu, gồm Bàn Sách & Vòng Tròn) & Bìa sách đang đọc (B1/B3)
 
 <p align="center">
   <img src="docs/screenshots/showcase/lock-collage.jpg" width="680" alt="Màn hình khóa Ghép bìa Tủ sách — Mẫu C3 & C4">
@@ -43,7 +52,7 @@ Firmware đọc EPUB và TXT dành cho **Metalio E-Ink 4 Plus 4,7 inch** (`metal
 
 - **Bìa sách đang đọc**: Hiển thị bìa cuốn sách đang đọc, tên chương, thanh tiến độ `%` và chữ ký cá nhân theo 2 kiểu: **B1** (thẻ nổi bo góc) và **B3** (dải thông tin tối bán trong suốt + dải chữ ký đen đặc sát đáy).
 
-### 2. Chữ siêu nét như in giấy: `dpMetal Core`, `dpMetal Bold`, `dpMetal Dark` & `dpMetal Dark 2`
+### 3. Chữ siêu nét như in giấy: `dpMetal Core`, `dpMetal Bold`, `dpMetal Dark` & `dpMetal Dark 2`
 
 <p align="center">
   <img src="docs/screenshots/showcase/dpmetal-macro.jpg" width="680" alt="Cận cảnh độ nét chữ dpMetal trên màn hình E-Ink">
@@ -54,7 +63,7 @@ Firmware đọc EPUB và TXT dành cho **Metalio E-Ink 4 Plus 4,7 inch** (`metal
 - **`dpMetal Bold` & chữ nhãn giao diện sắc mịn**: Nét chữ đen đậm đồng đều ở mọi cỡ chữ, không nháy đen cuối lượt lật trang; toàn bộ menu đọc sách, Mục lục, popup chọn và Quick Setting dùng raster `dpMetal Bold`.
 - **Mặc định tối ưu**: Giữ **`dpMetal Core`** làm mặc định, tự động bật **Chữ cái đầu đoạn lớn (`Lớn · Nhô lên`)** và tắt mặc định **Phông chữ nhúng trong sách**.
 
-### 3. Sóng nước 2 lựa chọn (22 pha & 37 pha), tối ưu SRAM & vuốt mép trái quay lại
+### 4. Sóng nước 2 lựa chọn (22 pha & 37 pha), tối ưu SRAM & vuốt mép trái quay lại
 
 <p align="center">
   <img src="docs/screenshots/showcase/menus.jpg" width="680" alt="Menu đọc sách phản hồi nhanh và chọn hiệu ứng lật trang">
@@ -64,7 +73,7 @@ Firmware đọc EPUB và TXT dành cho **Metalio E-Ink 4 Plus 4,7 inch** (`metal
 - **Tối ưu SRAM nội bộ & an toàn nguồn**: Đặt dữ liệu ngắt I2C, cảm ứng, bộ mở rộng I/O và gia tốc kế vào SRAM nội bộ (`CONFIG_I2C_ISR_IRAM_SAFE=y`); tự động lưu tiến độ, đồng bộ thẻ SD và tắt nguồn an toàn khi pin cạn; tắt sạch I/O, rung và xung màn hình khi ngủ sâu.
 - **Menu đọc sách tải nhanh & vuốt mép trái quay lại**: Đóng/mở đồng thời thanh công cụ trên & dưới trong một lượt quét duy nhất; **vuốt phải từ mép trái** để quay lại trong toàn bộ menu đọc sách (dọc & ngang) và Mục lục.
 
-### 4. Quick Setting & Đèn nền sáng dần êm mắt
+### 5. Quick Setting & Đèn nền sáng dần êm mắt
 
 <p align="center">
   <img src="docs/screenshots/showcase/quick-settings.jpg" width="460" alt="Quick Setting 10 nút và 3 chế độ đèn nền tùy biến">
@@ -73,7 +82,7 @@ Firmware đọc EPUB và TXT dành cho **Metalio E-Ink 4 Plus 4,7 inch** (`metal
 - Kéo từ cạnh trên để mở **Quick Setting** với **10 nút bật/tắt nhanh**, **3 cấu hình đèn nền** (đổi tên được bằng tiếng Việt UTF-8) và **2 thanh trượt độ sáng / nhiệt màu**.
 - Đèn nền **sáng dần mềm mại (soft-start)** đồng nhất khi thức từ cả **Light Sleep** và **Deep Sleep**.
 
-### 5. Tìm kiếm tiếng Việt trong sách, Mục lục thông minh & Kết nối
+### 6. Tìm kiếm tiếng Việt trong sách, Mục lục thông minh & Kết nối
 
 <p align="center">
   <img src="docs/screenshots/showcase/search-toc.jpg" width="680" alt="Tìm kiếm trong sách tiếng Việt và Mục lục">
@@ -83,11 +92,23 @@ Firmware đọc EPUB và TXT dành cho **Metalio E-Ink 4 Plus 4,7 inch** (`metal
 - **Mục lục cha–con & nhảy theo phần trăm (%)**: Hỗ trợ đầy đủ cả hướng dọc và xoay ngang.
 - **Kết nối đa dạng**: **KOSync**, duyệt kho sách **OPDS**, truyền sách qua **Wi-Fi / Hotspot / USB**, điều khiển **nút lật trang Bluetooth** (kể cả **JX-11**) và **Góp ý & Báo lỗi** trực tuyến.
 
-### 6. Đọc sách ngoại tuyến `dpVTTS` & Trợ lý AI giọng nói (bản Plus)
+### 7. Đọc sách ngoại tuyến `dpVTTS` & Tai nghe Bluetooth (bản Plus)
 
-- **Đọc sách tiếng Việt & tiếng Anh ngoại tuyến**: Phát trực tiếp qua loa ngoài hoặc tai nghe Bluetooth không cần Internet, tùy chỉnh tốc độ, hẹn giờ tắt, chuyển câu, gạch chân liền mạch dưới từng dòng đang đọc và chế độ **Nghe bỏ túi** tắt màn hình siêu tiết kiệm pin.
-- **Trợ lý AI đàm thoại giọng nói & hỏi trực tiếp trong sách**: Bản Plus hỗ trợ nhấn giữ phím AI để hỏi đáp bằng giọng nói và nghe AI đọc trả lời; cả Standard và Plus đều hỗ trợ hỏi AI từ đoạn văn đang chọn.
-- **Tải trọn bộ giọng đọc Voices & Hướng dẫn cài AI**: Truy cập nhanh [Web Flash · Voices](https://dpreader.pages.dev/voices.html) hoặc quét mã QR ngay trên máy.
+<p align="center">
+  <img src="docs/screenshots/showcase/dpvtts-audio.jpg" width="680" alt="Đọc sách nói ngoại tuyến dpVTTS với gạch chân đoạn đang đọc, thanh điều khiển nổi và cài đặt tai nghe Bluetooth">
+</p>
+
+- **Đọc sách tiếng Việt & tiếng Anh ngoại tuyến**: Phát trực tiếp qua loa ngoài hoặc tai nghe Bluetooth không cần Internet, hỗ trợ các mức tốc độ **`0.9x`–`1.75x`**, hẹn giờ tắt, chuyển câu, gạch chân liền mạch dưới từng dòng của đoạn đang đọc và chế độ **Nghe bỏ túi** tắt màn hình siêu tiết kiệm pin.
+- **Tối ưu pin Bluetooth & tải giọng đọc nhanh qua QR**: Tự động giải phóng kết nối chờ Bluetooth khi hủy quét/rảnh hoặc dừng nghe; trang **Âm thanh & Tai nghe BT** tích hợp sẵn mã QR tải bộ giọng đọc Voices tại [Web Flash · Voices](https://dpreader.pages.dev/voices.html).
+
+### 8. Trợ lý AI tra cứu trong sách & Đàm thoại giọng nói
+
+<p align="center">
+  <img src="docs/screenshots/showcase/ai-assistant.jpg" width="680" alt="Trợ lý AI giải thích đoạn văn trong sách và đàm thoại giọng nói Push-to-Talk trên bản Plus">
+</p>
+
+- **Tra cứu trực tiếp đoạn văn đang chọn**: Hỗ trợ **Giải thích**, **Dịch Việt**, **Học từ**, **Tóm tắt** và lưu nhanh thành **Ghi chú** / **Sổ từ** trong sách; bổ sung **Nhắc lại mạch truyện** (**Tóm tắt đến đây**, **Nhắc nhân vật**) không làm lộ tình tiết phần sau.
+- **Đàm thoại giọng nói Push-to-Talk (bản Plus) & tiết kiệm pin Wi-Fi**: Nhấn giữ phím AI để đặt câu hỏi bằng giọng nói và nghe AI đọc trả lời; Wi-Fi chỉ bật trong phiên hỏi đáp và tự ngắt ngay lập tức khi thoát hoặc khóa màn hình.
 
 ## Chọn phiên bản và giao diện
 
@@ -127,6 +148,6 @@ Màn Welcome cho chọn **Tiếng Việt** hoặc **English** khi cài mới. Đ
 
 ## English overview
 
-dpReader is EPUB and TXT reading firmware for the **Metalio E-Ink 4 Plus (4.7-inch, ESP32-S31)**. Version **1.9.0** fixes progressive text/underline fading and jagged glyph edges, darkens saved note underlines and reading-guide lines, switches `dpVTTS` active paragraph marking to a continuous underline on **Plus**, and adds major battery optimizations across Bluetooth audio, `dpVTTS`/Pocket Listen, AI Assistant Wi-Fi, and idle overlays. Choose **Standard** for core reading and text AI, or **Plus** for offline TTS and voice AI.
+dpReader is EPUB and TXT reading firmware for the **Metalio E-Ink 4 Plus (4.7-inch, ESP32-S31)**. Version **1.9.2** adds 8 crisp artistic page borders (default **Ruyi Cloud**) with adjustable inner margins, consistent `dpMetal Bold` weight across all frontlight levels, aligned status bar book titles, `0.9x` `dpVTTS` reading speed, and idle Bluetooth audio power savings alongside in-book & voice AI Assistant support. Choose **Standard** for core reading and text AI, or **Plus** for offline TTS and voice AI.
 
-[Read the full English guide](README.en.md) · [Open Web Flash in English](https://dephia31.github.io/dpReader31/?lang=en)
+[Read the full English guide](README.en.md) · [Open Web Flash in English](https://dpreader.pages.dev/?lang=en)
