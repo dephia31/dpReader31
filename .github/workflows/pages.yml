@@ -3,8 +3,6 @@ on:
   push:
     branches: [main]
     paths: [web/**, releases/**, metalio-s31-update.json, dpreader-s31-update.json, .github/workflows/pages.yml]
-  release:
-    types: [published]
   workflow_dispatch:
 permissions:
   contents: read

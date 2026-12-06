@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "edition": "standard",
-  "version": "1.9.1-vn",
+  "version": "1.9.2-vn",
   "project": "Kiikoread_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "layout": "metalio-s31-dual-5m-v1",
   "minimum_base_version": "1.4.2",
   "usb_only": false,
   "url": "https://dephia31.github.io/dpReader31/releases/standard/dpReader_metalio47_firmware.bin",
-  "notes": "Khắc phục triệt để lỗi tự khởi động lại khi đọc và lật trang liên tục lúc máy tiết kiệm điện.\nThêm công tắc tắt tự tăng độ đậm chữ mức 2 khi bật đèn nền sáng cao.\nĐồng bộ viền đen sắc nét trên trang Mạng WiFi và nới thoáng trang Đầu đọc USB.",
-  "notes_en": "Fixes restarts when reading or turning pages continuously under dynamic power saving.\nAdds a toggle to disable automatic level-2 text boldness boost under bright frontlight.\nRefreshes Wi-Fi Network borders and adds cleaner spacing to the USB Reader screen.",
+  "notes": "Thêm 8 khung viền trang sách sắc nét (mặc định Vân mây Như Ý) và chỉnh lề tới khung.\nGiữ độ đậm dpMetal Bold ổn định ở mọi mức đèn nền.\nCăn thẳng tên sách trên thanh trạng thái và giữ viền trang khi xem ảnh hoặc xoay ngang.",
+  "notes_en": "Adds 8 crisp page borders (default Ruyi Cloud) with adjustable inner margins.\nKeeps dpMetal Bold stroke weight consistent across all frontlight levels.\nAligns the book title on the status bar and preserves borders around images and in landscape.",
   "usb_parts": {
     "bootloader.bin": {
       "size": 18688,
-      "sha256": "94eedfd9a5655e7e479de19e36e4cb1c09201c223236fa3fe555216e31f7959b",
-      "md5": "409601b36e919ca32813b843907b51e3"
+      "sha256": "e32ca7921033b924d572f9cccf2a5ad2b622e3e5117b3673e72fb90a7255a9eb",
+      "md5": "db22ee4b95a5ddb516a0bbda0a8d5a8c"
     },
     "partitions.bin": {
       "size": 3072,
@@ -23,17 +23,17 @@
     },
     "storage-empty.bin": {
       "size": 5898240,
-      "sha256": "cad47c2feec41e80675c97c333b4498e98725ca84c3d80ccfc65c84d409bdec8",
-      "md5": "4d2991e426a9aa51a88e91ced8ee6a12"
+      "sha256": "19dab85fc5ffe4d660d29dc8c025ea7699a32d3f127e519390244a9b63a68722",
+      "md5": "94ea972708f5a5a220f76b6538e410b0"
     }
   },
-  "size": 4114656,
-  "sha256": "34aa28cfcf71c245555b70e4f4233318662d1932a244f1a3d8345b4ec50437a7",
-  "md5": "04e8cba3563df56a827975639d355a26",
+  "size": 4125552,
+  "sha256": "b57d5a87b8d681ef959b7e1ffcbe19f712a8fa403e5164d113d203bc9a404962",
+  "md5": "1ae67a3c028d25f86c77ea229171dfad",
   "clean_image": {
-    "sha256": "4373b1135d3771696244ab198aab06b812b0e6e19eb6c13d935f059711c9f8c1",
-    "md5": "d9e99e99c653dec2885e8ff764652ed6"
+    "sha256": "45b088e2e21c6caf75db9a00439048fb0d3d39bb0c0d4197ad9a702518f619f7",
+    "md5": "b87a5a199f21fd96d466a2183e24c8e5"
   },
   "flash_page": "https://dephia31.github.io/dpReader31/",
-  "previous_version": "1.9.0-vn"
+  "previous_version": "1.9.1-vn"
 }

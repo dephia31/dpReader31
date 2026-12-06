@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "edition": "plus",
+  "version": "1.9.1-plus-vn",
+  "project": "Kiikoread_Metalio_S31",
+  "board": "Metalio-EINK4-Plus-S31",
+  "layout": "metalio-s31-dual-5m-v1",
+  "minimum_base_version": "1.4.2",
+  "usb_only": false,
+  "url": "https://dephia31.github.io/dpReader31/releases/plus/dpReader_metalio47_firmware.bin",
+  "notes": "Khắc phục triệt để lỗi tự khởi động lại khi đọc và lật trang liên tục.\nKhắc phục lỗi mất tiếng dpVTTS sau khi máy ngủ sâu và làm lớn chữ hướng dẫn cài giọng đọc.\nThêm công tắc độ đậm chữ theo đèn nền và làm mới trang Mạng WiFi, Đầu đọc USB.",
+  "notes_en": "Fixes restarts when reading or turning pages continuously under power saving.\nFixes silent dpVTTS audio after Deep Sleep and enlarges the Voices setup guide.\nAdds a frontlight boldness toggle and refreshes Wi-Fi Network and USB Reader.",
+  "usb_parts": {
+    "bootloader.bin": {
+      "size": 18688,
+      "sha256": "c01a19ccfa1d8385d9fb30a76f252809ae3fdfa656c087ebbb461962fde55ead",
+      "md5": "f0b9cb23078df0cda5aac78565ba1c49"
+    },
+    "partitions.bin": {
+      "size": 3072,
+      "sha256": "5fb13c31d7bb5501fe7fbe00b34b12adfe1b304be8b3ce87f277efb613281ade",
+      "md5": "94ea2f661d23db44c71445b089ce5279"
+    },
+    "storage-empty.bin": {
+      "size": 5898240,
+      "sha256": "07ba86005e7b66279c149891ab203bae2523746289db26a5ed61e812bd633cfb",
+      "md5": "7bb3124446ed7932748ae11392eb0326"
+    }
+  },
+  "size": 4294512,
+  "sha256": "9851b9ef2967164aa1599ab6033bdae17857e27d942328f154f97119f20d5121",
+  "md5": "5731c3ec317296e13002711616eb1476",
+  "clean_image": {
+    "sha256": "3fd764ff0dad8215abe76f74a312d0c40b9aee817e819f1e63903df6840756eb",
+    "md5": "b14654b2761e47a64c8edb9f90485260"
+  },
+  "flash_page": "https://dephia31.github.io/dpReader31/",
+  "previous_version": "1.9.0-plus-vn"
+}

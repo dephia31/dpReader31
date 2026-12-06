@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://dpreader.pages.dev/?lang=en"><img src="https://img.shields.io/badge/Web%20Flash-Install%20from%20your%20browser-D52843?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Open Web Flash to install dpReader"></a>
-  <a href="https://github.com/dephia31/dpReader31/releases/tag/v1.9.1-vn"><img src="https://img.shields.io/badge/dpReader-1.9.1-222?style=for-the-badge&amp;logo=github" alt="dpReader 1.9.1"></a>
+  <a href="https://github.com/dephia31/dpReader31/releases/tag/v1.9.2-vn"><img src="https://img.shields.io/badge/dpReader-1.9.2-222?style=for-the-badge&amp;logo=github" alt="dpReader 1.9.2"></a>
 </p>
 
 **Install or update dpReader directly in Chrome or Edge.** Connect your Metalio with a USB-C data cable and open Web Flash. No desktop installer is required.
@@ -13,7 +13,7 @@
 | :---: | :---: | :---: | :---: |
 | Full Home | I Love Book | New Home | Library |
 
-## dpReader 1.9.1
+## dpReader 1.9.2
 
 Firmware for reading EPUB and TXT on the **Metalio E-Ink 4 Plus** (`metalio4.7`, 4.7 inches, ESP32-S31, 16 MB flash).
 
@@ -21,15 +21,13 @@ Firmware for reading EPUB and TXT on the **Metalio E-Ink 4 Plus** (`metalio4.7`,
   <img src="docs/screenshots/showcase/hero.jpg" width="460" alt="dpReader on Metalio E-Ink 4 Plus">
 </p>
 
-[Web Flash in English](https://dpreader.pages.dev/?lang=en) · [Download firmware 1.9.1](https://github.com/dephia31/dpReader31/releases/tag/v1.9.1-vn)
+[Web Flash in English](https://dpreader.pages.dev/?lang=en) · [Download firmware 1.9.2](https://github.com/dephia31/dpReader31/releases/tag/v1.9.2-vn)
 
-### What's new in 1.9.1
+### What's new in 1.9.2
 
-- **Rock-solid reading & page turns with power savings**: Fixes restarts when opening books, switching text boldness, or turning pages continuously while scaling CPU clock or waking from Light Sleep.
-- **New frontlight-linked boldness toggle**: Adds a toggle inside **Text Boldness** to enable or disable automatic level-2 boldness boost under bright frontlight (included in Settings Backup & Restore).
-- **Reliable `dpVTTS` audio & Bluetooth after Deep Sleep (Plus)**: Fixes silent playback after Deep Sleep, enlarges the Voices setup guide with a quick QR code (`flash.vreader.cloud/voices.html`), keeps continuous per-line underlines for the spoken paragraph, and disconnects headphones automatically on stop or lock.
-- **Crisper Wi-Fi screens & roomier USB Reader layout**: Unifies crisp black borders across **Wi-Fi Network** screens, adds clean padding on **USB Reader**, and turns off idle Wi-Fi immediately on exit.
-- **Upgraded Feedback & Bug Report on Web Flash & on-device**: Adds a required reply email so the developer can follow up with fix updates, and supports attaching multiple microSD log files (`dpreader_log.txt`, `dpreader_crash_*.txt`) for faster diagnosis.
+- **Crisp page borders & adjustable inner margins**: Adds **Page Border** under **Customize** with 8 sharp, dark artistic borders (default **Ruyi Cloud**, switchable or removable anytime) plus independent horizontal and vertical inner margin controls while keeping fast page turns and protecting borders from full-bleed images.
+- **Consistent `dpMetal Bold` & aligned status bar**: Keeps **dpMetal Bold** stroke weight uniform across all frontlight levels (`0%–100%`) when the tier-2 boost is off, and aligns the book title cleanly with the clock and battery indicators on the reader status bar (in both portrait and landscape).
+- **`0.9x` `dpVTTS` speed & lower idle Bluetooth power drain (Plus)**: Replaces the `0.75x` reading speed with a more natural **`0.9x`**, and releases idle Bluetooth audio links when cancelling scan/connect or leaving the audio settings screen.
 
 ### 1. Lock Screens: Cover Collage (5 styles, incl. Book Desk & Ring) & Current Book Cover (B1/B3)
 
@@ -117,7 +115,7 @@ Adjust fonts, text size, margins, line spacing and page-turn buttons. **Reading 
 3. Choose **Application update** for dpReader 1.4.2 or later with the compatible 256 KiB NVS layout. Choose **Full install** when switching from other firmware, upgrading from 1.4.1 or earlier, or recovering a device. Full installation erases internal storage and preserves the microSD card.
 4. Check the firmware version after restart. Devices with a compatible layout can update over Wi-Fi from 1.4.3 or use the microSD update package.
 
-[Standard USB bundle](releases/standard/dpReader-metalio47-1.9.1-vn-USB.zip) · [Plus USB bundle](releases/plus/dpReader-metalio47-1.9.1-plus-vn-USB.zip) · [Backup guide in Vietnamese](docs/BACKUP_AND_RESTORE.md)
+[Standard USB bundle](releases/standard/dpReader-metalio47-1.9.2-vn-USB.zip) · [Plus USB bundle](releases/plus/dpReader-metalio47-1.9.2-plus-vn-USB.zip) · [Backup guide in Vietnamese](docs/BACKUP_AND_RESTORE.md)
 
 ## Transfer books and change language
 
