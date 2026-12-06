@@ -73,6 +73,7 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
 .feedback-status{margin-top:10px;font-size:13px;color:var(--text-secondary)}
 .feedback-status.ok{color:var(--success-color)}
 .feedback-status.err{color:var(--danger-color)}
+.feedback-hint{color:var(--text-muted);font-size:12px;line-height:1.55;margin-top:8px}
 .form-row{display:flex;gap:12px;flex-wrap:wrap}
 .form-group p{font-size:12px;margin-top:10px}
 a{color:#ff9eaa;text-underline-offset:3px;overflow-wrap:anywhere}
