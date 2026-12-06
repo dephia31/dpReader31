@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://dpreader.pages.dev/"><img src="https://img.shields.io/badge/Web%20Flash-C%C3%A0i%20ngay%20tr%C3%AAn%20tr%C3%ACnh%20duy%E1%BB%87t-D52843?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Mở Web Flash để cài dpReader"></a>
-  <a href="https://github.com/dephia31/dpReader31/releases/tag/v1.8.9-vn"><img src="https://img.shields.io/badge/dpReader-1.8.9-222?style=for-the-badge&amp;logo=github" alt="dpReader 1.8.9"></a>
+  <a href="https://github.com/dephia31/dpReader31/releases/tag/v1.9.0-vn"><img src="https://img.shields.io/badge/dpReader-1.9.0-222?style=for-the-badge&amp;logo=github" alt="dpReader 1.9.0"></a>
 </p>
 
 **Cài hoặc cập nhật dpReader ngay trên Chrome hoặc Edge.** Kết nối Metalio bằng cáp USB-C có truyền dữ liệu rồi mở Web Flash. Bạn có thể nạp trực tiếp từ trình duyệt.
@@ -13,7 +13,7 @@
 | :---: | :---: | :---: | :---: |
 | Đầy đủ | I Love Book | New Home | Tủ sách |
 
-## dpReader 1.8.9
+## dpReader 1.9.0
 
 Firmware đọc EPUB và TXT dành cho **Metalio E-Ink 4 Plus 4,7 inch** (`metalio4.7`, ESP32-S31, flash 16 MB).
 
@@ -21,14 +21,13 @@ Firmware đọc EPUB và TXT dành cho **Metalio E-Ink 4 Plus 4,7 inch** (`metal
   <img src="docs/screenshots/showcase/hero.jpg" width="460" alt="dpReader trên Metalio E-Ink 4 Plus">
 </p>
 
-[Web Flash](https://dpreader.pages.dev/) · [Tải firmware 1.8.9](https://github.com/dephia31/dpReader31/releases/tag/v1.8.9-vn)
+[Web Flash](https://dpreader.pages.dev/) · [Tải firmware 1.9.0](https://github.com/dephia31/dpReader31/releases/tag/v1.9.0-vn)
 
-### Điểm mới trên 1.8.9
+### Điểm mới trên 1.9.0
 
-- **Đọc sách ngoại tuyến tiếng Việt & tiếng Anh trên bản Plus**: Hỗ trợ phát qua loa ngoài và tai nghe Bluetooth, kèm điều khiển phát, hẹn giờ tắt và tải bộ giọng đọc Voices ngay trên Web Flash.
-- **Bổ sung `dpMetal Dark 2` & làm mới `dpMetal Bold`**: Nét chữ đều, đậm đẹp hơn mà vẫn giữ tốc độ lật trang nhanh.
-- **Trợ lý AI ổn định & hỏi đáp giọng nói**: Giữ kết nối Wi-Fi ổn định trong suốt phiên AI, hỗ trợ hỏi đáp bằng giọng nói trên bản Plus và làm mới trang **Góp ý**.
-- **Hai phiên bản `Standard` & `Plus`**: Cả hai phiên bản đều giữ giao diện **I Love Book**; nâng cấp OTA từ **Full** tự chuyển lên **Plus**, còn **Love Book** tự chuyển sang **Standard**.
+- **Chữ viết & gạch chân rõ nét, không mờ dần**: Khắc phục hiện tượng chữ và gạch chân bị mờ dần hoặc răng cưa khi đọc lâu; làm đậm nét gạch chân ghi chú đã lưu và đường dẫn đọc.
+- **Gạch chân đoạn đang phát `dpVTTS` (bản Plus)**: Đổi đánh dấu đoạn đang đọc từ thanh dọc lề trái sang đường gạch chân liền mạch dưới từng dòng.
+- **Tiết kiệm pin khi nghe sách & chờ rảnh**: Tự ngắt kết nối tai nghe Bluetooth khi dừng đọc/khóa máy, cho phép máy hạ xung khi phát `dpVTTS` / Nghe bỏ túi, tối ưu Wi-Fi Trợ lý AI khi rảnh và loại bỏ các tác vụ chờ nền không cần thiết.
 
 ### 1. Màn hình khóa mới: Ghép bìa Tủ sách (5 kiểu, gồm Bàn Sách & Vòng Tròn) & Bìa sách đang đọc (B1/B3)
 
@@ -110,7 +109,7 @@ Tùy chỉnh phông chữ, cỡ chữ, lề, giãn dòng và phím lật trang. 
 3. Chọn **Cập nhật ứng dụng** nếu máy đang chạy dpReader 1.4.2 trở lên với bố cục NVS 256 KiB. Chọn **Nạp toàn phần** khi chuyển từ firmware khác, từ 1.4.1 trở xuống hoặc khi cần cứu máy. Nạp toàn phần xóa bộ nhớ trong và giữ nguyên thẻ microSD.
 4. Kiểm tra phiên bản sau khi máy khởi động lại. Với máy đã dùng bố cục tương thích, có thể cập nhật qua Wi-Fi từ 1.4.3 hoặc dùng gói cập nhật microSD.
 
-[Bộ USB Standard](releases/standard/dpReader-metalio47-1.8.9-vn-USB.zip) · [Bộ USB Plus](releases/plus/dpReader-metalio47-1.8.9-plus-vn-USB.zip) · [Hướng dẫn sao lưu](docs/BACKUP_AND_RESTORE.md)
+[Bộ USB Standard](releases/standard/dpReader-metalio47-1.9.0-vn-USB.zip) · [Bộ USB Plus](releases/plus/dpReader-metalio47-1.9.0-plus-vn-USB.zip) · [Hướng dẫn sao lưu](docs/BACKUP_AND_RESTORE.md)
 
 ## Chép sách và đổi ngôn ngữ
 
@@ -122,6 +121,6 @@ Màn Welcome cho chọn **Tiếng Việt** hoặc **English** khi cài mới. Đ
 
 ## English overview
 
-dpReader is EPUB and TXT reading firmware for the **Metalio E-Ink 4 Plus (4.7-inch, ESP32-S31)**. Version **1.8.9** introduces the **Standard** and **Plus** editions (both preserving the **I Love Book** home layout), adding **offline Vietnamese and English TTS** over speaker and Bluetooth headphones plus **voice AI** on **Plus**, along with crisp **dpMetal Dark 2** and refreshed **dpMetal Bold** typography, steadier AI Wi-Fi sessions, and a refreshed Feedback screen. Choose **Standard** for core reading and text AI, or **Plus** for offline TTS and voice AI.
+dpReader is EPUB and TXT reading firmware for the **Metalio E-Ink 4 Plus (4.7-inch, ESP32-S31)**. Version **1.9.0** fixes progressive text/underline fading and jagged glyph edges, darkens saved note underlines and reading-guide lines, switches `dpVTTS` active paragraph marking to a continuous underline on **Plus**, and adds major battery optimizations across Bluetooth audio, `dpVTTS`/Pocket Listen, AI Assistant Wi-Fi, and idle overlays. Choose **Standard** for core reading and text AI, or **Plus** for offline TTS and voice AI.
 
 [Read the full English guide](README.en.md) · [Open Web Flash in English](https://dephia31.github.io/dpReader31/?lang=en)

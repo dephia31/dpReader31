@@ -140,7 +140,7 @@
   const fbVer = document.getElementById("fb-version");
   const fbEmail = document.getElementById("fb-email");
   const fbMsg = document.getElementById("fb-message");
-  if (fbVer) fbVer.placeholder = "e.g. 1.8.9-plus-vn";
+  if (fbVer) fbVer.placeholder = "e.g. 1.9.0-plus-vn";
   if (fbEmail) fbEmail.placeholder = "name@example.com";
   if (fbMsg) fbMsg.placeholder = "Describe the issue or share your suggestion…";
 })();

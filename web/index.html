@@ -7,7 +7,7 @@
   <meta http-equiv="Pragma" content="no-cache">
   <meta http-equiv="Expires" content="0">
   <title>dpReader Metalio Plus Flasher - Trình Nạp Firmware Web</title>
-  <link rel="stylesheet" href="red-studio.css?v=11">
+  <link rel="stylesheet" href="red-studio.css?v=12">
 </head>
 <body>
   <div class="container">
@@ -151,8 +151,9 @@
       <div class="form-group" style="margin-bottom:16px;">
         <label for="release-version">Phiên bản để nạp:</label>
         <select id="release-version">
-          <option value="" selected>1.8.9-vn — mới nhất</option>
-          <option value="1.8.8-vn">1.8.8-vn — bản chính thức trước</option>
+          <option value="" selected>1.9.0-vn — mới nhất</option>
+          <option value="1.8.9-vn">1.8.9-vn — bản chính thức trước</option>
+          <option value="1.8.8-vn">1.8.8-vn</option>
           <option value="1.8.6-vn">1.8.6-vn</option>
           <option value="1.8.5-vn">1.8.5-vn</option>
           <option value="1.8.4-vn">1.8.4-vn</option>
@@ -191,13 +192,13 @@
         <p id="legacy-downloads" hidden><a id="release-usb-download" href="./releases/standard/dpReader_metalio47_full.bin" download>Tải bản đầy đủ cho USB</a></p>
       </div>
 
-      <p id="nvs256-download"><a id="release-installer-download" href="./releases/standard/dpReader-metalio47-1.8.9-vn-USB.zip" download>Tải bộ cài USB cho máy tính</a></p>
+      <p id="nvs256-download"><a id="release-installer-download" href="./releases/standard/dpReader-metalio47-1.9.0-vn-USB.zip" download>Tải bộ cài USB cho máy tính</a></p>
 
       <!-- Khung thông tin bản phát hành mới nhất tự động đồng bộ -->
       <div id="release-info-banner">
         <div>
           <span>
-            Phiên bản đã chọn: <span id="latest-version-name">v1.8.9-vn</span>
+            Phiên bản đã chọn: <span id="latest-version-name">v1.9.0-vn</span>
           </span>
           <span id="latest-version-size">Đang tải...</span>
         </div>
@@ -314,7 +315,7 @@
           </div>
           <div class="form-group">
             <label for="fb-version">Phiên bản trên máy</label>
-            <input id="fb-version" type="text" placeholder="Ví dụ: 1.8.9-plus-vn" maxlength="32">
+            <input id="fb-version" type="text" placeholder="Ví dụ: 1.9.0-plus-vn" maxlength="32">
           </div>
         </div>
         <div class="form-group">
@@ -339,8 +340,8 @@
     </footer>
   </div>
 
-  <script src="red-studio-language.js?v=5"></script>
-  <script type="module" src="red-studio-app.js?v=31"></script>
+  <script src="red-studio-language.js?v=6"></script>
+  <script type="module" src="red-studio-app.js?v=32"></script>
   <script>
   (() => {
     const ENDPOINT = "https://dpreader-feedback.dephia31.workers.dev/v1/report";

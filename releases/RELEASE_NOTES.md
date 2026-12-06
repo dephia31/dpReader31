@@ -1,3 +1,14 @@
+## dpReader 1.9.0 · Metalio 4.7 (ESP32-S31) · Standard & Plus
+
+- **Chữ viết & gạch chân rõ nét, không mờ dần**: Khắc phục hiện tượng chữ và gạch chân bị mờ dần hoặc răng cưa khi đọc lâu; làm đậm nét gạch chân ghi chú đã lưu và đường dẫn đọc.
+- **Gạch chân đoạn đang phát `dpVTTS` (bản Plus)**: Thay thanh dọc lề trái bằng đường gạch chân liền mạch dưới từng dòng của đoạn văn đang đọc.
+- **Tiết kiệm pin khi nghe sách & chờ rảnh**: Tự ngắt kết nối tai nghe Bluetooth khi dừng đọc hoặc khóa máy, hạ xung CPU khi phát `dpVTTS` / Nghe bỏ túi, tối ưu Wi-Fi Trợ lý AI khi rảnh và loại bỏ tác vụ nền dư thừa.
+- **Crisp, fade-free reading & sharper underlines**: Fixes progressive fading and jagged edges over consecutive page turns, and darkens saved highlight underlines and reading-guide lines.
+- **Continuous paragraph underline for `dpVTTS` (Plus)**: Replaces the left margin bar with a continuous underline beneath each line of the currently spoken paragraph.
+- **Battery & idle optimizations**: Disconnects Bluetooth audio on TTS stop/lock, enables dynamic CPU scaling during `dpVTTS` / Pocket Listen, skips AI Wi-Fi startup when no key is configured and drops idle AI Wi-Fi to Modem-Sleep, and removes unnecessary idle wakeups.
+
+Firmware source commit `bd741b49401ab9f23c5e91e4827322af7cba5b32`.
+
 ## dpReader 1.8.9 · Metalio 4.7 (ESP32-S31) · Standard & Plus
 
 - **Đọc sách ngoại tuyến trên bản Plus**: Hỗ trợ đọc sách tiếng Việt và tiếng Anh qua loa ngoài và tai nghe Bluetooth, kèm bảng điều khiển phát, hẹn giờ tắt và tải bộ giọng đọc Voices trên trang Web Flash.
