@@ -215,3 +215,39 @@ header h1{font-size:29px}
 .code-block{background:#0b0b10;border:1px solid var(--border-color);border-radius:8px;padding:12px 14px;font:12px/1.6 ui-monospace,monospace;color:#d6d6e6;overflow-x:auto;margin:10px 0;white-space:pre}
 .note-box{background:#1e1820;border:1px solid #58303d;border-radius:10px;padding:14px 16px;font-size:13px;color:var(--text-secondary);margin-top:12px}
 .note-box strong{color:var(--text-primary)}
+
+/* Interactive Selected-Version Banner & Full Changelog Modal */
+#release-info-banner.release-info-clickable{cursor:pointer;transition:border-color .15s,background .15s,transform .12s}
+#release-info-banner.release-info-clickable:hover,#release-info-banner.release-info-clickable:focus-visible{border-color:var(--accent-color);background:#21161e;outline:none}
+.release-info-top{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;margin-bottom:4px}
+.release-info-heading{min-width:0;flex:1}
+.changelog-badge{display:inline-flex;align-items:center;gap:4px;padding:5px 11px;border-radius:999px;background:var(--accent-color);color:#fff;font-size:11.5px;font-weight:600;line-height:1.2;white-space:nowrap;flex-shrink:0;box-shadow:0 2px 10px rgba(255,60,80,.32)}
+#release-info-banner.release-info-clickable:hover .changelog-badge{background:var(--accent-hover)}
+@media(max-width:460px){.release-info-top{flex-direction:column;align-items:flex-start}}
+
+.changelog-modal{position:fixed;inset:0;z-index:1000;display:flex;align-items:center;justify-content:center;padding:18px;background:rgba(6,6,10,.78);backdrop-filter:blur(4px)}
+.changelog-dialog{width:100%;max-width:720px;max-height:85vh;display:flex;flex-direction:column;background:var(--card-bg);border:1px solid #4a2a34;border-radius:14px;box-shadow:0 24px 60px rgba(0,0,0,.6);overflow:hidden}
+.changelog-dialog-header{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;padding:18px 22px 14px;border-bottom:1px solid var(--border-color);background:linear-gradient(120deg,#20131d,var(--card-bg) 70%)}
+.changelog-eyebrow{color:#ff8190;font:10.5px/1.4 ui-monospace,monospace;letter-spacing:1.5px;margin-bottom:3px}
+.changelog-dialog-header h3{font-size:19px;font-weight:600;line-height:1.25}
+.changelog-subtitle{font-size:12.5px;color:var(--text-secondary);margin-top:3px}
+.changelog-close-btn{flex-shrink:0;width:36px;height:36px;border-radius:8px;border:1px solid var(--border-color);background:#1a1a22;color:var(--text-primary);cursor:pointer;font-size:15px;display:inline-grid;place-items:center}
+.changelog-close-btn:hover{border-color:var(--accent-color);color:#fff}
+.changelog-tabs{display:flex;gap:8px;padding:12px 22px 0;border-bottom:1px solid var(--border-color);background:#131319}
+.changelog-tab{padding:9px 14px;border:1px solid transparent;border-bottom:none;border-radius:8px 8px 0 0;background:transparent;color:var(--text-secondary);font-size:13px;font-weight:500;cursor:pointer}
+.changelog-tab:hover{color:var(--text-primary)}
+.changelog-tab.active{background:var(--card-bg);border-color:var(--border-color);color:#fff;position:relative;top:1px}
+.changelog-dialog-body{overflow-y:auto;padding:18px 22px;display:flex;flex-direction:column;gap:14px;font-size:13px;line-height:1.6}
+.changelog-section{background:#16161e;border:1px solid var(--border-color);border-radius:10px;padding:14px 16px}
+.changelog-section.selected{border-color:var(--accent-color);background:#1f141c}
+.changelog-section-head{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px}
+.changelog-section-head h4{font-size:15px;font-weight:600;color:var(--text-primary)}
+.changelog-selected-pill{font-size:11px;font-weight:600;padding:2px 8px;border-radius:999px;background:var(--accent-color);color:#fff}
+.changelog-list{padding-left:18px;color:var(--text-secondary);display:flex;flex-direction:column;gap:6px}
+.changelog-list strong{color:var(--text-primary)}
+.changelog-list code{font:12px ui-monospace,monospace;color:#ffd0d7;background:#231b24;padding:1px 5px;border-radius:4px}
+.changelog-commit{margin-top:8px;font:11.5px ui-monospace,monospace;color:var(--text-muted);overflow-wrap:anywhere}
+.changelog-meta-box{background:#121218;border:1px solid var(--border-color);border-radius:9px;padding:12px 14px;font:12px/1.6 ui-monospace,monospace;color:var(--text-secondary);overflow-wrap:anywhere}
+.changelog-dialog-footer{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:14px 22px;border-top:1px solid var(--border-color);background:#131319}
+.changelog-done-btn{min-height:38px;padding:8px 18px;font-size:13px}
+@media(max-width:740px){.changelog-modal{padding:10px}.changelog-dialog{max-height:90vh}.changelog-dialog-header,.changelog-tabs,.changelog-dialog-body,.changelog-dialog-footer{padding-left:15px;padding-right:15px}}

@@ -789,3 +789,251 @@ flashBtn.addEventListener("click", async () => {
 });
 
 syncInstallationGuide();
+
+// ---- Full Changelog Modal ----
+const releaseInfoBanner = document.getElementById("release-info-banner");
+const changelogModal = document.getElementById("changelog-modal");
+const changelogModalBody = document.getElementById("changelog-modal-body");
+const changelogModalSubtitle = document.getElementById("changelog-modal-subtitle");
+const changelogGithubLink = document.getElementById("changelog-github-link");
+const changelogTabSelected = document.getElementById("changelog-tab-selected");
+const changelogTabAll = document.getElementById("changelog-tab-all");
+const changelogCloseBtn = document.getElementById("changelog-modal-close");
+const changelogDoneBtn = document.getElementById("changelog-modal-done");
+let cachedReleaseNotes = null;
+let activeChangelogTab = "selected";
+
+function baseVersionOf(version) {
+  return typeof version === "string"
+    ? version.replace(/^v/, "").replace(/-(?:plus|love)?-?vn$/, "")
+    : "";
+}
+
+function parseReleaseNotes(markdown) {
+  const sections = [];
+  let current = null;
+  for (const rawLine of String(markdown || "").split(/\r?\n/)) {
+    const line = rawLine.trim();
+    const headingMatch = /^##\s+dpReader\s+(\d+\.\d+\.\d+)\b(.*)$/.exec(line);
+    if (headingMatch) {
+      current = { baseVersion: headingMatch[1], heading: line.slice(3), items: [], commit: "" };
+      sections.push(current);
+      continue;
+    }
+    if (!current || !line) continue;
+    if (line.startsWith("- ")) {
+      current.items.push(line.slice(2).trim());
+    } else if (/^Firmware source commit\b/i.test(line)) {
+      current.commit = line;
+    }
+  }
+  return sections;
+}
+
+function hasVietnameseChars(text) {
+  return /[àáạảãâầấậẩẫăằắặẳẵèéẹẻẽêềếệểễìíịỉĩòóọỏõôồốộổỗơờớợởỡùúụủũưừứựửữỳýỵỷỹđ]/i.test(text);
+}
+
+function filterItemsByLanguage(items) {
+  const viItems = [];
+  const enItems = [];
+  for (const item of items) {
+    if (hasVietnameseChars(item)) viItems.push(item);
+    else enItems.push(item);
+  }
+  if (viItems.length > 0 && enItems.length > 0) {
+    return english ? enItems : viItems;
+  }
+  return items;
+}
+
+function renderInlineMarkdown(parent, text) {
+  const tokens = String(text || "").split(/(\*\*[^*]+\*\*|`[^`]+`)/g);
+  for (const tok of tokens) {
+    if (!tok) continue;
+    if (tok.startsWith("**") && tok.endsWith("**") && tok.length > 4) {
+      const strong = document.createElement("strong");
+      strong.textContent = tok.slice(2, -2);
+      parent.appendChild(strong);
+    } else if (tok.startsWith("`") && tok.endsWith("`") && tok.length > 2) {
+      const code = document.createElement("code");
+      code.textContent = tok.slice(1, -1);
+      parent.appendChild(code);
+    } else {
+      parent.appendChild(document.createTextNode(tok));
+    }
+  }
+}
+
+function renderChangelogSection(section, isSelected) {
+  const wrap = document.createElement("section");
+  wrap.className = `changelog-section${isSelected ? " selected" : ""}`;
+  const head = document.createElement("div");
+  head.className = "changelog-section-head";
+  const h4 = document.createElement("h4");
+  h4.textContent = section.heading;
+  head.appendChild(h4);
+  if (isSelected) {
+    const pill = document.createElement("span");
+    pill.className = "changelog-selected-pill";
+    pill.textContent = t("Đang chọn", "Selected");
+    head.appendChild(pill);
+  }
+  wrap.appendChild(head);
+
+  const items = filterItemsByLanguage(section.items);
+  if (items.length > 0) {
+    const ul = document.createElement("ul");
+    ul.className = "changelog-list";
+    for (const item of items) {
+      const li = document.createElement("li");
+      renderInlineMarkdown(li, item);
+      ul.appendChild(li);
+    }
+    wrap.appendChild(ul);
+  }
+  if (section.commit) {
+    const commitEl = document.createElement("div");
+    commitEl.className = "changelog-commit";
+    renderInlineMarkdown(commitEl, section.commit);
+    wrap.appendChild(commitEl);
+  }
+  return wrap;
+}
+
+async function loadReleaseNotes() {
+  if (cachedReleaseNotes) return cachedReleaseNotes;
+  for (const url of [
+    `./releases/RELEASE_NOTES.md?t=${Date.now()}`,
+    `https://raw.githubusercontent.com/dephia31/dpReader31/main/releases/RELEASE_NOTES.md?t=${Date.now()}`,
+  ]) {
+    try {
+      const res = await fetch(url, { cache: "no-store" });
+      if (res.ok) {
+        const parsed = parseReleaseNotes(await res.text());
+        if (parsed.length > 0) {
+          cachedReleaseNotes = parsed;
+          return parsed;
+        }
+      }
+    } catch (_) {}
+  }
+  return [];
+}
+
+function renderSelectedVersionMeta(container) {
+  if (!currentReleaseInfo) return;
+  const box = document.createElement("div");
+  box.className = "changelog-meta-box";
+  const lines = [
+    `${t("Phiên bản", "Version")}: ${currentReleaseInfo.version}`,
+    currentReleaseInfo.edition ? `${t("Nhánh", "Edition")}: ${currentReleaseInfo.edition}` : null,
+    currentReleaseInfo.size ? `${t("Dung lượng", "Size")}: ${(currentReleaseInfo.size / 1024 / 1024).toFixed(2)} MB (${currentReleaseInfo.size} bytes)` : null,
+    currentReleaseInfo.sha256 ? `SHA-256: ${currentReleaseInfo.sha256}` : null,
+  ].filter(Boolean);
+  box.textContent = lines.join("\n");
+  box.style.whiteSpace = "pre-line";
+  container.appendChild(box);
+}
+
+async function renderChangelogBody() {
+  if (!changelogModalBody) return;
+  changelogModalBody.replaceChildren();
+  const loading = document.createElement("p");
+  loading.textContent = t("Đang tải changelog đầy đủ…", "Loading full changelog…");
+  changelogModalBody.appendChild(loading);
+
+  const sections = await loadReleaseNotes();
+  const selectedVer = currentReleaseInfo?.version || document.getElementById("release-version")?.value || "";
+  const selectedBase = baseVersionOf(selectedVer);
+
+  changelogModalBody.replaceChildren();
+  if (activeChangelogTab === "selected") {
+    const match = selectedBase ? sections.find(s => s.baseVersion === selectedBase) : null;
+    if (match) {
+      changelogModalBody.appendChild(renderChangelogSection(match, true));
+    } else if (currentReleaseInfo) {
+      const rawNotes = english && currentReleaseInfo.notes_en ? currentReleaseInfo.notes_en : currentReleaseInfo.notes;
+      const fallbackItems = String(rawNotes || "").split(/\r?\n/).map(s => s.trim()).filter(Boolean);
+      changelogModalBody.appendChild(renderChangelogSection({
+        baseVersion: selectedBase,
+        heading: `dpReader ${selectedVer}`,
+        items: fallbackItems.length ? fallbackItems : [t("Xem chi tiết phát hành trên GitHub Releases.", "See full details on GitHub Releases.")],
+        commit: "",
+      }, true));
+    } else {
+      const empty = document.createElement("p");
+      empty.textContent = t("Chưa có thông tin changelog cho phiên bản này.", "No changelog is available for this version.");
+      changelogModalBody.appendChild(empty);
+    }
+    renderSelectedVersionMeta(changelogModalBody);
+    return;
+  }
+
+  if (sections.length === 0) {
+    const empty = document.createElement("p");
+    empty.textContent = t("Không tải được nhật ký phát hành. Vui lòng mở GitHub Releases.", "Could not load release notes. Please check GitHub Releases.");
+    changelogModalBody.appendChild(empty);
+    return;
+  }
+  for (const section of sections) {
+    changelogModalBody.appendChild(renderChangelogSection(section, Boolean(selectedBase && section.baseVersion === selectedBase)));
+  }
+}
+
+function setChangelogTab(tab) {
+  activeChangelogTab = tab;
+  if (changelogTabSelected) {
+    changelogTabSelected.classList.toggle("active", tab === "selected");
+    changelogTabSelected.setAttribute?.("aria-selected", String(tab === "selected"));
+  }
+  if (changelogTabAll) {
+    changelogTabAll.classList.toggle("active", tab === "all");
+    changelogTabAll.setAttribute?.("aria-selected", String(tab === "all"));
+  }
+  void renderChangelogBody();
+}
+
+function closeChangelogModal() {
+  if (!changelogModal) return;
+  changelogModal.hidden = true;
+  if (typeof document.body === "object" && document.body) document.body.style.overflow = "";
+  releaseInfoBanner?.focus?.();
+}
+
+function openChangelogModal(tab = "selected") {
+  if (!changelogModal) return;
+  const selectedVer = currentReleaseInfo?.version || document.getElementById("release-version")?.value || "1.9.0-vn";
+  const selectedBase = baseVersionOf(selectedVer);
+  const sizeText = currentReleaseInfo?.size ? ` · ${(currentReleaseInfo.size / 1024 / 1024).toFixed(2)} MB` : "";
+  if (changelogModalSubtitle) changelogModalSubtitle.textContent = `v${selectedVer.replace(/^v/, "")}${sizeText}`;
+  if (changelogGithubLink) {
+    changelogGithubLink.href = selectedBase
+      ? `https://github.com/dephia31/dpReader31/releases/tag/v${selectedBase}-vn`
+      : "https://github.com/dephia31/dpReader31/releases";
+  }
+  changelogModal.hidden = false;
+  if (typeof document.body === "object" && document.body) document.body.style.overflow = "hidden";
+  setChangelogTab(tab);
+  changelogCloseBtn?.focus?.();
+}
+
+if (typeof document.addEventListener === "function") {
+  releaseInfoBanner?.addEventListener("click", () => openChangelogModal("selected"));
+  releaseInfoBanner?.addEventListener("keydown", e => {
+    if (e.key === "Enter" || e.key === " ") {
+      e.preventDefault();
+      openChangelogModal("selected");
+    }
+  });
+  changelogTabSelected?.addEventListener("click", () => setChangelogTab("selected"));
+  changelogTabAll?.addEventListener("click", () => setChangelogTab("all"));
+  changelogCloseBtn?.addEventListener("click", closeChangelogModal);
+  changelogDoneBtn?.addEventListener("click", closeChangelogModal);
+  changelogModal?.addEventListener("click", e => {
+    if (e.target === changelogModal) closeChangelogModal();
+  });
+  document.addEventListener("keydown", e => {
+    if (e.key === "Escape" && changelogModal && !changelogModal.hidden) closeChangelogModal();
+  });
+}

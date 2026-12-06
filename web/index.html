@@ -7,7 +7,7 @@
   <meta http-equiv="Pragma" content="no-cache">
   <meta http-equiv="Expires" content="0">
   <title>dpReader Metalio Plus Flasher - Trình Nạp Firmware Web</title>
-  <link rel="stylesheet" href="red-studio.css?v=12">
+  <link rel="stylesheet" href="red-studio.css?v=13">
 </head>
 <body>
   <div class="container">
@@ -195,12 +195,15 @@
       <p id="nvs256-download"><a id="release-installer-download" href="./releases/standard/dpReader-metalio47-1.9.0-vn-USB.zip" download>Tải bộ cài USB cho máy tính</a></p>
 
       <!-- Khung thông tin bản phát hành mới nhất tự động đồng bộ -->
-      <div id="release-info-banner">
-        <div>
-          <span>
-            Phiên bản đã chọn: <span id="latest-version-name">v1.9.0-vn</span>
-          </span>
-          <span id="latest-version-size">Đang tải...</span>
+      <div id="release-info-banner" class="release-info-clickable" role="button" tabindex="0" aria-haspopup="dialog" aria-controls="changelog-modal">
+        <div class="release-info-top">
+          <div class="release-info-heading">
+            <span>
+              Phiên bản đã chọn: <span id="latest-version-name">v1.9.0-vn</span>
+            </span>
+            <span id="latest-version-size">Đang tải...</span>
+          </div>
+          <span class="changelog-badge" id="changelog-open-badge">📋 Xem đầy đủ changelog ›</span>
         </div>
         <div id="latest-version-notes">
           Đang kiểm tra thông tin bản phát hành mới nhất từ máy chủ...
@@ -335,13 +338,35 @@
       </form>
     </div>
 
+    <div id="changelog-modal" class="changelog-modal" role="dialog" aria-modal="true" aria-labelledby="changelog-modal-title" hidden>
+      <div class="changelog-dialog">
+        <div class="changelog-dialog-header">
+          <div>
+            <div class="changelog-eyebrow">NHẬT KÝ PHÁT HÀNH FIRMWARE</div>
+            <h3 id="changelog-modal-title">Changelog đầy đủ</h3>
+            <p id="changelog-modal-subtitle" class="changelog-subtitle">v1.9.0-vn</p>
+          </div>
+          <button type="button" id="changelog-modal-close" class="changelog-close-btn" aria-label="Đóng">✕</button>
+        </div>
+        <div class="changelog-tabs" role="tablist">
+          <button type="button" id="changelog-tab-selected" class="changelog-tab active" role="tab" aria-selected="true">Phiên bản đang chọn</button>
+          <button type="button" id="changelog-tab-all" class="changelog-tab" role="tab" aria-selected="false">Tất cả phiên bản</button>
+        </div>
+        <div id="changelog-modal-body" class="changelog-dialog-body"></div>
+        <div class="changelog-dialog-footer">
+          <a id="changelog-github-link" href="https://github.com/dephia31/dpReader31/releases" target="_blank" rel="noopener">Mở trên GitHub Releases ↗</a>
+          <button type="button" id="changelog-modal-done" class="btn btn-primary changelog-done-btn">Đóng</button>
+        </div>
+      </div>
+    </div>
+
     <footer>
       Dự án <a href="https://github.com/dephia31/dpReader31" target="_blank">dpReader31</a> · Firmware Metalio 4.7 Plus (ESP32-S31) · Mã nguồn mở Apache-2.0
     </footer>
   </div>
 
-  <script src="red-studio-language.js?v=6"></script>
-  <script type="module" src="red-studio-app.js?v=32"></script>
+  <script src="red-studio-language.js?v=7"></script>
+  <script type="module" src="red-studio-app.js?v=33"></script>
   <script>
   (() => {
     const ENDPOINT = "https://dpreader-feedback.dephia31.workers.dev/v1/report";
