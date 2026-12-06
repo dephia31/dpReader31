@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "edition": "standard",
+  "version": "1.9.1-vn",
+  "project": "Kiikoread_Metalio_S31",
+  "board": "Metalio-EINK4-Plus-S31",
+  "layout": "metalio-s31-dual-5m-v1",
+  "minimum_base_version": "1.4.2",
+  "usb_only": false,
+  "url": "https://dephia31.github.io/dpReader31/releases/standard/dpReader_metalio47_firmware.bin",
+  "notes": "Khắc phục triệt để lỗi tự khởi động lại khi đọc và lật trang liên tục lúc máy tiết kiệm điện.\nThêm công tắc tắt tự tăng độ đậm chữ mức 2 khi bật đèn nền sáng cao.\nĐồng bộ viền đen sắc nét trên trang Mạng WiFi và nới thoáng trang Đầu đọc USB.",
+  "notes_en": "Fixes restarts when reading or turning pages continuously under dynamic power saving.\nAdds a toggle to disable automatic level-2 text boldness boost under bright frontlight.\nRefreshes Wi-Fi Network borders and adds cleaner spacing to the USB Reader screen.",
+  "usb_parts": {
+    "bootloader.bin": {
+      "size": 18688,
+      "sha256": "94eedfd9a5655e7e479de19e36e4cb1c09201c223236fa3fe555216e31f7959b",
+      "md5": "409601b36e919ca32813b843907b51e3"
+    },
+    "partitions.bin": {
+      "size": 3072,
+      "sha256": "5fb13c31d7bb5501fe7fbe00b34b12adfe1b304be8b3ce87f277efb613281ade",
+      "md5": "94ea2f661d23db44c71445b089ce5279"
+    },
+    "storage-empty.bin": {
+      "size": 5898240,
+      "sha256": "cad47c2feec41e80675c97c333b4498e98725ca84c3d80ccfc65c84d409bdec8",
+      "md5": "4d2991e426a9aa51a88e91ced8ee6a12"
+    }
+  },
+  "size": 4114656,
+  "sha256": "34aa28cfcf71c245555b70e4f4233318662d1932a244f1a3d8345b4ec50437a7",
+  "md5": "04e8cba3563df56a827975639d355a26",
+  "clean_image": {
+    "sha256": "4373b1135d3771696244ab198aab06b812b0e6e19eb6c13d935f059711c9f8c1",
+    "md5": "d9e99e99c653dec2885e8ff764652ed6"
+  },
+  "flash_page": "https://dephia31.github.io/dpReader31/",
+  "previous_version": "1.9.0-vn"
+}

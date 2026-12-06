@@ -149,12 +149,21 @@ def verify_all():
         assert (plus_folder/'metalio-s31-update.json').exists(), '1.8.9+ requires releases/plus/'
         plus=verify(plus_folder,'plus')
         assert plus['version'].removesuffix('-plus-vn')==standard['version'].removesuffix('-vn')
-        ver_base = standard['version'].removesuffix('-vn')
-        verify_legacy_bridge(ROOT/'releases', ver_base + '-vn', 'plus', 'dpReader_metalio47_plus_ota.bin', 'releases/')
+        bridge_std = json.loads((ROOT/'releases/metalio-s31-update.json').read_text())
+        bridge_std_ver = bridge_std['version']
+        assert bridge_std_ver.endswith('-vn')
+        bridge_std_base = tuple(int(x) for x in bridge_std_ver.removesuffix('-vn').split('.'))
+        assert (1, 8, 9) <= bridge_std_base <= base
+        verify_legacy_bridge(ROOT/'releases', bridge_std_ver, 'plus', 'dpReader_metalio47_plus_ota.bin', 'releases/')
         assert (ROOT/'metalio-s31-update.json').read_bytes() == (ROOT/'releases/metalio-s31-update.json').read_bytes()
         if (ROOT/'dpreader-s31-update.json').exists():
             assert (ROOT/'dpreader-s31-update.json').read_bytes() == (ROOT/'releases/metalio-s31-update.json').read_bytes()
-        verify_legacy_bridge(ROOT/'releases/love-book', ver_base + '-love-vn', 'standard', 'dpReader_metalio47_standard_ota.bin', 'releases/love-book/')
+        bridge_love = json.loads((ROOT/'releases/love-book/metalio-s31-update.json').read_text())
+        bridge_love_ver = bridge_love['version']
+        assert bridge_love_ver.endswith('-love-vn')
+        bridge_love_base = tuple(int(x) for x in bridge_love_ver.removesuffix('-love-vn').split('.'))
+        assert (1, 8, 9) <= bridge_love_base <= base
+        verify_legacy_bridge(ROOT/'releases/love-book', bridge_love_ver, 'standard', 'dpReader_metalio47_standard_ota.bin', 'releases/love-book/')
         return standard,plus
     love_folder=ROOT/'releases/love-book'
     required=base >= (1,3,3)

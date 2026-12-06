@@ -1,3 +1,14 @@
+## dpReader 1.9.2 · Metalio 4.7 (ESP32-S31) · Standard & Plus
+
+- **Khung viền trang sách sắc nét & tùy chỉnh lề tới khung**: Bổ sung mục **Khung viền trang** trong **Tùy chỉnh** với 8 mẫu khung nghệ thuật đen đậm sắc nét (mặc định **Vân mây Như Ý**, có thể đổi hoặc tắt viền bất cứ lúc nào), cho phép chỉnh riêng **Lề trái / phải** và **Lề trên / dưới** từ nội dung sách tới khung viền mà vẫn giữ tốc độ lật trang nhanh và không bị ảnh minh họa che mất viền.
+- **Chữ `dpMetal Bold` đồng nhất & căn thẳng thanh trạng thái**: Giữ độ đậm nét chữ **dpMetal Bold** ổn định ở mọi mức đèn nền (`0%–100%`) khi tắt tự tăng độ đậm mức 2; căn thẳng hàng tên sách với đồng hồ và pin trên thanh trạng thái trang đọc (kể cả khi xoay ngang).
+- **Đọc sách nói `dpVTTS` `0.9x` & tiết kiệm pin âm thanh Bluetooth (bản Plus)**: Đổi mức tốc độ đọc `0.75x` thành **`0.9x`** tự nhiên dễ nghe hơn; khắc phục kẹt trạng thái và tự giải phóng kết nối chờ Bluetooth khi hủy quét/kết nối hoặc rời màn hình âm thanh để tiết kiệm pin lúc máy nghỉ.
+- **Crisp page borders & adjustable inner margins**: Adds **Page Border** under **Customize** with 8 sharp, dark artistic borders (default **Ruyi Cloud**, switchable or removable anytime) plus independent horizontal and vertical inner margin controls while keeping fast page turns and protecting borders from full-bleed images.
+- **Consistent `dpMetal Bold` & aligned status bar**: Keeps **dpMetal Bold** stroke weight uniform across all frontlight levels (`0%–100%`) when the tier-2 boost is off, and aligns the book title cleanly with the clock and battery indicators on the reader status bar (in both portrait and landscape).
+- **`0.9x` `dpVTTS` speed & lower idle Bluetooth power drain (Plus)**: Replaces the `0.75x` reading speed with a more natural **`0.9x`**, and releases idle Bluetooth audio links when cancelling scan/connect or leaving the audio settings screen.
+
+Firmware source commit `dc148c51cf931f394220f59544ec06e14f5f6d71`.
+
 ## dpReader 1.9.1 · Metalio 4.7 (ESP32-S31) · Standard & Plus
 
 - **Đọc & lật trang ổn định, tiết kiệm pin**: Khắc phục triệt để lỗi tự khởi động lại khi mở sách, đổi độ đậm và lật trang liên tục lúc máy hạ xung tiết kiệm điện hoặc thức dậy từ chế độ ngủ nhẹ.

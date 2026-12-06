@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://dpreader.pages.dev/"><img src="https://img.shields.io/badge/Web%20Flash-C%C3%A0i%20ngay%20tr%C3%AAn%20tr%C3%ACnh%20duy%E1%BB%87t-D52843?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Mở Web Flash để cài dpReader"></a>
-  <a href="https://github.com/dephia31/dpReader31/releases/tag/v1.9.1-vn"><img src="https://img.shields.io/badge/dpReader-1.9.1-222?style=for-the-badge&amp;logo=github" alt="dpReader 1.9.1"></a>
+  <a href="https://github.com/dephia31/dpReader31/releases/tag/v1.9.2-vn"><img src="https://img.shields.io/badge/dpReader-1.9.2-222?style=for-the-badge&amp;logo=github" alt="dpReader 1.9.2"></a>
 </p>
 
 **Cài hoặc cập nhật dpReader ngay trên Chrome hoặc Edge.** Kết nối Metalio bằng cáp USB-C có truyền dữ liệu rồi mở Web Flash. Bạn có thể nạp trực tiếp từ trình duyệt.
@@ -13,7 +13,7 @@
 | :---: | :---: | :---: | :---: |
 | Đầy đủ | I Love Book | New Home | Tủ sách |
 
-## dpReader 1.9.1
+## dpReader 1.9.2
 
 Firmware đọc EPUB và TXT dành cho **Metalio E-Ink 4 Plus 4,7 inch** (`metalio4.7`, ESP32-S31, flash 16 MB).
 
@@ -21,15 +21,13 @@ Firmware đọc EPUB và TXT dành cho **Metalio E-Ink 4 Plus 4,7 inch** (`metal
   <img src="docs/screenshots/showcase/hero.jpg" width="460" alt="dpReader trên Metalio E-Ink 4 Plus">
 </p>
 
-[Web Flash](https://dpreader.pages.dev/) · [Tải firmware 1.9.1](https://github.com/dephia31/dpReader31/releases/tag/v1.9.1-vn)
+[Web Flash](https://dpreader.pages.dev/) · [Tải firmware 1.9.2](https://github.com/dephia31/dpReader31/releases/tag/v1.9.2-vn)
 
-### Điểm mới trên 1.9.1
+### Điểm mới trên 1.9.2
 
-- **Đọc & lật trang ổn định tuyệt đối, tiết kiệm pin tối ưu**: Khắc phục triệt để hiện tượng tự khởi động lại khi mở sách, đổi độ đậm chữ và lật trang liên tục lúc máy chuyển tốc độ tiết kiệm điện hoặc thức dậy từ chế độ ngủ nhẹ.
-- **Tùy chọn độ đậm chữ theo đèn nền mới**: Thêm công tắc trong bảng **Độ đậm chữ** để chủ động bật/tắt tự động tăng độ đậm chữ mức 2 khi đèn nền sáng cao, dễ dàng giữ nét chữ đồng nhất giữa ban ngày và ban đêm (lưu cùng Sao lưu & Khôi phục).
-- **Âm thanh `dpVTTS` & tai nghe Bluetooth ổn định sau ngủ sâu (bản Plus)**: Khắc phục lỗi mất tiếng khi phát sách nói sau thời gian máy ngủ sâu; làm lớn chữ khung hướng dẫn cài gói giọng đọc kèm mã QR mở nhanh trang tải Voices (`flash.vreader.cloud/voices.html`), giữ gạch chân liền mạch dưới từng dòng đang đọc và tự ngắt tai nghe khi dừng hoặc khóa máy.
-- **Giao diện Mạng WiFi sắc nét & trang Đầu đọc USB thoáng rộng**: Đồng bộ đường viền khung đen đậm trên các trang **Mạng WiFi**, nới rộng khoảng cách thoáng mắt cho trang **Đầu đọc USB**, và tự tắt Wi-Fi chờ rảnh khi rời màn hình Truyền sách.
-- **Mục Góp ý & Báo lỗi mới trên Web Flash & trên máy**: Cho phép nhập email để nhà phát triển liên hệ hỗ trợ & phản hồi kết quả, hỗ trợ đính kèm nhiều tệp nhật ký (`dpreader_log.txt`, `dpreader_crash_*.txt`) từ thẻ nhớ để chẩn đoán nhanh.
+- **Khung viền trang sách sắc nét & tùy chỉnh lề tới khung**: Bổ sung mục **Khung viền trang** trong **Tùy chỉnh** với 8 mẫu khung nghệ thuật đen đậm sắc nét (mặc định **Vân mây Như Ý**, có thể đổi hoặc tắt viền bất cứ lúc nào), cho phép chỉnh riêng **Lề trái / phải** và **Lề trên / dưới** từ nội dung sách tới khung viền mà vẫn giữ tốc độ lật trang nhanh và không bị ảnh minh họa che mất viền.
+- **Chữ `dpMetal Bold` đồng nhất & căn thẳng thanh trạng thái**: Giữ độ đậm nét chữ **dpMetal Bold** ổn định ở mọi mức đèn nền (`0%–100%`) khi tắt tự tăng độ đậm mức 2; căn thẳng hàng tên sách với đồng hồ và pin trên thanh trạng thái trang đọc (kể cả khi xoay ngang).
+- **Đọc sách nói `dpVTTS` `0.9x` & tiết kiệm pin âm thanh Bluetooth (bản Plus)**: Đổi mức tốc độ đọc `0.75x` thành **`0.9x`** tự nhiên dễ nghe hơn; khắc phục kẹt trạng thái và tự giải phóng kết nối chờ Bluetooth khi hủy quét/kết nối hoặc rời màn hình âm thanh để tiết kiệm pin lúc máy nghỉ.
 
 ### 1. Màn hình khóa mới: Ghép bìa Tủ sách (5 kiểu, gồm Bàn Sách & Vòng Tròn) & Bìa sách đang đọc (B1/B3)
 
@@ -117,7 +115,7 @@ Tùy chỉnh phông chữ, cỡ chữ, lề, giãn dòng và phím lật trang. 
 3. Chọn **Cập nhật ứng dụng** nếu máy đang chạy dpReader 1.4.2 trở lên với bố cục NVS 256 KiB. Chọn **Nạp toàn phần** khi chuyển từ firmware khác, từ 1.4.1 trở xuống hoặc khi cần cứu máy. Nạp toàn phần xóa bộ nhớ trong và giữ nguyên thẻ microSD.
 4. Kiểm tra phiên bản sau khi máy khởi động lại. Với máy đã dùng bố cục tương thích, có thể cập nhật qua Wi-Fi từ 1.4.3 hoặc dùng gói cập nhật microSD.
 
-[Bộ USB Standard](releases/standard/dpReader-metalio47-1.9.1-vn-USB.zip) · [Bộ USB Plus](releases/plus/dpReader-metalio47-1.9.1-plus-vn-USB.zip) · [Hướng dẫn sao lưu](docs/BACKUP_AND_RESTORE.md)
+[Bộ USB Standard](releases/standard/dpReader-metalio47-1.9.2-vn-USB.zip) · [Bộ USB Plus](releases/plus/dpReader-metalio47-1.9.2-plus-vn-USB.zip) · [Hướng dẫn sao lưu](docs/BACKUP_AND_RESTORE.md)
 
 ## Chép sách và đổi ngôn ngữ
 
