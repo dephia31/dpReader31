@@ -53,6 +53,8 @@
   "Ảnh 16 MB dành cho máy đang dùng 1.4.1 trở xuống, firmware khác hoặc cần cứu máy. Xóa dữ liệu trong máy, giữ thẻ SD.": "16 MB image for 1.4.1 or earlier, other firmware or recovery. Erases internal data and preserves the SD card.",
   "Dành cho máy đã dùng dpReader 1.4.2 trở lên với NVS 256 KiB. Giữ cài đặt và dữ liệu.": "For dpReader 1.4.2 and later with 256 KiB NVS. Keeps settings and data.",
   "Phiên bản để nạp:": "Version to install:",
+  "1.9.1-vn — mới nhất": "1.9.1-vn — latest",
+  "1.9.0-vn — bản chính thức trước": "1.9.0-vn — previous release",
   "1.5.5-vn — mới nhất": "1.5.5-vn — latest",
   "1.5.9-vn — bản chính thức trước": "1.5.9-vn — previous release",
   "Tải ứng dụng cập nhật qua thẻ TF": "Download the microSD update",
@@ -108,17 +110,23 @@
   "Giao diện Home": "Home layouts",
   "Đầy đủ": "Full",
   "💬 Góp ý & Báo lỗi Firmware": "💬 Firmware Feedback & Bug Report",
-  "Gửi góp ý tính năng hoặc đính kèm file": "Send feature suggestions or attach",
-  "từ thẻ nhớ về cho nhóm phát triển.": "from your microSD card to the developer.",
+  "Vui lòng nhập email để nhóm phát triển (dev) có thể phản hồi, trao đổi thêm hoặc gửi bản sửa lỗi. Nếu có thể, vui lòng đính kèm thêm log máy từ thẻ nhớ (": "Please enter your email so the developer can reply, follow up, or send fix updates. If possible, please also attach your device log from the microSD card (",
+  "hoặc": "or",
+  ") để dev kiểm tra nhanh và chính xác nhất.": ") for faster and more accurate troubleshooting.",
   "Chủ đề": "Category",
   "Báo lỗi": "Bug report",
   "Góp ý tính năng": "Feature suggestion",
   "Pin / Bluetooth BLE": "Battery / Bluetooth BLE",
   "Hiển thị / Đọc sách": "Display / Reader",
   "Phiên bản trên máy": "Firmware version",
-  "Email liên hệ lại (tùy chọn)": "Reply email (optional)",
+  "Email nhận phản hồi * (bắt buộc — để dev liên hệ hỗ trợ & phản hồi kết quả)": "Reply email * (required — so the developer can follow up & send fix updates)",
   "Nội dung mô tả": "Description",
-  "Đính kèm file log trên thẻ nhớ (tùy chọn)": "Attach log file from microSD (optional)",
+  "Đính kèm log máy từ thẻ nhớ (nếu có thể, vui lòng đính kèm để xử lý nhanh hơn)": "Attach device log from microSD (please attach if possible for faster diagnosis)",
+  "💡 Cách lấy log: vào": "💡 How to get logs: open",
+  "Cài đặt → Bảo trì - Báo lỗi → Xuất nhật ký ra thẻ nhớ": "Settings → Maintenance → Export log to SD",
+  "để lấy": "for",
+  ", hoặc đính kèm file trong thư mục": ", or attach files from",
+  "trên thẻ nhớ.": "on your microSD card.",
   "Gửi góp ý / báo lỗi": "Send feedback / report",
   "DPVTTS OFFLINE & TRỢ LÝ AI": "DPVTTS OFFLINE & AI ASSISTANT",
   "🔊 Tải bộ giọng đọc Voices & Hướng dẫn cài đặt AI": "🔊 Download Voices Pack & AI Setup Guide",
@@ -147,7 +155,7 @@
   const fbVer = document.getElementById("fb-version");
   const fbEmail = document.getElementById("fb-email");
   const fbMsg = document.getElementById("fb-message");
-  if (fbVer) fbVer.placeholder = "e.g. 1.9.0-plus-vn";
+  if (fbVer) fbVer.placeholder = "e.g. 1.9.1-plus-vn";
   if (fbEmail) fbEmail.placeholder = "name@example.com";
   if (fbMsg) fbMsg.placeholder = "Describe the issue or share your suggestion…";
 })();

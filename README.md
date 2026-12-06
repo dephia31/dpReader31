@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://dpreader.pages.dev/"><img src="https://img.shields.io/badge/Web%20Flash-C%C3%A0i%20ngay%20tr%C3%AAn%20tr%C3%ACnh%20duy%E1%BB%87t-D52843?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Mở Web Flash để cài dpReader"></a>
-  <a href="https://github.com/dephia31/dpReader31/releases/tag/v1.9.0-vn"><img src="https://img.shields.io/badge/dpReader-1.9.0-222?style=for-the-badge&amp;logo=github" alt="dpReader 1.9.0"></a>
+  <a href="https://github.com/dephia31/dpReader31/releases/tag/v1.9.1-vn"><img src="https://img.shields.io/badge/dpReader-1.9.1-222?style=for-the-badge&amp;logo=github" alt="dpReader 1.9.1"></a>
 </p>
 
 **Cài hoặc cập nhật dpReader ngay trên Chrome hoặc Edge.** Kết nối Metalio bằng cáp USB-C có truyền dữ liệu rồi mở Web Flash. Bạn có thể nạp trực tiếp từ trình duyệt.
@@ -13,7 +13,7 @@
 | :---: | :---: | :---: | :---: |
 | Đầy đủ | I Love Book | New Home | Tủ sách |
 
-## dpReader 1.9.0
+## dpReader 1.9.1
 
 Firmware đọc EPUB và TXT dành cho **Metalio E-Ink 4 Plus 4,7 inch** (`metalio4.7`, ESP32-S31, flash 16 MB).
 
@@ -21,13 +21,15 @@ Firmware đọc EPUB và TXT dành cho **Metalio E-Ink 4 Plus 4,7 inch** (`metal
   <img src="docs/screenshots/showcase/hero.jpg" width="460" alt="dpReader trên Metalio E-Ink 4 Plus">
 </p>
 
-[Web Flash](https://dpreader.pages.dev/) · [Tải firmware 1.9.0](https://github.com/dephia31/dpReader31/releases/tag/v1.9.0-vn)
+[Web Flash](https://dpreader.pages.dev/) · [Tải firmware 1.9.1](https://github.com/dephia31/dpReader31/releases/tag/v1.9.1-vn)
 
-### Điểm mới trên 1.9.0
+### Điểm mới trên 1.9.1
 
-- **Chữ viết & gạch chân rõ nét, không mờ dần**: Khắc phục hiện tượng chữ và gạch chân bị mờ dần hoặc răng cưa khi đọc lâu; làm đậm nét gạch chân ghi chú đã lưu và đường dẫn đọc.
-- **Gạch chân đoạn đang phát `dpVTTS` (bản Plus)**: Đổi đánh dấu đoạn đang đọc từ thanh dọc lề trái sang đường gạch chân liền mạch dưới từng dòng.
-- **Tiết kiệm pin khi nghe sách & chờ rảnh**: Tự ngắt kết nối tai nghe Bluetooth khi dừng đọc/khóa máy, cho phép máy hạ xung khi phát `dpVTTS` / Nghe bỏ túi, tối ưu Wi-Fi Trợ lý AI khi rảnh và loại bỏ các tác vụ chờ nền không cần thiết.
+- **Đọc & lật trang ổn định tuyệt đối, tiết kiệm pin tối ưu**: Khắc phục triệt để hiện tượng tự khởi động lại khi mở sách, đổi độ đậm chữ và lật trang liên tục lúc máy chuyển tốc độ tiết kiệm điện hoặc thức dậy từ chế độ ngủ nhẹ.
+- **Tùy chọn độ đậm chữ theo đèn nền mới**: Thêm công tắc trong bảng **Độ đậm chữ** để chủ động bật/tắt tự động tăng độ đậm chữ mức 2 khi đèn nền sáng cao, dễ dàng giữ nét chữ đồng nhất giữa ban ngày và ban đêm (lưu cùng Sao lưu & Khôi phục).
+- **Âm thanh `dpVTTS` & tai nghe Bluetooth ổn định sau ngủ sâu (bản Plus)**: Khắc phục lỗi mất tiếng khi phát sách nói sau thời gian máy ngủ sâu; làm lớn chữ khung hướng dẫn cài gói giọng đọc kèm mã QR mở nhanh trang tải Voices (`flash.vreader.cloud/voices.html`), giữ gạch chân liền mạch dưới từng dòng đang đọc và tự ngắt tai nghe khi dừng hoặc khóa máy.
+- **Giao diện Mạng WiFi sắc nét & trang Đầu đọc USB thoáng rộng**: Đồng bộ đường viền khung đen đậm trên các trang **Mạng WiFi**, nới rộng khoảng cách thoáng mắt cho trang **Đầu đọc USB**, và tự tắt Wi-Fi chờ rảnh khi rời màn hình Truyền sách.
+- **Mục Góp ý & Báo lỗi mới trên Web Flash & trên máy**: Cho phép nhập email để nhà phát triển liên hệ hỗ trợ & phản hồi kết quả, hỗ trợ đính kèm nhiều tệp nhật ký (`dpreader_log.txt`, `dpreader_crash_*.txt`) từ thẻ nhớ để chẩn đoán nhanh.
 
 ### 1. Màn hình khóa mới: Ghép bìa Tủ sách (5 kiểu, gồm Bàn Sách & Vòng Tròn) & Bìa sách đang đọc (B1/B3)
 
@@ -35,22 +37,22 @@ Firmware đọc EPUB và TXT dành cho **Metalio E-Ink 4 Plus 4,7 inch** (`metal
   <img src="docs/screenshots/showcase/lock-collage.jpg" width="680" alt="Màn hình khóa Ghép bìa Tủ sách — Mẫu C3 & C4">
 </p>
 
-- **Ghép bìa Tủ sách (bản Full)**: Dựng ảnh nhanh hơn, hỗ trợ **5 phong cách** (**C1**, **C3**, **C4**, **Bàn Sách** và **Vòng Tròn**). Chọn tới **48 cuốn sách**, 3 mật độ bìa, sắp xếp theo **Gần đây / Xáo mỗi lần khóa / Ngẫu nhiên cố định**, kèm nút **Xáo lại** chớp phản hồi và đếm `#N`.
+- **Ghép bìa Tủ sách**: Dựng ảnh nhanh hơn, hỗ trợ **5 phong cách** (**C1**, **C3**, **C4**, **Bàn Sách** và **Vòng Tròn**). Chọn tới **48 cuốn sách**, 3 mật độ bìa, sắp xếp theo **Gần đây / Xáo mỗi lần khóa / Ngẫu nhiên cố định**, kèm nút **Xáo lại** chớp phản hồi và đếm `#N`.
 
 <p align="center">
   <img src="docs/screenshots/showcase/lock-currentbook.jpg" width="680" alt="Màn hình khóa Bìa sách đang đọc — Mẫu B1 & B3">
 </p>
 
-- **Bìa sách đang đọc (Full & Love Book)**: Hiển thị bìa cuốn sách đang đọc, tên chương, thanh tiến độ `%` và chữ ký cá nhân theo 2 kiểu: **B1** (thẻ nổi bo góc) và **B3** (dải thông tin tối bán trong suốt + dải chữ ký đen đặc sát đáy).
+- **Bìa sách đang đọc**: Hiển thị bìa cuốn sách đang đọc, tên chương, thanh tiến độ `%` và chữ ký cá nhân theo 2 kiểu: **B1** (thẻ nổi bo góc) và **B3** (dải thông tin tối bán trong suốt + dải chữ ký đen đặc sát đáy).
 
-### 2. Chữ siêu nét như in giấy: `dpMetal Core`, `dpMetal Bold` & `dpMetal Dark`
+### 2. Chữ siêu nét như in giấy: `dpMetal Core`, `dpMetal Bold`, `dpMetal Dark` & `dpMetal Dark 2`
 
 <p align="center">
   <img src="docs/screenshots/showcase/dpmetal-macro.jpg" width="680" alt="Cận cảnh độ nét chữ dpMetal trên màn hình E-Ink">
 </p>
 
 - **Chữ đen sâu, hết bạc màu cuối lượt quét**: Tinh chỉnh các dạng sóng `GC48`, `GC36`, `GL37` và `22 pha` kết hợp tăng tốc **Core 1 RISC-V PIE SIMD**, giữ lực kéo đen sâu ngay cả với nét chữ mảnh.
-- **Chế độ mới `dpMetal Dark` (trong `dpMetal Core`)**: Giữ nguyên nét thanh thoát của `dpMetal Core`, lật trang nhanh 22 pha và làm mới định kỳ bằng `GC48` cho độ tương phản đen đậm hơn rõ rệt.
+- **Chế độ `dpMetal Dark` & `dpMetal Dark 2`**: Giữ nguyên nét thanh thoát của `dpMetal Core` với lật trang nhanh 22 pha (`dpMetal Dark` kéo đen sâu; `dpMetal Dark 2` nét đều sắc nét, hạn chế bệt mực), kèm tùy chọn bật/tắt tự động tăng độ đậm khi bật đèn nền sáng cao.
 - **`dpMetal Bold` & chữ nhãn giao diện sắc mịn**: Nét chữ đen đậm đồng đều ở mọi cỡ chữ, không nháy đen cuối lượt lật trang; toàn bộ menu đọc sách, Mục lục, popup chọn và Quick Setting dùng raster `dpMetal Bold`.
 - **Mặc định tối ưu**: Giữ **`dpMetal Core`** làm mặc định, tự động bật **Chữ cái đầu đoạn lớn (`Lớn · Nhô lên`)** và tắt mặc định **Phông chữ nhúng trong sách**.
 
@@ -81,7 +83,13 @@ Firmware đọc EPUB và TXT dành cho **Metalio E-Ink 4 Plus 4,7 inch** (`metal
 
 - **Tìm kiếm nội dung trong sách (TXT & EPUB)**: Hỗ trợ tiếng Việt có dấu và không dấu, lưu từ khóa gần đây, nút **Dừng & xem kết quả** tức thì, tìm nhanh từ menu chọn chữ.
 - **Mục lục cha–con & nhảy theo phần trăm (%)**: Hỗ trợ đầy đủ cả hướng dọc và xoay ngang.
-- **Kết nối đa dạng**: **KOSync**, duyệt kho sách **OPDS**, truyền sách qua **Wi-Fi / Hotspot / USB**, và điều khiển **nút lật trang Bluetooth**.
+- **Kết nối đa dạng**: **KOSync**, duyệt kho sách **OPDS**, truyền sách qua **Wi-Fi / Hotspot / USB**, điều khiển **nút lật trang Bluetooth** (kể cả **JX-11**) và **Góp ý & Báo lỗi** trực tuyến.
+
+### 6. Đọc sách ngoại tuyến `dpVTTS` & Trợ lý AI giọng nói (bản Plus)
+
+- **Đọc sách tiếng Việt & tiếng Anh ngoại tuyến**: Phát trực tiếp qua loa ngoài hoặc tai nghe Bluetooth không cần Internet, tùy chỉnh tốc độ, hẹn giờ tắt, chuyển câu, gạch chân liền mạch dưới từng dòng đang đọc và chế độ **Nghe bỏ túi** tắt màn hình siêu tiết kiệm pin.
+- **Trợ lý AI đàm thoại giọng nói & hỏi trực tiếp trong sách**: Bản Plus hỗ trợ nhấn giữ phím AI để hỏi đáp bằng giọng nói và nghe AI đọc trả lời; cả Standard và Plus đều hỗ trợ hỏi AI từ đoạn văn đang chọn.
+- **Tải trọn bộ giọng đọc Voices & Hướng dẫn cài AI**: Truy cập nhanh [Web Flash · Voices](https://dpreader.pages.dev/voices.html) hoặc quét mã QR ngay trên máy.
 
 ## Chọn phiên bản và giao diện
 
@@ -109,7 +117,7 @@ Tùy chỉnh phông chữ, cỡ chữ, lề, giãn dòng và phím lật trang. 
 3. Chọn **Cập nhật ứng dụng** nếu máy đang chạy dpReader 1.4.2 trở lên với bố cục NVS 256 KiB. Chọn **Nạp toàn phần** khi chuyển từ firmware khác, từ 1.4.1 trở xuống hoặc khi cần cứu máy. Nạp toàn phần xóa bộ nhớ trong và giữ nguyên thẻ microSD.
 4. Kiểm tra phiên bản sau khi máy khởi động lại. Với máy đã dùng bố cục tương thích, có thể cập nhật qua Wi-Fi từ 1.4.3 hoặc dùng gói cập nhật microSD.
 
-[Bộ USB Standard](releases/standard/dpReader-metalio47-1.9.0-vn-USB.zip) · [Bộ USB Plus](releases/plus/dpReader-metalio47-1.9.0-plus-vn-USB.zip) · [Hướng dẫn sao lưu](docs/BACKUP_AND_RESTORE.md)
+[Bộ USB Standard](releases/standard/dpReader-metalio47-1.9.1-vn-USB.zip) · [Bộ USB Plus](releases/plus/dpReader-metalio47-1.9.1-plus-vn-USB.zip) · [Hướng dẫn sao lưu](docs/BACKUP_AND_RESTORE.md)
 
 ## Chép sách và đổi ngôn ngữ
 

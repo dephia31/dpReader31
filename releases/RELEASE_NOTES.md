@@ -1,3 +1,16 @@
+## dpReader 1.9.1 · Metalio 4.7 (ESP32-S31) · Standard & Plus
+
+- **Đọc & lật trang ổn định, tiết kiệm pin**: Khắc phục triệt để lỗi tự khởi động lại khi mở sách, đổi độ đậm và lật trang liên tục lúc máy hạ xung tiết kiệm điện hoặc thức dậy từ chế độ ngủ nhẹ.
+- **Tùy chọn độ đậm chữ theo đèn nền**: Thêm công tắc trong bảng **Độ đậm chữ** để bật/tắt tự động tăng độ đậm chữ mức 2 khi bật đèn nền sáng cao (hỗ trợ lưu trong Sao lưu & Khôi phục).
+- **Âm thanh `dpVTTS` & Bluetooth ổn định sau ngủ sâu (bản Plus)**: Khắc phục lỗi mất tiếng khi phát sách nói sau thời gian máy ngủ sâu; làm lớn chữ khung hướng dẫn cài gói giọng đọc kèm mã QR tải nhanh Voices.
+- **Làm mới trang Mạng WiFi, Đầu đọc USB & Báo lỗi Web Flash**: Đồng bộ khung viền đen sắc nét trên các trang **Mạng WiFi**, nới thoáng bố cục trang **Đầu đọc USB**, và nâng cấp mục **Góp ý & Báo lỗi** trên Web Flash (nhập email nhận phản hồi từ dev & đính kèm nhiều tệp log máy).
+- **Rock-solid reading & page turns with power savings**: Fixes restarts when opening books, toggling text weight, or turning pages continuously while scaling CPU clock or waking from Light Sleep.
+- **Frontlight Tier-2 boldness toggle**: Adds a toggle inside **Text Boldness** to enable or disable automatic level-2 boldness boost under bright frontlight (included in Settings Backup & Restore).
+- **Reliable `dpVTTS` audio & Bluetooth after Deep Sleep (Plus)**: Fixes silent playback after Deep Sleep and enlarges the Voices setup guide with a quick QR link.
+- **Refreshed Wi-Fi, USB Reader & Web Flash Feedback**: Unifies crisp black borders on **Wi-Fi Network** screens, adds generous padding on **USB Reader**, and upgrades Web Flash **Feedback & Bug Report** with a required reply email and multi-file log attachment.
+
+Firmware source commit `1abd679e330c134d2a0bb2e9a650572418fb123b`.
+
 ## dpReader 1.9.0 · Metalio 4.7 (ESP32-S31) · Standard & Plus
 
 - **Chữ viết & gạch chân rõ nét, không mờ dần**: Khắc phục hiện tượng chữ và gạch chân bị mờ dần hoặc răng cưa khi đọc lâu; làm đậm nét gạch chân ghi chú đã lưu và đường dẫn đọc.

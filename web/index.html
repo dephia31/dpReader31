@@ -7,7 +7,7 @@
   <meta http-equiv="Pragma" content="no-cache">
   <meta http-equiv="Expires" content="0">
   <title>dpReader Metalio Plus Flasher - Trình Nạp Firmware Web</title>
-  <link rel="stylesheet" href="red-studio.css?v=13">
+  <link rel="stylesheet" href="red-studio.css?v=15">
 </head>
 <body>
   <div class="container">
@@ -151,8 +151,9 @@
       <div class="form-group" style="margin-bottom:16px;">
         <label for="release-version">Phiên bản để nạp:</label>
         <select id="release-version">
-          <option value="" selected>1.9.0-vn — mới nhất</option>
-          <option value="1.8.9-vn">1.8.9-vn — bản chính thức trước</option>
+          <option value="" selected>1.9.1-vn — mới nhất</option>
+          <option value="1.9.0-vn">1.9.0-vn — bản chính thức trước</option>
+          <option value="1.8.9-vn">1.8.9-vn</option>
           <option value="1.8.8-vn">1.8.8-vn</option>
           <option value="1.8.6-vn">1.8.6-vn</option>
           <option value="1.8.5-vn">1.8.5-vn</option>
@@ -192,14 +193,14 @@
         <p id="legacy-downloads" hidden><a id="release-usb-download" href="./releases/standard/dpReader_metalio47_full.bin" download>Tải bản đầy đủ cho USB</a></p>
       </div>
 
-      <p id="nvs256-download"><a id="release-installer-download" href="./releases/standard/dpReader-metalio47-1.9.0-vn-USB.zip" download>Tải bộ cài USB cho máy tính</a></p>
+      <p id="nvs256-download"><a id="release-installer-download" href="./releases/standard/dpReader-metalio47-1.9.1-vn-USB.zip" download>Tải bộ cài USB cho máy tính</a></p>
 
       <!-- Khung thông tin bản phát hành mới nhất tự động đồng bộ -->
       <div id="release-info-banner" class="release-info-clickable" role="button" tabindex="0" aria-haspopup="dialog" aria-controls="changelog-modal">
         <div class="release-info-top">
           <div class="release-info-heading">
             <span>
-              Phiên bản đã chọn: <span id="latest-version-name">v1.9.0-vn</span>
+              Phiên bản đã chọn: <span id="latest-version-name">v1.9.1-vn</span>
             </span>
             <span id="latest-version-size">Đang tải...</span>
           </div>
@@ -303,7 +304,7 @@
         <div>💬 Góp ý &amp; Báo lỗi Firmware</div>
       </div>
       <p style="color: var(--text-secondary); margin-bottom: 14px; font-size: 14px;">
-        Gửi góp ý tính năng hoặc đính kèm file <code>dpreader_log.txt</code> / <code>dpreader_crash_*.txt</code> từ thẻ nhớ về cho nhóm phát triển.
+        Vui lòng nhập email để nhóm phát triển (dev) có thể phản hồi, trao đổi thêm hoặc gửi bản sửa lỗi. Nếu có thể, vui lòng đính kèm thêm log máy từ thẻ nhớ (<code>dpreader_log.txt</code> hoặc <code>dpreader_crash_*.txt</code>) để dev kiểm tra nhanh và chính xác nhất.
       </p>
       <form id="dp-feedback-form">
         <div class="form-row">
@@ -318,20 +319,21 @@
           </div>
           <div class="form-group">
             <label for="fb-version">Phiên bản trên máy</label>
-            <input id="fb-version" type="text" placeholder="Ví dụ: 1.9.0-plus-vn" maxlength="32">
+            <input id="fb-version" type="text" placeholder="Ví dụ: 1.9.1-plus-vn" maxlength="32">
           </div>
         </div>
         <div class="form-group">
-          <label for="fb-email">Email liên hệ lại (tùy chọn)</label>
-          <input id="fb-email" type="email" placeholder="ten@gmail.com" maxlength="95">
+          <label for="fb-email">Email nhận phản hồi * (bắt buộc — để dev liên hệ hỗ trợ &amp; phản hồi kết quả)</label>
+          <input id="fb-email" type="email" required autocomplete="email" placeholder="ten@gmail.com" maxlength="95">
         </div>
         <div class="form-group">
           <label for="fb-message">Nội dung mô tả</label>
           <textarea id="fb-message" rows="4" maxlength="1500" placeholder="Mô tả lỗi gặp phải hoặc góp ý của bạn..."></textarea>
         </div>
         <div class="form-group">
-          <label for="fb-log-file">Đính kèm file log trên thẻ nhớ (tùy chọn)</label>
-          <input id="fb-log-file" type="file" accept=".txt,.log">
+          <label for="fb-log-file">Đính kèm log máy từ thẻ nhớ (nếu có thể, vui lòng đính kèm để xử lý nhanh hơn)</label>
+          <input id="fb-log-file" type="file" accept=".txt,.log" multiple>
+          <p class="feedback-hint">💡 Cách lấy log: vào <strong>Cài đặt → Bảo trì - Báo lỗi → Xuất nhật ký ra thẻ nhớ</strong> để lấy <code>dpreader_log.txt</code>, hoặc đính kèm file trong thư mục <code>dpreader_crash_log</code> trên thẻ nhớ.</p>
         </div>
         <button id="fb-submit-btn" type="submit" class="btn btn-primary btn-large">Gửi góp ý / báo lỗi</button>
         <p id="fb-status" class="feedback-status" role="status" aria-live="polite"></p>
@@ -344,7 +346,7 @@
           <div>
             <div class="changelog-eyebrow">NHẬT KÝ PHÁT HÀNH FIRMWARE</div>
             <h3 id="changelog-modal-title">Changelog đầy đủ</h3>
-            <p id="changelog-modal-subtitle" class="changelog-subtitle">v1.9.0-vn</p>
+            <p id="changelog-modal-subtitle" class="changelog-subtitle">v1.9.1-vn</p>
           </div>
           <button type="button" id="changelog-modal-close" class="changelog-close-btn" aria-label="Đóng">✕</button>
         </div>
@@ -365,8 +367,8 @@
     </footer>
   </div>
 
-  <script src="red-studio-language.js?v=7"></script>
-  <script type="module" src="red-studio-app.js?v=33"></script>
+  <script src="red-studio-language.js?v=9"></script>
+  <script type="module" src="red-studio-app.js?v=34"></script>
   <script>
   (() => {
     const ENDPOINT = "https://dpreader-feedback.dephia31.workers.dev/v1/report";
@@ -392,13 +394,28 @@
       const btn = document.getElementById("fb-submit-btn");
       const catEl = document.getElementById("fb-category");
       const msg = document.getElementById("fb-message").value.trim();
-      const email = document.getElementById("fb-email").value.trim();
+      const emailEl = document.getElementById("fb-email");
+      const email = emailEl.value.trim();
       const fileInput = document.getElementById("fb-log-file");
-      let logText = "";
-      if (fileInput.files && fileInput.files[0]) {
-        logText = (await fileInput.files[0].text()).slice(0, 48 * 1024);
-      }
       statusEl.className = "feedback-status";
+      if (!/^[^\s@\r\n<>]+@[^\s@\r\n<>]+\.[^\s@\r\n<>]+$/.test(email)) {
+        statusEl.className = "feedback-status err";
+        statusEl.textContent = en
+          ? "Please enter a valid email address so the developer can reply to you."
+          : "Vui lòng nhập địa chỉ email hợp lệ để dev có thể phản hồi cho bạn.";
+        emailEl.focus();
+        return;
+      }
+      let logText = "";
+      if (fileInput.files && fileInput.files.length) {
+        const files = Array.from(fileInput.files);
+        const parts = [];
+        for (const f of files) {
+          const text = await f.text();
+          parts.push(files.length > 1 ? `=== ${f.name} ===\n${text}` : text);
+        }
+        logText = parts.join("\n\n").slice(0, 48 * 1024);
+      }
       if (!msg && !logText) {
         statusEl.className = "feedback-status err";
         statusEl.textContent = en
@@ -437,6 +454,7 @@
           ? "Sent successfully! Thank you for your feedback."
           : "Đã gửi thành công! Cảm ơn góp ý của bạn.";
         document.getElementById("fb-message").value = "";
+        fileInput.value = "";
       } catch (err) {
         statusEl.className = "feedback-status err";
         statusEl.textContent = (en ? "Failed to send: " : "Gửi thất bại: ") + err.message;
