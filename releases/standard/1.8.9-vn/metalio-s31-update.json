@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "edition": "standard",
+  "version": "1.8.9-vn",
+  "project": "Kiikoread_Metalio_S31",
+  "board": "Metalio-EINK4-Plus-S31",
+  "layout": "metalio-s31-dual-5m-v1",
+  "minimum_base_version": "1.4.2",
+  "usb_only": false,
+  "url": "https://dephia31.github.io/dpReader31/releases/standard/dpReader_metalio47_firmware.bin",
+  "notes": "Thêm đọc sách ngoại tuyến tiếng Việt và tiếng Anh qua loa ngoài và tai nghe Bluetooth trên bản Plus.\nBổ sung kiểu chữ dpMetal Dark 2 nét đều và làm mới dpMetal Bold đậm đẹp, lật trang nhanh.\nNâng cấp trợ lý AI giữ Wi-Fi ổn định, hỗ trợ hỏi đáp giọng nói trên bản Plus và cải thiện trang Góp ý.",
+  "notes_en": "Adds offline Vietnamese and English text-to-speech over speaker and Bluetooth headphones on Plus.\nAdds crisp dpMetal Dark 2 typography and refreshes dpMetal Bold for bolder strokes with fast page turns.\nImproves AI session Wi-Fi stability, adds voice AI on Plus, and refreshes the Feedback screen.",
+  "usb_parts": {
+    "bootloader.bin": {
+      "size": 18688,
+      "sha256": "d8fc2692e417d20dc3199207b9de2093d4dcc0aaa98135fcd0caf0b5a61844f0",
+      "md5": "96742a1f6a6e6a694e2d5315aa155a92"
+    },
+    "partitions.bin": {
+      "size": 3072,
+      "sha256": "5fb13c31d7bb5501fe7fbe00b34b12adfe1b304be8b3ce87f277efb613281ade",
+      "md5": "94ea2f661d23db44c71445b089ce5279"
+    },
+    "storage-empty.bin": {
+      "size": 5898240,
+      "sha256": "ca1ba4f6229640ec395b7196f3135d1aaa926ed6726310d38de7aad8b8a5e242",
+      "md5": "1cb13fc6595d5f0a750d5d72ed4b38c5"
+    }
+  },
+  "size": 4108896,
+  "sha256": "d9cdc82fa1f71a2c9e3f600950838e74a5a876ba8771487e2789d3c32eaea62a",
+  "md5": "d4668c3df4df812f0652f41771a11f43",
+  "clean_image": {
+    "sha256": "646413005b496fbd697866218f5676a0d390baa66dabcdbe5a7ab3577606c598",
+    "md5": "14d994524bd3ea1d6169f6f5800e5605"
+  },
+  "flash_page": "https://dephia31.github.io/dpReader31/",
+  "previous_version": "1.8.8-vn"
+}

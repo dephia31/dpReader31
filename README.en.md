@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://dpreader.pages.dev/?lang=en"><img src="https://img.shields.io/badge/Web%20Flash-Install%20from%20your%20browser-D52843?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Open Web Flash to install dpReader"></a>
-  <a href="https://github.com/dephia31/dpReader31/releases/tag/v1.8.9-vn"><img src="https://img.shields.io/badge/dpReader-1.8.9-222?style=for-the-badge&amp;logo=github" alt="dpReader 1.8.9"></a>
+  <a href="https://github.com/dephia31/dpReader31/releases/tag/v1.9.0-vn"><img src="https://img.shields.io/badge/dpReader-1.9.0-222?style=for-the-badge&amp;logo=github" alt="dpReader 1.9.0"></a>
 </p>
 
 **Install or update dpReader directly in Chrome or Edge.** Connect your Metalio with a USB-C data cable and open Web Flash. No desktop installer is required.
@@ -13,7 +13,7 @@
 | :---: | :---: | :---: | :---: |
 | Full Home | I Love Book | New Home | Library |
 
-## dpReader 1.8.9
+## dpReader 1.9.0
 
 Firmware for reading EPUB and TXT on the **Metalio E-Ink 4 Plus** (`metalio4.7`, 4.7 inches, ESP32-S31, 16 MB flash).
 
@@ -21,14 +21,13 @@ Firmware for reading EPUB and TXT on the **Metalio E-Ink 4 Plus** (`metalio4.7`,
   <img src="docs/screenshots/showcase/hero.jpg" width="460" alt="dpReader on Metalio E-Ink 4 Plus">
 </p>
 
-[Web Flash in English](https://dpreader.pages.dev/?lang=en) · [Download firmware 1.8.9](https://github.com/dephia31/dpReader31/releases/tag/v1.8.9-vn)
+[Web Flash in English](https://dpreader.pages.dev/?lang=en) · [Download firmware 1.9.0](https://github.com/dephia31/dpReader31/releases/tag/v1.9.0-vn)
 
-### What's new in 1.8.9
+### What's new in 1.9.0
 
-- **Offline Vietnamese & English TTS on Plus**: Listen over the built-in speaker or Bluetooth headphones with playback controls, sleep timer, and downloadable voice packs on Web Flash.
-- **New `dpMetal Dark 2` & refreshed `dpMetal Bold`**: Balanced, bolder ink strokes while keeping fast page turns.
-- **Steadier AI Wi-Fi & voice AI**: Keeps Wi-Fi stable throughout AI sessions, adds voice AI on Plus, and refreshes the **Feedback & Bug Report** screen.
-- **Two editions (`Standard` & `Plus`)**: Both editions preserve the **I Love Book** home layout; existing **Full** devices migrate automatically via OTA to **Plus**, and **Love Book** devices migrate to **Standard**.
+- **Crisp, fade-free reading & darker underlines**: Fixes progressive fading and jagged glyph edges over consecutive page turns, and darkens saved highlight underlines and reading-guide lines.
+- **Continuous paragraph underline for `dpVTTS` (Plus)**: Replaces the left margin bar with a continuous underline beneath each line of the currently spoken paragraph.
+- **Battery & idle optimizations**: Disconnects Bluetooth headphones on TTS stop/lock, enables dynamic CPU scaling during `dpVTTS` / Pocket Listen, skips AI Wi-Fi startup when no key is configured and drops idle AI Wi-Fi to Modem-Sleep, and removes unnecessary idle wakeups.
 
 ### 1. Lock Screens: Cover Collage (5 styles, incl. Book Desk & Ring) & Current Book Cover (B1/B3)
 
@@ -110,7 +109,7 @@ Adjust fonts, text size, margins, line spacing and page-turn buttons. **Reading 
 3. Choose **Application update** for dpReader 1.4.2 or later with the compatible 256 KiB NVS layout. Choose **Full install** when switching from other firmware, upgrading from 1.4.1 or earlier, or recovering a device. Full installation erases internal storage and preserves the microSD card.
 4. Check the firmware version after restart. Devices with a compatible layout can update over Wi-Fi from 1.4.3 or use the microSD update package.
 
-[Standard USB bundle](releases/standard/dpReader-metalio47-1.8.9-vn-USB.zip) · [Plus USB bundle](releases/plus/dpReader-metalio47-1.8.9-plus-vn-USB.zip) · [Backup guide in Vietnamese](docs/BACKUP_AND_RESTORE.md)
+[Standard USB bundle](releases/standard/dpReader-metalio47-1.9.0-vn-USB.zip) · [Plus USB bundle](releases/plus/dpReader-metalio47-1.9.0-plus-vn-USB.zip) · [Backup guide in Vietnamese](docs/BACKUP_AND_RESTORE.md)
 
 ## Transfer books and change language
 
