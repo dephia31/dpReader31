@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "edition": "plus",
+  "version": "1.9.2-plus-vn",
+  "project": "Kiikoread_Metalio_S31",
+  "board": "Metalio-EINK4-Plus-S31",
+  "layout": "metalio-s31-dual-5m-v1",
+  "minimum_base_version": "1.4.2",
+  "usb_only": false,
+  "url": "https://dephia31.github.io/dpReader31/releases/plus/dpReader_metalio47_firmware.bin",
+  "notes": "Thêm 8 khung viền trang sách sắc nét (mặc định Vân mây Như Ý) và chỉnh lề tới khung.\nGiữ độ đậm dpMetal Bold đồng nhất và căn thẳng tên sách trên thanh trạng thái.\nĐổi tốc độ đọc 0.75x thành 0.9x và tiết kiệm pin chờ âm thanh Bluetooth.",
+  "notes_en": "Adds 8 crisp page borders (default Ruyi Cloud) with adjustable inner margins.\nKeeps dpMetal Bold consistent across frontlight levels and aligns the status bar book title.\nUpdates 0.75x TTS speed to 0.9x and reduces idle Bluetooth audio power drain.",
+  "usb_parts": {
+    "bootloader.bin": {
+      "size": 18688,
+      "sha256": "58aeeeabbc87b729daadc6aae368d9c9b7cee46dfa0c1671469c0721db752c9a",
+      "md5": "e54b6de831e1ad86584a3f34553f835c"
+    },
+    "partitions.bin": {
+      "size": 3072,
+      "sha256": "5fb13c31d7bb5501fe7fbe00b34b12adfe1b304be8b3ce87f277efb613281ade",
+      "md5": "94ea2f661d23db44c71445b089ce5279"
+    },
+    "storage-empty.bin": {
+      "size": 5898240,
+      "sha256": "21fe46f444d4cbc9886a742c069d14b240bf56077cebfc9a47c0b4306a83f378",
+      "md5": "42d4f86a3c1706d3ce2b8d7253338e99"
+    }
+  },
+  "size": 4307168,
+  "sha256": "fc6993b710d322cecd551f7120263fc8ec43f1d657a8a4e85445b83ead4bfd69",
+  "md5": "3d03492621812e87fd4a46a153c6df74",
+  "clean_image": {
+    "sha256": "757d29880ca8694bf3db3f28c23771162656b1b4280987d2c5c6d9fd777cc1ec",
+    "md5": "65549ff2b94858fe18d20f120c5073f7"
+  },
+  "flash_page": "https://dephia31.github.io/dpReader31/",
+  "previous_version": "1.9.1-plus-vn"
+}

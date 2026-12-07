@@ -1,3 +1,14 @@
+## dpReader 1.9.3 · Metalio 4.7 (ESP32-S31) · Standard & Plus
+
+- **Kho tiện ích `dpStore` mặc định trên Trang chủ & chạm mở ngay 1 lần**: Ghim sẵn biểu tượng **Kho tiện ích** ở ô đầu tiên của mục **Tiện Ích** ngoài Trang chủ (có thể ghim thêm tiện ích con ra Trang chủ hoặc tùy chỉnh lại bất kỳ lúc nào), đồng thời khắc phục lỗi phải chạm 2 lần mới mở biểu tượng khi máy đang nghỉ.
+- **Tiện ích `Lịch Âm` & `Readest Sync`**: Tích hợp sẵn **Lịch Âm** (tra cứu âm dương lịch Việt Nam, ngày giờ Hoàng Đạo với chữ số ngày âm/dương cỡ lớn cân đối) và **Readest Sync** (đăng nhập nhanh bằng mã QR để tải sách EPUB từ đám mây Readest và đồng bộ tiến trình đọc hai chiều; có ghi chú rõ việc dùng cấu hình đồng bộ Readest để dễ đổi lại khi cần).
+- **Trợ lý AI lưu nhiều cấu hình & menu Phông chữ tiện hơn**: Cho phép lưu riêng cấu hình và khóa API cho từng nhà cung cấp AI (Gemini, Groq với mẫu điền sẵn `openai/gpt-oss-120b`, OpenRouter, OpenAI, Tùy chỉnh) để chuyển đổi nhanh mà không phải nhập lại; đưa hai mục **Khung viền trang** và **Chữ cái đầu đoạn lớn** ra ngay trang chính **Cài đặt phông chữ**, đồng thời tối ưu tiết kiệm pin và phản hồi mượt mà.
+- **`dpStore` on Home with single-tap launch**: Pins **App Store** (`dpStore`) as the default first slot in the Home **Utilities** card (customizable anytime) and fixes the idle wake issue so tapping a Home utility icon opens it on the very first tap.
+- **Built-in `Lunar Calendar` & `Readest Sync` mini-apps**: Includes **Lunar Calendar** (Vietnamese lunisolar dates, zodiac hours and large balanced date numbers) and **Readest Sync** (QR sign-in to download EPUBs from Readest cloud and sync progress two-way, with clear sync configuration notes).
+- **Multi-preset AI persistence & streamlined Font Settings**: Saves separate configurations and API keys per AI provider (Gemini, Groq prefilled with `openai/gpt-oss-120b`, OpenRouter, OpenAI, Custom) for instant switching; moves **Page Border** and **Drop Cap** directly into the main **Font Settings** menu, alongside battery and responsiveness optimizations.
+
+Firmware source commit `3ee208b7c1f1fad6e0486b83d73338b525d450c0`.
+
 ## dpReader 1.9.2 · Metalio 4.7 (ESP32-S31) · Standard & Plus
 
 - **Khung viền trang sách sắc nét & tùy chỉnh lề tới khung**: Bổ sung mục **Khung viền trang** trong **Tùy chỉnh** với 8 mẫu khung nghệ thuật đen đậm sắc nét (mặc định **Vân mây Như Ý**, có thể đổi hoặc tắt viền bất cứ lúc nào), cho phép chỉnh riêng **Lề trái / phải** và **Lề trên / dưới** từ nội dung sách tới khung viền mà vẫn giữ tốc độ lật trang nhanh và không bị ảnh minh họa che mất viền.
