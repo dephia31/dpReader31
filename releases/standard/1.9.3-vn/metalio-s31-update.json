@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "edition": "standard",
+  "version": "1.9.3-vn",
+  "project": "Kiikoread_Metalio_S31",
+  "board": "Metalio-EINK4-Plus-S31",
+  "layout": "metalio-s31-dual-5m-v1",
+  "minimum_base_version": "1.4.2",
+  "usb_only": false,
+  "url": "https://dephia31.github.io/dpReader31/releases/standard/dpReader_metalio47_firmware.bin",
+  "notes": "Thêm Kho tiện ích mặc định ở ô đầu Trang chủ và sửa lỗi chạm 2 lần mới mở.\nTích hợp Lịch Âm Hoàng Đạo chữ lớn và Readest Sync quét QR tải sách.\nLưu nhiều cấu hình AI theo từng hãng và đưa Khung viền, Drop Cap ra Phông chữ.",
+  "notes_en": "Pins App Store to Home slot 1 and fixes two-tap icon wake from idle.\nAdds Lunar Calendar with large dates and Readest Sync via QR sign-in.\nSaves multi-provider AI presets and surfaces Page Border and Drop Cap.",
+  "usb_parts": {
+    "bootloader.bin": {
+      "size": 18688,
+      "sha256": "ed48eae889d777f95b02bd8e5ba1aeeb0f0e3d57573bf3f2cf6747888a59eac2",
+      "md5": "e0ed84eb24c02fed86e27c7beb972524"
+    },
+    "partitions.bin": {
+      "size": 3072,
+      "sha256": "5fb13c31d7bb5501fe7fbe00b34b12adfe1b304be8b3ce87f277efb613281ade",
+      "md5": "94ea2f661d23db44c71445b089ce5279"
+    },
+    "storage-empty.bin": {
+      "size": 5898240,
+      "sha256": "6ac380baaaacac98a563f74c4d29e405b48545376990f819715d4421cc93d3d7",
+      "md5": "86b98c08be1ce29f216a53945616f9ca"
+    }
+  },
+  "size": 4365088,
+  "sha256": "e8d251d5bcc2382f5f944ccbffa2d3f1940bea5c85cc55e222d65c60fb36ceed",
+  "md5": "2ae07b11f1536c90d3babf251e0cb8d5",
+  "clean_image": {
+    "sha256": "93ba3f49f91d0ffe0ec091d6a7fde5542c2fe7b5669604395c3c288fad39cb1a",
+    "md5": "e342c6ada54a127363d6f481a1e00ee0"
+  },
+  "flash_page": "https://dephia31.github.io/dpReader31/",
+  "previous_version": "1.9.2-vn"
+}

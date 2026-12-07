@@ -1,3 +1,14 @@
+## dpReader 1.9.4 · Metalio 4.7 (ESP32-S31) · Standard & Plus
+
+- **27 khung viền trang & lồng thanh trên/dưới vào khung**: Bổ sung **16 khung viền khắc gỗ** đa thể loại (8 mẫu kinh dị/giật gân sắc nét cùng 8 mẫu mới: Tiên hiệp, Kiếm hiệp, Kỳ ảo, Steampunk, Trinh thám, Lãng mạn, Hàng hải, Cung đình) tràn sát mép màn hình, giữ nguyên viền khi lật trang, kèm công tắc lồng thanh trạng thái và chân trang mảnh bo tròn vào bên trong khung.
+- **Xoay màn hình đọc 4 hướng (`0° / 90° / 180° / 270°`) & tận dụng trọn trang ngang**: Chọn trực tiếp hướng xoay trong **Cài đặt đọc**, tự động nạp phông và xoay nhanh mượt mà; chế độ đọc ngang `90° / 270°` hiển thị thêm dòng chữ sát lề dưới và căn giữa dọc cân đối phần trống còn lại.
+- **Kẻ Ô vở khớp lề chữ, mở menu nhanh & tăng ổn định**: Căn lưới **Ô vở** thẳng hàng theo lề nội dung và độ giãn dòng; cải thiện độ nhạy khi mở menu đọc/cài đặt phông chữ từ thao tác vuốt, cùng nhiều tinh chỉnh ổn định hệ thống và chẩn đoán pin.
+- **27 page borders & nested bars**: Adds **16 crisp multi-genre woodcut borders** (8 sharpened horror/thriller and 8 new themes: Xianxia, Wuxia, Fantasy, Steampunk, Detective, Romance, Nautical, Imperial) flush to the screen edges, preserves borders across every page turn, and adds a toggle to nest the status bar and slim rounded footer inside the frame.
+- **4-way book rotation (`0° / 90° / 180° / 270°`) & fuller landscape pages**: Adds direct rotation selection in **Reading Settings** with smooth quick-rotate; landscape `90° / 270°` fits an extra line of text into the lower space and centers remaining slack vertically.
+- **Margin-aligned notebook grid, faster menus & stability refinements**: Aligns **Notebook Grid** cells to text margins and line spacing, speeds up reader and font menu opening after swipes, and includes broad system stability and battery diagnostic improvements.
+
+Firmware source commit `179ac2519bdcd31362842836a2369fcd443fa66e`.
+
 ## dpReader 1.9.3 · Metalio 4.7 (ESP32-S31) · Standard & Plus
 
 - **Kho tiện ích `dpStore` mặc định trên Trang chủ & chạm mở ngay 1 lần**: Ghim sẵn biểu tượng **Kho tiện ích** ở ô đầu tiên của mục **Tiện Ích** ngoài Trang chủ (có thể ghim thêm tiện ích con ra Trang chủ hoặc tùy chỉnh lại bất kỳ lúc nào), đồng thời khắc phục lỗi phải chạm 2 lần mới mở biểu tượng khi máy đang nghỉ.
