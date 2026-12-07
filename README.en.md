@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://dpreader.pages.dev/?lang=en"><img src="https://img.shields.io/badge/Web%20Flash-Install%20from%20your%20browser-D52843?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Open Web Flash to install dpReader"></a>
-  <a href="https://github.com/dephia31/dpReader31/releases/tag/v1.9.2-vn"><img src="https://img.shields.io/badge/dpReader-1.9.2-222?style=for-the-badge&amp;logo=github" alt="dpReader 1.9.2"></a>
+  <a href="https://github.com/dephia31/dpReader31/releases/tag/v1.9.3-vn"><img src="https://img.shields.io/badge/dpReader-1.9.3-222?style=for-the-badge&amp;logo=github" alt="dpReader 1.9.3"></a>
 </p>
 
 **Install or update dpReader directly in Chrome or Edge.** Connect your Metalio with a USB-C data cable and open Web Flash. No desktop installer is required.
@@ -13,7 +13,7 @@
 | :---: | :---: | :---: | :---: |
 | Full Home | I Love Book | New Home | Library |
 
-## dpReader 1.9.2
+## dpReader 1.9.3
 
 Firmware for reading EPUB and TXT on the **Metalio E-Ink 4 Plus** (`metalio4.7`, 4.7 inches, ESP32-S31, 16 MB flash).
 
@@ -21,13 +21,13 @@ Firmware for reading EPUB and TXT on the **Metalio E-Ink 4 Plus** (`metalio4.7`,
   <img src="docs/screenshots/showcase/hero.jpg" width="460" alt="dpReader on Metalio E-Ink 4 Plus">
 </p>
 
-[Web Flash in English](https://dpreader.pages.dev/?lang=en) · [Download firmware 1.9.2](https://github.com/dephia31/dpReader31/releases/tag/v1.9.2-vn)
+[Web Flash in English](https://dpreader.pages.dev/?lang=en) · [Download firmware 1.9.3](https://github.com/dephia31/dpReader31/releases/tag/v1.9.3-vn)
 
-### What's new in 1.9.2
+### What's new in 1.9.3
 
-- **Crisp page borders & adjustable inner margins**: Adds **Page Border** under **Customize** with 8 sharp, dark artistic borders (default **Ruyi Cloud**, switchable or removable anytime) plus independent horizontal and vertical inner margin controls while keeping fast page turns and protecting borders from full-bleed images.
-- **Consistent `dpMetal Bold` & aligned status bar**: Keeps **dpMetal Bold** stroke weight uniform across all frontlight levels (`0%–100%`) when the tier-2 boost is off, and aligns the book title cleanly with the clock and battery indicators on the reader status bar (in both portrait and landscape).
-- **`0.9x` `dpVTTS` speed & lower idle Bluetooth power drain (Plus)**: Replaces the `0.75x` reading speed with a more natural **`0.9x`**, and releases idle Bluetooth audio links when cancelling scan/connect or leaving the audio settings screen.
+- **`dpStore` on Home with single-tap launch**: Pins **App Store** (`dpStore`) as the default first slot in the Home **Utilities** card (customizable anytime) and fixes the idle wake issue so tapping a Home utility icon opens it on the very first tap.
+- **Built-in `Lunar Calendar` & `Readest Sync` mini-apps**: Includes **Lunar Calendar** (Vietnamese lunisolar dates, zodiac hours and large balanced date numbers) and **Readest Sync** (QR sign-in to download EPUBs from Readest cloud and sync progress two-way, with clear sync configuration notes).
+- **Multi-preset AI persistence & streamlined Font Settings**: Saves separate configurations and API keys per AI provider (Gemini, Groq prefilled with `openai/gpt-oss-120b`, OpenRouter, OpenAI, Custom) for instant switching; moves **Page Border** and **Drop Cap** directly into the main **Font Settings** menu, alongside battery and responsiveness optimizations.
 
 ### 1. Artistic Page Borders (8 Styles) & Adjustable Inner Margins
 
@@ -136,7 +136,7 @@ Adjust fonts, text size, margins, line spacing and page-turn buttons. **Reading 
 3. Choose **Application update** for dpReader 1.4.2 or later with the compatible 256 KiB NVS layout. Choose **Full install** when switching from other firmware, upgrading from 1.4.1 or earlier, or recovering a device. Full installation erases internal storage and preserves the microSD card.
 4. Check the firmware version after restart. Devices with a compatible layout can update over Wi-Fi from 1.4.3 or use the microSD update package.
 
-[Standard USB bundle](releases/standard/dpReader-metalio47-1.9.2-vn-USB.zip) · [Plus USB bundle](releases/plus/dpReader-metalio47-1.9.2-plus-vn-USB.zip) · [Backup guide in Vietnamese](docs/BACKUP_AND_RESTORE.md)
+[Standard USB bundle](releases/standard/dpReader-metalio47-1.9.3-vn-USB.zip) · [Plus USB bundle](releases/plus/dpReader-metalio47-1.9.3-plus-vn-USB.zip) · [Backup guide in Vietnamese](docs/BACKUP_AND_RESTORE.md)
 
 ## Transfer books and change language
 
