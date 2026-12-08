@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "edition": "standard",
+  "version": "1.9.4-vn",
+  "project": "Kiikoread_Metalio_S31",
+  "board": "Metalio-EINK4-Plus-S31",
+  "layout": "metalio-s31-dual-5m-v1",
+  "minimum_base_version": "1.4.2",
+  "usb_only": false,
+  "url": "https://dephia31.github.io/dpReader31/releases/standard/dpReader_metalio47_firmware.bin",
+  "notes": "Bổ sung 16 khung viền khắc gỗ đa thể loại và tùy chọn lồng thanh trạng thái, chân trang vào trong khung.\nHỗ trợ xoay màn hình đọc 4 hướng và hiển thị thêm dòng chữ cân đối khi đọc ngang.\nCăn dòng kẻ Ô vở khớp lề chữ, mở menu đọc nhanh hơn và tăng độ ổn định hệ thống.",
+  "notes_en": "Adds 16 multi-genre woodcut page borders and an option to nest the status bar and footer inside the border.\nSupports 4-way screen rotation in books and fits an extra balanced text line in landscape view.\nAligns notebook grid lines to text margins, speeds up reader menus, and improves overall stability.",
+  "usb_parts": {
+    "bootloader.bin": {
+      "size": 18688,
+      "sha256": "e32ca7921033b924d572f9cccf2a5ad2b622e3e5117b3673e72fb90a7255a9eb",
+      "md5": "db22ee4b95a5ddb516a0bbda0a8d5a8c"
+    },
+    "partitions.bin": {
+      "size": 3072,
+      "sha256": "5fb13c31d7bb5501fe7fbe00b34b12adfe1b304be8b3ce87f277efb613281ade",
+      "md5": "94ea2f661d23db44c71445b089ce5279"
+    },
+    "storage-empty.bin": {
+      "size": 5898240,
+      "sha256": "812825e494dd02b2c1d58c2e14f84e02efc2a2c7ee6208543ff08969afdc003c",
+      "md5": "f70e43d004c2f3ffc796064cebf7dfb2"
+    }
+  },
+  "size": 4460320,
+  "sha256": "f88e43a47d89354ef85dbfe5175a5fb85b5185099e26b3b4b0d7c97e19fd05a7",
+  "md5": "85352aaf4322b1f78b31c721b3cdfb7a",
+  "clean_image": {
+    "sha256": "f7fcd7b7da04d735340fb1fc2d6c98ec7ad8aa069e9005256305f3ef24a40429",
+    "md5": "3d1dcb91c933aad9567ba0829ab258ea"
+  },
+  "flash_page": "https://dephia31.github.io/dpReader31/",
+  "previous_version": "1.9.3-vn"
+}

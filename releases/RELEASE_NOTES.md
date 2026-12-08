@@ -1,3 +1,14 @@
+## dpReader 1.9.5 · Metalio 4.7 (ESP32-S31) · Standard & Plus
+
+- **Thống kê toàn sách, thời gian đọc xong `~` & chân trang linh hoạt**: Hiển thị số trang toàn sách (`Số trang / toàn sách`) theo nhịp đọc thực tế và thời gian ước tính đọc xong có tiền tố `~` trên chân trang cũng như bảng Thống kê; cho phép đặt tối đa 2 mục ở **Bên trái**, **Bên phải** và **Ở giữa** (khi tắt **Tên chương**).
+- **Mặc định nét chữ `dpMetal Bold` & sửa thanh trạng thái đè Trợ lý AI**: Bật sẵn **`dpMetal Bold`** làm chế độ nét chữ mặc định (có thể tùy chỉnh lại trong Cài đặt phông chữ) và khắc phục lỗi thanh trạng thái đè lên phần đầu màn hình **Trợ lý AI** khi vừa mở.
+- **Nghe `dpVTTS` mượt hơn, biểu tượng tai nghe Bluetooth & tiết kiệm pin**: Tinh chỉnh bộ đệm phát và xung nhịp giúp **`dpVTTS`** (bản Plus) chạy mượt mà không vấp, thêm biểu tượng tai nghe lên thanh trạng thái khi kết nối tai nghe Bluetooth (tự ngắt sau 5 phút không nghe), và tối ưu giấc ngủ rảnh / chờ cảm ứng để giảm hao pin.
+- **Whole-book page count, `~` reading time & flexible footer**: Adds real-pace whole-book page count and `~`-prefixed estimated time left in both the footer and Book Stats; allows up to 2 items on the **Left**, **Right**, and **Center** (when **Chapter title** is off).
+- **Default `dpMetal Bold` & AI status bar fix**: Sets crisp **`dpMetal Bold`** as the default text style (customizable anytime in Font Settings) and fixes the status bar overlapping the top of the **AI Assistant** screen.
+- **Smoother `dpVTTS`, Bluetooth headphones icon & deeper power savings**: Smooths **`dpVTTS`** audio buffering and clock scaling (Plus), adds a status-bar headphones icon for active Bluetooth audio (auto-disconnecting after 5 minutes idle), and cuts idle background battery drain.
+
+Firmware source commit `4068a42b6929492ce79043d2e7d4409a2ac9c4cb`.
+
 ## dpReader 1.9.4 · Metalio 4.7 (ESP32-S31) · Standard & Plus
 
 - **27 khung viền trang & lồng thanh trên/dưới vào khung**: Bổ sung **16 khung viền khắc gỗ** đa thể loại (8 mẫu kinh dị/giật gân sắc nét cùng 8 mẫu mới: Tiên hiệp, Kiếm hiệp, Kỳ ảo, Steampunk, Trinh thám, Lãng mạn, Hàng hải, Cung đình) tràn sát mép màn hình, giữ nguyên viền khi lật trang, kèm công tắc lồng thanh trạng thái và chân trang mảnh bo tròn vào bên trong khung.
