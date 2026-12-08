@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "edition": "plus",
+  "version": "1.9.5-plus-vn",
+  "project": "Kiikoread_Metalio_S31",
+  "board": "Metalio-EINK4-Plus-S31",
+  "layout": "metalio-s31-dual-5m-v1",
+  "minimum_base_version": "1.4.2",
+  "usb_only": false,
+  "url": "https://dephia31.github.io/dpReader31/releases/plus/dpReader_metalio47_firmware.bin",
+  "notes": "Thêm số trang toàn sách, thời gian đọc xong (~) và cho phép đặt 2 mục ở giữa chân trang khi tắt tên chương.\nMặc định nét chữ dpMetal Bold rõ nét và sửa lỗi thanh trạng thái đè lên Trợ lý AI.\nPhát dpVTTS mượt hơn, hiện biểu tượng tai nghe Bluetooth và tối ưu tiết kiệm pin.",
+  "notes_en": "Adds whole-book page count, estimated reading time (~), and up to 2 center footer items when chapter title is off.\nSets crisp dpMetal Bold as the default text style and fixes the status bar overlapping AI Assistant.\nImproves dpVTTS playback smoothness, adds a Bluetooth headphones icon, and reduces idle battery drain.",
+  "usb_parts": {
+    "bootloader.bin": {
+      "size": 18688,
+      "sha256": "58aeeeabbc87b729daadc6aae368d9c9b7cee46dfa0c1671469c0721db752c9a",
+      "md5": "e54b6de831e1ad86584a3f34553f835c"
+    },
+    "partitions.bin": {
+      "size": 3072,
+      "sha256": "5fb13c31d7bb5501fe7fbe00b34b12adfe1b304be8b3ce87f277efb613281ade",
+      "md5": "94ea2f661d23db44c71445b089ce5279"
+    },
+    "storage-empty.bin": {
+      "size": 5898240,
+      "sha256": "47e33e155c5b6146d728f742fc53916f79618bff7183a3d4f20e444b696975a5",
+      "md5": "2e19ceb8dbc0c8b41ad75d86855b6fb4"
+    }
+  },
+  "size": 4648400,
+  "sha256": "d795a985fc41c96a326a07fed74ae66c3a1dc4aeb5ea452a355011c0db3aa0d5",
+  "md5": "d3162becbf007e3b3de763b772430174",
+  "clean_image": {
+    "sha256": "eb554ba7bf8be5393ed15d0403ea0c9122fb121e2ac04a3095ca5238705c1e73",
+    "md5": "b535c1e53932a5d31b6b30aaa07f559b"
+  },
+  "flash_page": "https://dephia31.github.io/dpReader31/",
+  "previous_version": "1.9.4-plus-vn"
+}
