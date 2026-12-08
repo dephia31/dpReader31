@@ -1,3 +1,14 @@
+## dpReader 1.9.6 · Metalio 4.7 (ESP32-S31) · Standard & Plus
+
+- **Pin chính xác, mượt mà & hết sụt ảo 40% → 6–7%**: Nâng cấp thuật toán đo pin 3 tầng riêng cho cell cao áp `4.40 V`, khắc phục triệt để lỗi phần trăm pin tụt ảo từ khoảng 40% xuống 6–7% và kẹt 99% khi sạc đầy; phần trăm pin giảm đều theo mức dùng thực tế đến 0%.
+- **Vào Tập tin tức thì, đóng Quick Settings mượt & mở/đóng sách nhanh hơn**: Mở mục **Tập tin** từ Trang chủ không còn độ trễ quét thẻ nhớ, chạm thanh điều hướng dưới Trang chủ ăn ngay từ lần đầu, đóng **Quick Settings** mượt mà không chớp xóa trắng, và rút ngắn thời gian mở/đóng sách trong khi vẫn giữ thông báo *Đang mở sách…* / *Đang đóng sách…*.
+- **Tối ưu ổn định & tiết kiệm pin hệ thống**: Bảo toàn tiến độ sách khi khóa/ngủ máy từ **Trợ lý AI**, tự động làm mới danh sách Tập tin sau khi rút cáp USB chép sách, dọn sạch Wi-Fi khi thoát truyền sách/kho ứng dụng, và sửa lỗi hiển thị phông chữ biến thiên tiếng Việt.
+- **Accurate battery gauge (no 40% → 6–7% cliff or 99% plateau)**: Upgrades to a 3-layer HV `4.40 V` fuel gauge that eliminates sudden drops below 40% and 99% full-charge plateaus for smooth, realistic discharge down to 0%.
+- **Instant Files entry, smooth Quick Settings close & faster book open/close**: Opens **Files** instantly from Home, makes bottom-nav taps respond on first touch, removes the white flash when closing **Quick Settings**, and speeds up book open/close while keeping the *Opening book…* / *Closing book…* notices.
+- **System stability & idle power refinements**: Preserves reading progress when locking from **AI Assistant**, refreshes Files automatically after USB copy, tears down Wi-Fi cleanly on transfer/store exit, and fixes Vietnamese variable-font rendering.
+
+Firmware source commit `f60175e82d99129ee34e97d4c0a5b6d23bf469b3`.
+
 ## dpReader 1.9.5 · Metalio 4.7 (ESP32-S31) · Standard & Plus
 
 - **Thống kê toàn sách, thời gian đọc xong `~` & chân trang linh hoạt**: Hiển thị số trang toàn sách (`Số trang / toàn sách`) theo nhịp đọc thực tế và thời gian ước tính đọc xong có tiền tố `~` trên chân trang cũng như bảng Thống kê; cho phép đặt tối đa 2 mục ở **Bên trái**, **Bên phải** và **Ở giữa** (khi tắt **Tên chương**).

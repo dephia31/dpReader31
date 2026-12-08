@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "edition": "standard",
-  "version": "1.9.5-vn",
+  "version": "1.9.6-vn",
   "project": "Kiikoread_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "layout": "metalio-s31-dual-5m-v1",
   "minimum_base_version": "1.4.2",
   "usb_only": false,
   "url": "https://dephia31.github.io/dpReader31/releases/standard/dpReader_metalio47_firmware.bin",
-  "notes": "Thêm số trang toàn sách, thời gian đọc xong (~) và cho phép đặt 2 mục ở giữa chân trang khi tắt tên chương.\nMặc định nét chữ dpMetal Bold rõ nét và sửa lỗi thanh trạng thái đè lên Trợ lý AI.\nPhát dpVTTS mượt hơn, hiện biểu tượng tai nghe Bluetooth và tối ưu tiết kiệm pin.",
-  "notes_en": "Adds whole-book page count, estimated reading time (~), and up to 2 center footer items when chapter title is off.\nSets crisp dpMetal Bold as the default text style and fixes the status bar overlapping AI Assistant.\nImproves dpVTTS playback smoothness, adds a Bluetooth headphones icon, and reduces idle battery drain.",
+  "notes": "Khắc phục lỗi phần trăm pin tụt ảo từ khoảng 40% xuống 6-7% và kẹt 99% khi sạc đầy.\nMở mục Tập tin từ Trang chủ tức thì và đóng bảng Cài đặt nhanh mượt không chớp trắng.\nTăng tốc mở và đóng sách, cải thiện độ ổn định Trợ lý AI, truyền sách và tiết kiệm pin.",
+  "notes_en": "Fixes sudden battery percentage drops below 40% and 99% full-charge plateaus.\nOpens Files instantly from Home and closes Quick Settings smoothly without white flashes.\nSpeeds up book open and close, and improves AI Assistant, file transfer, font rendering, and idle battery life.",
   "usb_parts": {
     "bootloader.bin": {
       "size": 18688,
-      "sha256": "e32ca7921033b924d572f9cccf2a5ad2b622e3e5117b3673e72fb90a7255a9eb",
-      "md5": "db22ee4b95a5ddb516a0bbda0a8d5a8c"
+      "sha256": "beea8b165666f4929f4b30c4a73e1a1bb7532950ccffb3db5f570e5648f56b68",
+      "md5": "fa1e4a04624a666a66912e9aaed7697f"
     },
     "partitions.bin": {
       "size": 3072,
@@ -23,17 +23,17 @@
     },
     "storage-empty.bin": {
       "size": 5898240,
-      "sha256": "daae4bc7b5e0885951df574b8785409c6f725b83976af21c133ca24eb84b6f4c",
-      "md5": "17c189978731e2d628d4911fb0862d8f"
+      "sha256": "d0fcd3fad79d04c94cb2cebfd92b62b083d6a372fd52de045e81b8734d741818",
+      "md5": "924f0ce507f232f8ac211a7b4dc3132c"
     }
   },
-  "size": 4470528,
-  "sha256": "4c07b206d6441819de58cb7eaa380f3a50fcaf58467aef105b2e1e29ef2252cc",
-  "md5": "356b4a83209f24bd267d61cd76bf731b",
+  "size": 4478608,
+  "sha256": "265bc7a86e15372409ae753a3949120fffe7df4f6359fcc608976ba1e752ed0d",
+  "md5": "1c777f3a3b6db303556207013d70e511",
   "clean_image": {
-    "sha256": "6e0c5d03c1245a6a978b57d2cc4e9d5e2ded6c0ddb317032a7ffefe01fc2a5ca",
-    "md5": "6bfa9cf22f6f0826bbd3fb5feb817d68"
+    "sha256": "9a22ff5482c2fc46cf0801bcf4a307101f5d92f316ff9c904ecf91004712b796",
+    "md5": "9fd4b26f1e2cd7255c3ee5cdc6be6ca5"
   },
   "flash_page": "https://dephia31.github.io/dpReader31/",
-  "previous_version": "1.9.4-vn"
+  "previous_version": "1.9.5-vn"
 }

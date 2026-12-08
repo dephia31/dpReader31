@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://dpreader.pages.dev/"><img src="https://img.shields.io/badge/Web%20Flash-C%C3%A0i%20ngay%20tr%C3%AAn%20tr%C3%ACnh%20duy%E1%BB%87t-D52843?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Mở Web Flash để cài dpReader"></a>
-  <a href="https://github.com/dephia31/dpReader31/releases/tag/v1.9.5-vn"><img src="https://img.shields.io/badge/dpReader-1.9.5-222?style=for-the-badge&amp;logo=github" alt="dpReader 1.9.5"></a>
+  <a href="https://github.com/dephia31/dpReader31/releases/tag/v1.9.6-vn"><img src="https://img.shields.io/badge/dpReader-1.9.6-222?style=for-the-badge&amp;logo=github" alt="dpReader 1.9.6"></a>
 </p>
 
 **Cài hoặc cập nhật dpReader ngay trên Chrome hoặc Edge.** Kết nối Metalio bằng cáp USB-C có truyền dữ liệu rồi mở Web Flash. Bạn có thể nạp trực tiếp từ trình duyệt.
@@ -13,7 +13,7 @@
 | :---: | :---: | :---: | :---: |
 | Đầy đủ | I Love Book | New Home | Tủ sách |
 
-## dpReader 1.9.5
+## dpReader 1.9.6
 
 Firmware đọc EPUB và TXT dành cho **Metalio E-Ink 4 Plus 4,7 inch** (`metalio4.7`, ESP32-S31, flash 16 MB).
 
@@ -21,13 +21,13 @@ Firmware đọc EPUB và TXT dành cho **Metalio E-Ink 4 Plus 4,7 inch** (`metal
   <img src="docs/screenshots/showcase/hero.jpg" width="460" alt="dpReader trên Metalio E-Ink 4 Plus">
 </p>
 
-[Web Flash](https://dpreader.pages.dev/) · [Tải firmware 1.9.5](https://github.com/dephia31/dpReader31/releases/tag/v1.9.5-vn)
+[Web Flash](https://dpreader.pages.dev/) · [Tải firmware 1.9.6](https://github.com/dephia31/dpReader31/releases/tag/v1.9.6-vn)
 
-### Điểm mới trên 1.9.5
+### Điểm mới trên 1.9.6
 
-- **Thống kê toàn sách, thời gian đọc xong `~` & chân trang linh hoạt**: Hiển thị số trang toàn sách (`Số trang / toàn sách`) theo nhịp đọc thực tế và thời gian ước tính đọc xong có tiền tố `~` trên chân trang cũng như bảng Thống kê; cho phép đặt tối đa 2 mục ở **Bên trái**, **Bên phải** và **Ở giữa** (khi tắt **Tên chương**).
-- **Mặc định nét chữ `dpMetal Bold` & sửa thanh trạng thái đè Trợ lý AI**: Bật sẵn **`dpMetal Bold`** làm chế độ nét chữ mặc định (có thể tùy chỉnh lại trong Cài đặt phông chữ) và khắc phục lỗi thanh trạng thái đè lên phần đầu màn hình **Trợ lý AI** khi vừa mở.
-- **Nghe `dpVTTS` mượt hơn, biểu tượng tai nghe Bluetooth & tiết kiệm pin**: Tinh chỉnh bộ đệm phát và xung nhịp giúp **`dpVTTS`** (bản Plus) chạy mượt mà không vấp, thêm biểu tượng tai nghe lên thanh trạng thái khi kết nối tai nghe Bluetooth (tự ngắt sau 5 phút không nghe), và tối ưu giấc ngủ rảnh / chờ cảm ứng để giảm hao pin.
+- **Pin chính xác, mượt mà & hết sụt ảo 40% → 6–7%**: Nâng cấp thuật toán đo pin 3 tầng riêng cho cell cao áp `4.40 V`, khắc phục triệt để lỗi phần trăm pin tụt ảo từ khoảng 40% xuống 6–7% và kẹt 99% khi sạc đầy; phần trăm pin giảm đều theo mức dùng thực tế đến 0%.
+- **Vào Tập tin tức thì, đóng Quick Settings mượt & mở/đóng sách nhanh hơn**: Mở mục **Tập tin** từ Trang chủ không còn độ trễ quét thẻ nhớ, chạm thanh điều hướng dưới Trang chủ ăn ngay từ lần đầu, đóng **Quick Settings** mượt mà không chớp xóa trắng, và rút ngắn thời gian mở/đóng sách trong khi vẫn giữ thông báo *Đang mở sách…* / *Đang đóng sách…*.
+- **Tối ưu ổn định & tiết kiệm pin hệ thống**: Bảo toàn tiến độ sách khi khóa/ngủ máy từ **Trợ lý AI**, tự động làm mới danh sách Tập tin sau khi rút cáp USB chép sách, dọn sạch Wi-Fi khi thoát truyền sách/kho ứng dụng, và sửa lỗi hiển thị phông chữ biến thiên tiếng Việt.
 
 ### 1. Khung viền trang sách nghệ thuật (8 kiểu) & Tùy chỉnh lề tới khung
 
@@ -136,7 +136,7 @@ Tùy chỉnh phông chữ, cỡ chữ, lề, giãn dòng và phím lật trang. 
 3. Chọn **Cập nhật ứng dụng** nếu máy đang chạy dpReader 1.4.2 trở lên với bố cục NVS 256 KiB. Chọn **Nạp toàn phần** khi chuyển từ firmware khác, từ 1.4.1 trở xuống hoặc khi cần cứu máy. Nạp toàn phần xóa bộ nhớ trong và giữ nguyên thẻ microSD.
 4. Kiểm tra phiên bản sau khi máy khởi động lại. Với máy đã dùng bố cục tương thích, có thể cập nhật qua Wi-Fi từ 1.4.3 hoặc dùng gói cập nhật microSD.
 
-[Bộ USB Standard](releases/standard/dpReader-metalio47-1.9.5-vn-USB.zip) · [Bộ USB Plus](releases/plus/dpReader-metalio47-1.9.5-plus-vn-USB.zip) · [Hướng dẫn sao lưu](docs/BACKUP_AND_RESTORE.md)
+[Bộ USB Standard](releases/standard/dpReader-metalio47-1.9.6-vn-USB.zip) · [Bộ USB Plus](releases/plus/dpReader-metalio47-1.9.6-plus-vn-USB.zip) · [Hướng dẫn sao lưu](docs/BACKUP_AND_RESTORE.md)
 
 ## Chép sách và đổi ngôn ngữ
 
