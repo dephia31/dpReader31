@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "edition": "standard",
+  "version": "1.9.7-vn",
+  "project": "Kiikoread_Metalio_S31",
+  "board": "Metalio-EINK4-Plus-S31",
+  "layout": "metalio-s31-dual-5m-v1",
+  "minimum_base_version": "1.4.2",
+  "usb_only": false,
+  "url": "https://dephia31.github.io/dpReader31/releases/standard/dpReader_metalio47_firmware.bin",
+  "notes": "Tối ưu tốc độ mở và đóng sách tức thì, cắt bỏ thao tác ghi thẻ nhớ không cần thiết.\nLật trang và chuyển chương qua lại mượt tuyệt đối nhờ giữ sẵn bố cục trong bộ nhớ.\nTối ưu pin sâu hơn, làm mới Cài đặt nhanh, Night Mode, chữ sắc nét và con lăn Bluetooth.",
+  "usb_parts": {
+    "bootloader.bin": {
+      "size": 18688,
+      "sha256": "beea8b165666f4929f4b30c4a73e1a1bb7532950ccffb3db5f570e5648f56b68",
+      "md5": "fa1e4a04624a666a66912e9aaed7697f"
+    },
+    "partitions.bin": {
+      "size": 3072,
+      "sha256": "5fb13c31d7bb5501fe7fbe00b34b12adfe1b304be8b3ce87f277efb613281ade",
+      "md5": "94ea2f661d23db44c71445b089ce5279"
+    },
+    "storage-empty.bin": {
+      "size": 5898240,
+      "sha256": "e578ac99074af5ad4f3555e65113250c0a4738085965defbd654fd4881af2670",
+      "md5": "ff7566b4b18635f667dce503bce64db2"
+    }
+  },
+  "size": 4495152,
+  "sha256": "0b7380ce3a2bbd3937b55cd990e5c4f9fbd1d729041bc605d9b4889b2ec00e0e",
+  "md5": "9ebc728ffe38720c32bdb66adb6fbfa1",
+  "clean_image": {
+    "sha256": "0c9e7fea383c1a1460d7c1ab1171f664500d6b38ec000fc7856759bf86d38833",
+    "md5": "92411d365bd50ddd3a14974f951b550a"
+  },
+  "notes_en": "Instant book open and close by removing redundant SD card writes.\nUltra-smooth page and chapter turns with in-memory adjacent chapter layouts.\nDeeper battery savings, redesigned Quick Settings, Night Mode, crisp text, and BLE wheel fix.",
+  "flash_page": "https://dephia31.github.io/dpReader31/",
+  "previous_version": "1.9.6-vn"
+}

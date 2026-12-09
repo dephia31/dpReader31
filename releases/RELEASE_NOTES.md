@@ -1,3 +1,16 @@
+## dpReader 1.9.8 · Metalio 4.7 (ESP32-S31) · Standard & Plus
+
+- **Ngủ nhẹ thông minh khi đọc sách & tối ưu pin sâu hơn**: Tự động vào chế độ ngủ nhẹ tiết kiệm pin lúc dừng đọc trên trang tĩnh, tự tắt ngủ nhẹ khi đang phát sách nói `dpVTTS` hoặc dùng âm thanh Bluetooth để không gián đoạn, và tự ngắt Wi-Fi Trợ lý AI sau 60 giây nghỉ (giải phóng hoàn toàn RAM, cache và Wi-Fi ngay khi thoát hoặc khóa máy).
+- **Tiêu đề chương tách 2 dòng căn giữa & gọn đường dẫn dòng**: Tự động tách phần số chương (ví dụ `Chương 100 :`) lên dòng trên căn giữa và tên chương xuống dòng dưới căn giữa cho cả sách EPUB lẫn TXT, ẩn đường dẫn dòng trên các dòng tiêu đề chương mà vẫn giữ nguyên 100% vị trí đồng bộ **KoSync**.
+- **Nâng cấp Night Mode & ổn định toàn hệ thống**: Bổ sung sóng hiển thị **Night Mode** dịu mắt, tối ưu phản hồi cảm ứng và khắc phục triệt để các lỗi rò rỉ tài nguyên nhỏ trên toàn hệ thống.
+- **Kế thừa trọn bộ nâng cấp từ bản 1.9.7**: Bao gồm mở/thoát sách tức thì, lật trang & chuyển chương siêu mượt, bảng **Cài đặt nhanh** mới (2 thanh kéo độ sáng/ấm ngang kèm nút bật/tắt đèn riêng và biểu tượng Night Mode), chữ đen sắc nét, 4 mức giãn đoạn theo dòng và sửa lỗi con lăn Bluetooth.
+- **Smart Auto Light Sleep while reading & deeper battery savings**: Automatically enters Light Sleep on static reading pages, pauses Light Sleep during `dpVTTS` or Bluetooth audio playback so audio never stutters, and turns off idle AI Assistant Wi-Fi after 60 seconds (fully freeing RAM, font cache, and Wi-Fi on AI exit or screen lock).
+- **Centered two-line chapter headings & cleaner reading guides**: Intelligently splits chapter numbers (e.g., `Chapter 100 :`) onto a centered top line and chapter titles onto a centered line below for both EPUB and TXT books, hides dashed/dotted reading guides under chapter headings, and keeps **KoSync** offsets 100% intact.
+- **Upgraded Night Mode & system-wide reliability**: Refines the gentler **Night Mode** waveform, improves touch responsiveness, and resolves small resource-leak edge cases across the firmware.
+- **Includes everything from 1.9.7**: Retains instant book open/close, ultra-smooth page and chapter turns, the redesigned **Quick Settings** panel (horizontal brightness/warmth sliders, dedicated channel toggles, Night Mode icon), deeper black text, 4 line-based paragraph spacing stops, and the BLE scroll-wheel fix.
+
+Firmware source commit `9558fa5e16a2e91333e930e449d1718255c5fbc2`.
+
 ## dpReader 1.9.7 · Metalio 4.7 (ESP32-S31) · Standard & Plus
 
 - **Mở/thoát sách tức thì & lật trang mượt tuyệt đối**: Cắt bỏ các thao tác ghi thẻ nhớ không cần thiết khi mở/đóng sách, dời lưu dữ liệu sang lúc máy nghỉ và giữ sẵn bố cục các chương lân cận trong bộ nhớ giúp lật trang cũng như chuyển chương qua lại liền mạch, không khựng.
