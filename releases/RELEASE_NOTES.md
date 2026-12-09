@@ -1,3 +1,14 @@
+## dpReader 1.9.7 · Metalio 4.7 (ESP32-S31) · Standard & Plus
+
+- **Mở/thoát sách tức thì & lật trang mượt tuyệt đối**: Cắt bỏ các thao tác ghi thẻ nhớ không cần thiết khi mở/đóng sách, dời lưu dữ liệu sang lúc máy nghỉ và giữ sẵn bố cục các chương lân cận trong bộ nhớ giúp lật trang cũng như chuyển chương qua lại liền mạch, không khựng.
+- **Tối ưu pin sâu hơn & thiết kế mới bảng Cài đặt nhanh**: Loại bỏ vòng lặp chờ ngầm khi đọc sách và gộp ghi tiến độ để máy nghỉ hoàn toàn trên trang tĩnh; làm mới **Cài đặt nhanh** với 2 thanh kéo độ sáng/ánh sáng ấm nằm ngang kèm nút bật/tắt đèn riêng, biểu tượng mặt trăng **Night Mode**, và hiển thị đồng bộ viên pin kèm `%` trên thanh trạng thái, chân trang và giao diện **I Love Book**.
+- **Nâng cấp Night Mode, chữ đen sắc nét, giãn đoạn theo dòng & con lăn Bluetooth**: Tích hợp sóng màn hình **Night Mode** dịu mắt, tối ưu độ đen đặc của nét chữ và tinh gọn menu **Cài đặt phông chữ**, chuẩn hóa 4 mức giãn đoạn (`Không`, `1/2 dòng`, `1 dòng`, `2 dòng`, tương thích đồng bộ KOSync) và sửa lỗi con lăn Bluetooth lật nhầm hướng.
+- **Instant book open/close & ultra-smooth page/chapter turns**: Eliminates redundant SD card writes during book open/close, defers metadata persistence to idle time, and keeps adjacent chapter layouts ready in memory for instant, stutter-free page and chapter navigation.
+- **Deeper battery savings & redesigned Quick Settings**: Removes background reader spin-waits and coalesces progress checkpoints so the device rests completely on static pages; redesigns **Quick Settings** with horizontal brightness/warmth sliders, dedicated channel power buttons, a moon **Night Mode** icon, and unified battery `%` + capsule icon across the status bar, reader footer, and **I Love Book**.
+- **Upgraded Night Mode, deeper black text, line-based paragraph spacing & BLE wheel fix**: Adds a gentler **Night Mode** waveform, sharpens deep-black glyph rendering with a flattened **Font Settings** menu, enforces 4 line-based paragraph spacing stops (`None`, `1/2 line`, `1 line`, `2 lines`, KOSync-safe), and fixes BLE scroll-wheel page-turn reversals.
+
+Firmware source commit `9a1f527a76c918e34c2bc838f4eebaaa0c3a476b`.
+
 ## dpReader 1.9.6 · Metalio 4.7 (ESP32-S31) · Standard & Plus
 
 - **Pin chính xác, mượt mà & hết sụt ảo 40% → 6–7%**: Nâng cấp thuật toán đo pin 3 tầng riêng cho cell cao áp `4.40 V`, khắc phục triệt để lỗi phần trăm pin tụt ảo từ khoảng 40% xuống 6–7% và kẹt 99% khi sạc đầy; phần trăm pin giảm đều theo mức dùng thực tế đến 0%.
