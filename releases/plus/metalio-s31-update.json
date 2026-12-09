@@ -1,15 +1,14 @@
 {
   "schema": 1,
   "edition": "plus",
-  "version": "1.9.6-plus-vn",
+  "version": "1.9.7-plus-vn",
   "project": "Kiikoread_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "layout": "metalio-s31-dual-5m-v1",
   "minimum_base_version": "1.4.2",
   "usb_only": false,
   "url": "https://dephia31.github.io/dpReader31/releases/plus/dpReader_metalio47_firmware.bin",
-  "notes": "Khắc phục lỗi phần trăm pin tụt ảo từ khoảng 40% xuống 6-7% và kẹt 99% khi sạc đầy.\nMở mục Tập tin từ Trang chủ tức thì và đóng bảng Cài đặt nhanh mượt không chớp trắng.\nTăng tốc mở và đóng sách, cải thiện độ ổn định Trợ lý AI, truyền sách và tiết kiệm pin.",
-  "notes_en": "Fixes sudden battery percentage drops below 40% and 99% full-charge plateaus.\nOpens Files instantly from Home and closes Quick Settings smoothly without white flashes.\nSpeeds up book open and close, and improves AI Assistant, file transfer, font rendering, and idle battery life.",
+  "notes": "Tối ưu tốc độ mở và đóng sách tức thì, cắt bỏ thao tác ghi thẻ nhớ không cần thiết.\nLật trang và chuyển chương qua lại mượt tuyệt đối nhờ giữ sẵn bố cục trong bộ nhớ.\nTối ưu pin sâu hơn, làm mới Cài đặt nhanh, Night Mode, chữ sắc nét và con lăn Bluetooth.",
   "usb_parts": {
     "bootloader.bin": {
       "size": 18688,
@@ -23,17 +22,18 @@
     },
     "storage-empty.bin": {
       "size": 5898240,
-      "sha256": "95b56a7488d0f67cd9cfcee416b5b5e8fe1fb4510a5098cb4894b8c139470d6c",
-      "md5": "3f3976335ea0436ac6acbeb606ef0c02"
+      "sha256": "44a32e033663bf0079bed42d65a512717136159dd86ac5787fe20c1a9ec711a3",
+      "md5": "132145e51e67e9e789fa414a3a425473"
     }
   },
-  "size": 4656496,
-  "sha256": "730104dbfae54ec6603b8e6e1725e3fcec88fa1d1c63500b800be8f26de51e65",
-  "md5": "5b49f9e10ce107c59fe26da2c432fea1",
+  "size": 4673680,
+  "sha256": "05b73398e7a36114e12b9beed3bdd030325c7b278295bab07548f21595024c52",
+  "md5": "8eee4c96784f52eff1066e3865747c58",
   "clean_image": {
-    "sha256": "fdcbb80bf4307de8abbd7cb13034a34a4ecae720b57c6eac0d0fb85e8a57c389",
-    "md5": "ef15a1647355323db297ed8548485c68"
+    "sha256": "ca5e84b11639e832a7c641727ef4c9071eab58223da175bb52a9514e3f237a53",
+    "md5": "b97b4ff55c855cf6c2ff42fb650a36a2"
   },
+  "notes_en": "Instant book open and close by removing redundant SD card writes.\nUltra-smooth page and chapter turns with in-memory adjacent chapter layouts.\nDeeper battery savings, redesigned Quick Settings, Night Mode, crisp text, and BLE wheel fix.",
   "flash_page": "https://dephia31.github.io/dpReader31/",
-  "previous_version": "1.9.5-plus-vn"
+  "previous_version": "1.9.6-plus-vn"
 }

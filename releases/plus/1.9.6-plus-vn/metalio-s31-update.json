@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "edition": "plus",
+  "version": "1.9.6-plus-vn",
+  "project": "Kiikoread_Metalio_S31",
+  "board": "Metalio-EINK4-Plus-S31",
+  "layout": "metalio-s31-dual-5m-v1",
+  "minimum_base_version": "1.4.2",
+  "usb_only": false,
+  "url": "https://dephia31.github.io/dpReader31/releases/plus/dpReader_metalio47_firmware.bin",
+  "notes": "Khắc phục lỗi phần trăm pin tụt ảo từ khoảng 40% xuống 6-7% và kẹt 99% khi sạc đầy.\nMở mục Tập tin từ Trang chủ tức thì và đóng bảng Cài đặt nhanh mượt không chớp trắng.\nTăng tốc mở và đóng sách, cải thiện độ ổn định Trợ lý AI, truyền sách và tiết kiệm pin.",
+  "notes_en": "Fixes sudden battery percentage drops below 40% and 99% full-charge plateaus.\nOpens Files instantly from Home and closes Quick Settings smoothly without white flashes.\nSpeeds up book open and close, and improves AI Assistant, file transfer, font rendering, and idle battery life.",
+  "usb_parts": {
+    "bootloader.bin": {
+      "size": 18688,
+      "sha256": "7a415364d2f264f022a737b8a112ab5d5ec1ce4db768abb140af46440637ea4f",
+      "md5": "1a6041f3166e4c07f9b3bd7c414cc51d"
+    },
+    "partitions.bin": {
+      "size": 3072,
+      "sha256": "5fb13c31d7bb5501fe7fbe00b34b12adfe1b304be8b3ce87f277efb613281ade",
+      "md5": "94ea2f661d23db44c71445b089ce5279"
+    },
+    "storage-empty.bin": {
+      "size": 5898240,
+      "sha256": "95b56a7488d0f67cd9cfcee416b5b5e8fe1fb4510a5098cb4894b8c139470d6c",
+      "md5": "3f3976335ea0436ac6acbeb606ef0c02"
+    }
+  },
+  "size": 4656496,
+  "sha256": "730104dbfae54ec6603b8e6e1725e3fcec88fa1d1c63500b800be8f26de51e65",
+  "md5": "5b49f9e10ce107c59fe26da2c432fea1",
+  "clean_image": {
+    "sha256": "fdcbb80bf4307de8abbd7cb13034a34a4ecae720b57c6eac0d0fb85e8a57c389",
+    "md5": "ef15a1647355323db297ed8548485c68"
+  },
+  "flash_page": "https://dephia31.github.io/dpReader31/",
+  "previous_version": "1.9.5-plus-vn"
+}
