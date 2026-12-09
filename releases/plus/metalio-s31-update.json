@@ -1,14 +1,14 @@
 {
   "schema": 1,
   "edition": "plus",
-  "version": "1.9.7-plus-vn",
+  "version": "1.9.8-plus-vn",
   "project": "Kiikoread_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "layout": "metalio-s31-dual-5m-v1",
   "minimum_base_version": "1.4.2",
   "usb_only": false,
   "url": "https://dephia31.github.io/dpReader31/releases/plus/dpReader_metalio47_firmware.bin",
-  "notes": "Tối ưu tốc độ mở và đóng sách tức thì, cắt bỏ thao tác ghi thẻ nhớ không cần thiết.\nLật trang và chuyển chương qua lại mượt tuyệt đối nhờ giữ sẵn bố cục trong bộ nhớ.\nTối ưu pin sâu hơn, làm mới Cài đặt nhanh, Night Mode, chữ sắc nét và con lăn Bluetooth.",
+  "notes": "Tự ngủ nhẹ thông minh khi đọc sách, tự tắt lúc nghe sách nói và dọn sạch RAM, Wi-Fi khi thoát Trợ lý AI.\nTiêu đề chương tự tách 2 dòng căn giữa, ẩn đường dẫn dòng và giữ nguyên đồng bộ KoSync.\nBao gồm trọn bộ cải tiến từ 1.9.7 như mở sách tức thì, Night Mode và Cài đặt nhanh mới.",
   "usb_parts": {
     "bootloader.bin": {
       "size": 18688,
@@ -22,18 +22,18 @@
     },
     "storage-empty.bin": {
       "size": 5898240,
-      "sha256": "44a32e033663bf0079bed42d65a512717136159dd86ac5787fe20c1a9ec711a3",
-      "md5": "132145e51e67e9e789fa414a3a425473"
+      "sha256": "f35898773eff200abe091e18c25e57576bde23d965a05fbdd6cc83aefc16dd77",
+      "md5": "ab0d9c8525b0666e724c43d4590181ba"
     }
   },
-  "size": 4673680,
-  "sha256": "05b73398e7a36114e12b9beed3bdd030325c7b278295bab07548f21595024c52",
-  "md5": "8eee4c96784f52eff1066e3865747c58",
+  "size": 4685296,
+  "sha256": "46b5b1eb5647a3d0b29db4f9d8533042861a1cca23cf13f37c4c7d5eb10c49cd",
+  "md5": "af4aa4e985dbe837e7289a075496c78d",
   "clean_image": {
-    "sha256": "ca5e84b11639e832a7c641727ef4c9071eab58223da175bb52a9514e3f237a53",
-    "md5": "b97b4ff55c855cf6c2ff42fb650a36a2"
+    "sha256": "f315bd233ee6af850f11a51eb1f0a63841850b46ac2e43c0f75e1b0f3b91ce99",
+    "md5": "548fd01e7bfe6e672b7549083502a78c"
   },
-  "notes_en": "Instant book open and close by removing redundant SD card writes.\nUltra-smooth page and chapter turns with in-memory adjacent chapter layouts.\nDeeper battery savings, redesigned Quick Settings, Night Mode, crisp text, and BLE wheel fix.",
+  "notes_en": "Smart Auto Light Sleep while reading, pausing during TTS/audio and freeing RAM and Wi-Fi on AI exit or lock.\nSplits chapter numbers and titles onto two centered lines without reading guides, keeping KoSync intact.\nIncludes all 1.9.7 highlights such as instant book open/close, Night Mode, and redesigned Quick Settings.",
   "flash_page": "https://dephia31.github.io/dpReader31/",
-  "previous_version": "1.9.6-plus-vn"
+  "previous_version": "1.9.7-plus-vn"
 }
