@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "edition": "standard",
+  "version": "1.9.8-vn",
+  "project": "Kiikoread_Metalio_S31",
+  "board": "Metalio-EINK4-Plus-S31",
+  "layout": "metalio-s31-dual-5m-v1",
+  "minimum_base_version": "1.4.2",
+  "usb_only": false,
+  "url": "https://dephia31.github.io/dpReader31/releases/standard/dpReader_metalio47_firmware.bin",
+  "notes": "Tự ngủ nhẹ thông minh khi đọc sách, tự tắt lúc nghe sách nói và dọn sạch RAM, Wi-Fi khi thoát Trợ lý AI.\nTiêu đề chương tự tách 2 dòng căn giữa, ẩn đường dẫn dòng và giữ nguyên đồng bộ KoSync.\nBao gồm trọn bộ cải tiến từ 1.9.7 như mở sách tức thì, Night Mode và Cài đặt nhanh mới.",
+  "usb_parts": {
+    "bootloader.bin": {
+      "size": 18688,
+      "sha256": "beea8b165666f4929f4b30c4a73e1a1bb7532950ccffb3db5f570e5648f56b68",
+      "md5": "fa1e4a04624a666a66912e9aaed7697f"
+    },
+    "partitions.bin": {
+      "size": 3072,
+      "sha256": "5fb13c31d7bb5501fe7fbe00b34b12adfe1b304be8b3ce87f277efb613281ade",
+      "md5": "94ea2f661d23db44c71445b089ce5279"
+    },
+    "storage-empty.bin": {
+      "size": 5898240,
+      "sha256": "1268b6836b65a3b5f9b4e4827bcf338cbdbd95eda7be5933130d3125474863b8",
+      "md5": "a0417f198f50cf34e99b25917fe31602"
+    }
+  },
+  "size": 4506832,
+  "sha256": "57169478098eb1a67f165e4a05a8ec35f6fe059a4dcdfead4fd04b31c398034d",
+  "md5": "0672db598c5c7962f938016d1c16e0a8",
+  "clean_image": {
+    "sha256": "d0f1906665ffd49161a95bca14969b6acbb8d37261381fa11eb7e26246f13e07",
+    "md5": "1a0bb439047fe0cc0c430a45a5c79c36"
+  },
+  "notes_en": "Smart Auto Light Sleep while reading, pausing during TTS/audio and freeing RAM and Wi-Fi on AI exit or lock.\nSplits chapter numbers and titles onto two centered lines without reading guides, keeping KoSync intact.\nIncludes all 1.9.7 highlights such as instant book open/close, Night Mode, and redesigned Quick Settings.",
+  "flash_page": "https://dephia31.github.io/dpReader31/",
+  "previous_version": "1.9.7-vn"
+}

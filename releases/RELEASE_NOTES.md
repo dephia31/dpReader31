@@ -1,3 +1,14 @@
+## dpReader 1.9.9 · Metalio 4.7 (ESP32-S31) · Standard & Plus
+
+- **Ngủ nhẹ liền mạch khi đọc sách, tiết kiệm pin hơn đáng kể**: Bỏ hẳn mốc tự đánh thức kiểm tra USB mỗi 5 giây khi máy đang ngủ nhẹ trên trang đọc tĩnh, giúp CPU nghỉ liên tục cho tới khi lật trang, chạm màn hình hoặc tới hạn tự khóa.
+- **Tự động cập nhật phần trăm pin & biểu tượng sạc theo thời gian thực**: Khi cắm sạc, máy tự đo và làm mới cục bộ phần trăm pin cùng tia sét sạc trên Trang chủ (kể cả giao diện Ticket / I Love Book), các màn hình hệ thống, thanh trạng thái trên và chân trang đọc sách mà không làm hao thêm pin khi dùng pin bình thường.
+- **Ổn định đồng bộ đo pin khi sạc & hiển thị chân trang**: Sửa lệch nhịp lấy mẫu pin khi đang cắm sạc, ngắt ngay chu kỳ sạc khi rút cáp để vào ngủ nhẹ tức thì, và bảo đảm cỡ chữ chân trang đọc sách luôn chuẩn xác khi làm mới cục bộ.
+- **Uninterrupted Light Sleep while reading for longer battery life**: Removes the 5-second USB wake poll during Light Sleep on static reading pages so the device stays asleep continuously until a page turn, touch/key input, or auto-lock timeout.
+- **Live battery percentage & charging icon updates while plugged in**: Automatically samples and partially refreshes battery `%` and the charging bolt icon across Home (including Ticket / I Love Book), system screens, and the reader top status bar and footer while charging, with zero extra refreshes on battery.
+- **Charging gauge sync & reader footer stability**: Fixes charging-interval alignment, immediately returns to uncapped Light Sleep on unplug, and ensures consistent reader font scaling during partial footer/status updates.
+
+Firmware source commit `cd242f7fd5f8c1a79840a3de67cb8012155bf9a0`.
+
 ## dpReader 1.9.8 · Metalio 4.7 (ESP32-S31) · Standard & Plus
 
 - **Ngủ nhẹ thông minh khi đọc sách & tối ưu pin sâu hơn**: Tự động vào chế độ ngủ nhẹ tiết kiệm pin lúc dừng đọc trên trang tĩnh, tự tắt ngủ nhẹ khi đang phát sách nói `dpVTTS` hoặc dùng âm thanh Bluetooth để không gián đoạn, và tự ngắt Wi-Fi Trợ lý AI sau 60 giây nghỉ (giải phóng hoàn toàn RAM, cache và Wi-Fi ngay khi thoát hoặc khóa máy).

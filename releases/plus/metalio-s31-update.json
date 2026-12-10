@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "edition": "plus",
-  "version": "1.9.8-plus-vn",
+  "version": "1.9.9-plus-vn",
   "project": "Kiikoread_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "layout": "metalio-s31-dual-5m-v1",
   "minimum_base_version": "1.4.2",
   "usb_only": false,
   "url": "https://dephia31.github.io/dpReader31/releases/plus/dpReader_metalio47_firmware.bin",
-  "notes": "Tự ngủ nhẹ thông minh khi đọc sách, tự tắt lúc nghe sách nói và dọn sạch RAM, Wi-Fi khi thoát Trợ lý AI.\nTiêu đề chương tự tách 2 dòng căn giữa, ẩn đường dẫn dòng và giữ nguyên đồng bộ KoSync.\nBao gồm trọn bộ cải tiến từ 1.9.7 như mở sách tức thì, Night Mode và Cài đặt nhanh mới.",
+  "notes": "Ngủ nhẹ liền mạch khi đọc sách, bỏ đánh thức USB mỗi 5 giây giúp tiết kiệm pin hơn.\nTự động cập nhật % pin và biểu tượng sạc theo thời gian thực khi cắm sạc trên mọi màn hình.\nTối ưu đồng bộ đo pin khi sạc và ổn định hiển thị chân trang đọc sách.",
   "usb_parts": {
     "bootloader.bin": {
       "size": 18688,
-      "sha256": "7a415364d2f264f022a737b8a112ab5d5ec1ce4db768abb140af46440637ea4f",
-      "md5": "1a6041f3166e4c07f9b3bd7c414cc51d"
+      "sha256": "362177aa459af6725fb96a6b8cfe84653e606291e552b0070660f0b080cc1e62",
+      "md5": "7fc856214f9b360930998ed9973c46d4"
     },
     "partitions.bin": {
       "size": 3072,
@@ -22,18 +22,19 @@
     },
     "storage-empty.bin": {
       "size": 5898240,
-      "sha256": "f35898773eff200abe091e18c25e57576bde23d965a05fbdd6cc83aefc16dd77",
-      "md5": "ab0d9c8525b0666e724c43d4590181ba"
+      "sha256": "01dcc706f1d5cee98dc3b94af2ee12504727aae7056762fc37477d08e3730c42",
+      "md5": "649453aba15f4c97e2810fe11c4f2225"
     }
   },
-  "size": 4685296,
-  "sha256": "46b5b1eb5647a3d0b29db4f9d8533042861a1cca23cf13f37c4c7d5eb10c49cd",
-  "md5": "af4aa4e985dbe837e7289a075496c78d",
+  "size": 4685824,
+  "sha256": "d20314faa479e261fefcd6c76499b68bd55de4babd444b3cbf938da2a4620bd9",
+  "md5": "78e33bbe2afc9fdc968938375bc2a7e3",
   "clean_image": {
-    "sha256": "f315bd233ee6af850f11a51eb1f0a63841850b46ac2e43c0f75e1b0f3b91ce99",
-    "md5": "548fd01e7bfe6e672b7549083502a78c"
+    "sha256": "747afa1eaa2525e67f7379876944e6cbafee8693798f015f503fa3b9177f614f",
+    "md5": "d2f6d88bff53fb86fbab97d33b2e7ee3"
   },
-  "notes_en": "Smart Auto Light Sleep while reading, pausing during TTS/audio and freeing RAM and Wi-Fi on AI exit or lock.\nSplits chapter numbers and titles onto two centered lines without reading guides, keeping KoSync intact.\nIncludes all 1.9.7 highlights such as instant book open/close, Night Mode, and redesigned Quick Settings.",
+  "notes_en": "Uninterrupted Light Sleep while reading by removing the 5-second USB wake poll for longer battery life.\nLive battery percentage and charging icon updates while plugged in across Home, system screens, and reader.\nRefined charging gauge sync and reader footer rendering stability.",
   "flash_page": "https://dephia31.github.io/dpReader31/",
-  "previous_version": "1.9.7-plus-vn"
+  "previous_version": "1.9.8-plus-vn",
+  "published_at": "2026-12-10T00:38:56Z"
 }
