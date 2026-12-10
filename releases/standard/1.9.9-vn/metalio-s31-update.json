@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "edition": "standard",
+  "version": "1.9.9-vn",
+  "project": "Kiikoread_Metalio_S31",
+  "board": "Metalio-EINK4-Plus-S31",
+  "layout": "metalio-s31-dual-5m-v1",
+  "minimum_base_version": "1.4.2",
+  "usb_only": false,
+  "url": "https://dephia31.github.io/dpReader31/releases/standard/dpReader_metalio47_firmware.bin",
+  "notes": "Ngủ nhẹ liền mạch khi đọc sách, bỏ đánh thức USB mỗi 5 giây giúp tiết kiệm pin hơn.\nTự động cập nhật % pin và biểu tượng sạc theo thời gian thực khi cắm sạc trên mọi màn hình.\nTối ưu đồng bộ đo pin khi sạc và ổn định hiển thị chân trang đọc sách.",
+  "usb_parts": {
+    "bootloader.bin": {
+      "size": 18688,
+      "sha256": "4cd267ab5eb1b5b2424d31927bdc8b6d8e0482fe3f5fe23d6d95fb46c9cbfe6f",
+      "md5": "2cf13ec5105d0e8ab9820444031bda87"
+    },
+    "partitions.bin": {
+      "size": 3072,
+      "sha256": "5fb13c31d7bb5501fe7fbe00b34b12adfe1b304be8b3ce87f277efb613281ade",
+      "md5": "94ea2f661d23db44c71445b089ce5279"
+    },
+    "storage-empty.bin": {
+      "size": 5898240,
+      "sha256": "450bd2cb7bb8c4025f9923e0e0d641e4d3b16ad6c6cd6f833c290892110f82eb",
+      "md5": "5b396cbc1de4b47350eaf1009d10628f"
+    }
+  },
+  "size": 4507744,
+  "sha256": "0c978b5a341b8d3e92b1c73e2ec2a41779c5fe76ae5ca6e211c6fc205964995b",
+  "md5": "faa7400d1ce8d701abc94bf30745631c",
+  "clean_image": {
+    "sha256": "570cc0583694df78b6673c636e82ce0d9901f92bc8cecc5749c64de3ba4f58c3",
+    "md5": "d8fa5f41286f079a86402c2bc2031d4d"
+  },
+  "notes_en": "Uninterrupted Light Sleep while reading by removing the 5-second USB wake poll for longer battery life.\nLive battery percentage and charging icon updates while plugged in across Home, system screens, and reader.\nRefined charging gauge sync and reader footer rendering stability.",
+  "flash_page": "https://dephia31.github.io/dpReader31/",
+  "previous_version": "1.9.8-vn",
+  "published_at": "2026-12-10T00:38:56Z"
+}

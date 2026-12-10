@@ -57,7 +57,7 @@ function syncInstallationGuide() {
   const automatic = automaticLayoutSelected();
   const ed = canonicalEdition(editionSelect?.value);
   const version = document.getElementById("release-version")?.value ||
-    (ed === "plus" ? "1.9.9-plus-vn" : ed === "love-book" ? "1.8.8-love-vn" : "1.9.9-vn");
+    (ed === "plus" ? "2.0.0-plus-vn" : ed === "love-book" ? "1.8.8-love-vn" : "2.0.0-vn");
   const archivedTransition = /^1\.4\.2(?:-(?:plus|love))?-vn$/.test(version);
   document.getElementById("flash-modes").hidden = archivedTransition;
   document.getElementById("legacy-downloads").hidden = automatic;

@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "edition": "plus",
-  "version": "1.9.9-plus-vn",
+  "version": "2.0.0-plus-vn",
   "project": "Kiikoread_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "layout": "metalio-s31-dual-5m-v1",
   "minimum_base_version": "1.4.2",
   "usb_only": false,
   "url": "https://dephia31.github.io/dpReader31/releases/plus/dpReader_metalio47_firmware.bin",
-  "notes": "Ngủ nhẹ liền mạch khi đọc sách, bỏ đánh thức USB mỗi 5 giây giúp tiết kiệm pin hơn.\nTự động cập nhật % pin và biểu tượng sạc theo thời gian thực khi cắm sạc trên mọi màn hình.\nTối ưu đồng bộ đo pin khi sạc và ổn định hiển thị chân trang đọc sách.",
+  "notes": "Nâng cấp dpMetal Dark đen sâu bền tương phản khi bật đèn và đổi tên Lật Trang & Làm Mới.\nHết khựng sau khi qua chương, sửa vuốt về Trang chủ và tinh chỉnh cỡ tiêu đề chương.\nHết nhảy phần trăm pin khi cắm sạc hoặc ngủ dậy.\nThêm thanh vuốt đáy kiểu iOS ở Kho ứng dụng và nâng cấp Readest Sync.",
   "usb_parts": {
     "bootloader.bin": {
       "size": 18688,
-      "sha256": "362177aa459af6725fb96a6b8cfe84653e606291e552b0070660f0b080cc1e62",
-      "md5": "7fc856214f9b360930998ed9973c46d4"
+      "sha256": "afb9818170be8bfd923b346e2e127419fca33084a613c96451ac9be22c187fcd",
+      "md5": "7c5c08bbda2393f16c5d8635bc60435a"
     },
     "partitions.bin": {
       "size": 3072,
@@ -22,19 +22,19 @@
     },
     "storage-empty.bin": {
       "size": 5898240,
-      "sha256": "01dcc706f1d5cee98dc3b94af2ee12504727aae7056762fc37477d08e3730c42",
-      "md5": "649453aba15f4c97e2810fe11c4f2225"
+      "sha256": "199687e6f439d1555057b68be27815911b2fc079fb7c970b62c6fc7f7008b346",
+      "md5": "72147d1cb61490137b8c211e9e1d1218"
     }
   },
-  "size": 4685824,
-  "sha256": "d20314faa479e261fefcd6c76499b68bd55de4babd444b3cbf938da2a4620bd9",
-  "md5": "78e33bbe2afc9fdc968938375bc2a7e3",
+  "size": 4705312,
+  "sha256": "52add39ae1cf848b1981ee7fded868578ba3c008330ae7a9e927ae27fe3973a0",
+  "md5": "78b0f094bdef80b73fcc70afb021d5b1",
   "clean_image": {
-    "sha256": "747afa1eaa2525e67f7379876944e6cbafee8693798f015f503fa3b9177f614f",
-    "md5": "d2f6d88bff53fb86fbab97d33b2e7ee3"
+    "sha256": "cc10e6d9a74a400f3b5b3fac4236fb2b888573da10c00a89a23f6c732570d97c",
+    "md5": "5643204e86e1eab5add8251dec8d683f"
   },
-  "notes_en": "Uninterrupted Light Sleep while reading by removing the 5-second USB wake poll for longer battery life.\nLive battery percentage and charging icon updates while plugged in across Home, system screens, and reader.\nRefined charging gauge sync and reader footer rendering stability.",
+  "notes_en": "Upgrades dpMetal Dark for deeper black contrast with frontlight and renames Page Turn & Refresh.\nEliminates post-chapter turn stutter, fixes swipe-up Home gesture, and refines chapter heading sizes.\nFixes battery percentage jumps when plugging in USB or waking from sleep.\nAdds iOS-style swipe-up exit bar to dpStore/mini-apps and upgrades Readest Sync.",
   "flash_page": "https://dephia31.github.io/dpReader31/",
-  "previous_version": "1.9.8-plus-vn",
-  "published_at": "2026-12-10T00:38:56Z"
+  "previous_version": "1.9.9-plus-vn",
+  "published_at": "2026-12-10T08:59:03Z"
 }

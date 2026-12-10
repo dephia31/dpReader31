@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://dpreader.pages.dev/?lang=en"><img src="https://img.shields.io/badge/Web%20Flash-Install%20from%20your%20browser-D52843?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Open Web Flash to install dpReader"></a>
-  <a href="https://github.com/dephia31/dpReader31/releases/tag/v1.9.9-vn"><img src="https://img.shields.io/badge/dpReader-1.9.9-222?style=for-the-badge&amp;logo=github" alt="dpReader 1.9.9"></a>
+  <a href="https://github.com/dephia31/dpReader31/releases/tag/v2.0.0-vn"><img src="https://img.shields.io/badge/dpReader-2.0.0-222?style=for-the-badge&amp;logo=github" alt="dpReader 2.0.0"></a>
 </p>
 
 **Install or update dpReader directly in Chrome or Edge.** Connect your Metalio with a USB-C data cable and open Web Flash. No desktop installer is required.
@@ -13,7 +13,7 @@
 | :---: | :---: | :---: | :---: |
 | Full Home | I Love Book | New Home | Library |
 
-## dpReader 1.9.9
+## dpReader 2.0.0
 
 Firmware for reading EPUB and TXT on the **Metalio E-Ink 4 Plus** (`metalio4.7`, 4.7 inches, ESP32-S31, 16 MB flash).
 
@@ -21,13 +21,14 @@ Firmware for reading EPUB and TXT on the **Metalio E-Ink 4 Plus** (`metalio4.7`,
   <img src="docs/screenshots/showcase/hero.jpg" width="460" alt="dpReader on Metalio E-Ink 4 Plus">
 </p>
 
-[Web Flash in English](https://dpreader.pages.dev/?lang=en) · [Download firmware 1.9.9](https://github.com/dephia31/dpReader31/releases/tag/v1.9.9-vn)
+[Web Flash in English](https://dpreader.pages.dev/?lang=en) · [Download firmware 2.0.0](https://github.com/dephia31/dpReader31/releases/tag/v2.0.0-vn)
 
-### What's new in 1.9.9
+### What's new in 2.0.0
 
-- **Uninterrupted Light Sleep while reading for longer battery life**: Removes the 5-second USB wake poll during Light Sleep on static reading pages so the device stays asleep continuously until a page turn, touch/key input, or auto-lock timeout.
-- **Live battery percentage & charging icon updates while plugged in**: Automatically samples and partially refreshes battery `%` and the charging bolt icon across Home (including Ticket / I Love Book), system screens, and the reader top status bar and footer while charging, with zero extra refreshes on battery.
-- **Charging gauge sync & reader footer stability**: Fixes charging-interval alignment, immediately returns to uncapped Light Sleep on unplug, and ensures consistent reader font scaling during partial footer/status updates.
+- **Upgraded `dpMetal Dark` contrast & clearer Page Turn menu**: Upgrades **`dpMetal Dark`** for deeper black strokes that stay crisp under high frontlight brightness, and renames **"Page Turn Effect"** to **"Page Turn & Refresh"** with plain, user-friendly speed descriptions.
+- **Stutter-free chapter transitions, swipe-up Home fix & refined chapter headings**: Eliminates the brief stutter on the first turn after crossing into a new chapter by deferring progress saves until idle/exit, prevents bottom swipe-up Home gestures from accidentally turning a page first, and scales chapter numbers and titles down harmoniously at larger font sizes (`≥ 50 px`).
+- **Rock-solid battery percentage on USB plug-in and wake**: Eliminates sudden battery `%` jumps when plugging/unplugging USB power or waking from sleep.
+- **iOS-style swipe-up exit bar for `dpStore`/mini-apps & `Readest Sync` upgrade**: Adds a bottom home-indicator bar to **App Store (`dpStore`)** and all **mini-apps** (swipe up to exit) and centers the store **Refresh** label; upgrades **`Readest Sync` (`v1.0.7`)** with 4-button pagination (`First / Prev / Next / Last`), multi-criteria sorting/filtering, completed-book labels, and true cloud reading progress.
 
 ### 1. Artistic Page Borders (8 Styles) & Adjustable Inner Margins
 
