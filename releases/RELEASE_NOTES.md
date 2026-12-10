@@ -1,3 +1,16 @@
+## dpReader 2.0.0 · Metalio 4.7 (ESP32-S31) · Standard & Plus
+
+- **Nâng cấp nét chữ `dpMetal Dark` đen sâu bền tương phản & làm rõ menu lật trang**: Nâng cấp thuật toán hiển thị **`dpMetal Dark`** giúp nét chữ đậm đặc, đen sâu và giữ độ tương phản tốt ngay cả khi bật đèn nền sáng cao; đổi nhãn mục **"Hiệu ứng lật trang"** thành **"Lật Trang & Làm Mới"** kèm mô tả tốc độ lật trực quan, dễ hiểu hơn.
+- **Lật trang mượt sau khi qua chương, sửa vuốt về Trang chủ & tinh chỉnh cỡ tiêu đề chương**: Cắt bỏ độ khựng khi lật trang đầu tiên ngay sau khi vừa chuyển chương bằng cách dời thao tác lưu tiến độ sang lúc dừng đọc hoặc thoát sách; sửa lỗi vuốt từ cạnh dưới lên để về Trang chủ đôi khi bị nhận nhầm thành lật trang; tự động giảm cỡ chữ số chương và tiêu đề chương hài hòa hơn khi cỡ chữ đọc lớn (`≥ 50 px`).
+- **Đo phần trăm pin ổn định khi cắm sạc & thức dậy**: Khắc phục tình trạng phần trăm pin bị nhảy tăng/giảm bất thường khi cắm hoặc rút cáp USB, hoặc ngay sau khi đánh thức máy từ chế độ ngủ.
+- **Thanh vuốt đáy kiểu iOS ở Kho ứng dụng & nâng cấp `Readest Sync`**: Bổ sung thanh ngang chỉ dẫn ở cạnh dưới màn hình cho **Kho ứng dụng (`dpStore`)** và toàn bộ **Mini App** (vuốt từ dưới lên để quay về nhanh), căn giữa gọn nút **Làm mới** trên Kho ứng dụng; nâng cấp **`Readest Sync` (`v1.0.7`)** với thanh điều hướng 4 nút (`Đầu / Trước / Sau / Cuối`), bộ lọc đa tiêu chí, nhãn sách đã hoàn thành và hiển thị đúng phần trăm tiến độ trực tiếp từ đám mây Readest.
+- **Upgraded `dpMetal Dark` contrast & clearer Page Turn menu**: Upgrades **`dpMetal Dark`** for deeper black strokes that stay crisp under high frontlight brightness, and renames **"Page Turn Effect"** to **"Page Turn & Refresh"** with plain, user-friendly speed descriptions.
+- **Stutter-free chapter transitions, swipe-up Home fix & refined chapter headings**: Eliminates the brief stutter on the first turn after crossing into a new chapter by deferring progress saves until idle/exit, prevents bottom swipe-up Home gestures from accidentally turning a page first, and scales chapter numbers and titles down harmoniously at larger font sizes (`≥ 50 px`).
+- **Rock-solid battery percentage on USB plug-in and wake**: Eliminates sudden battery `%` jumps when plugging/unplugging USB power or waking from sleep.
+- **iOS-style swipe-up exit bar for `dpStore`/mini-apps & `Readest Sync` upgrade**: Adds a bottom home-indicator bar to **App Store (`dpStore`)** and all **mini-apps** (swipe up to exit) and centers the store **Refresh** label; upgrades **`Readest Sync` (`v1.0.7`)** with 4-button pagination (`First / Prev / Next / Last`), multi-criteria sorting/filtering, completed-book labels, and true cloud reading progress.
+
+Firmware source commit `5dc81a712c00a564a1304b4829a3491dfdbf64d1`.
+
 ## dpReader 1.9.9 · Metalio 4.7 (ESP32-S31) · Standard & Plus
 
 - **Ngủ nhẹ liền mạch khi đọc sách, tiết kiệm pin hơn đáng kể**: Bỏ hẳn mốc tự đánh thức kiểm tra USB mỗi 5 giây khi máy đang ngủ nhẹ trên trang đọc tĩnh, giúp CPU nghỉ liên tục cho tới khi lật trang, chạm màn hình hoặc tới hạn tự khóa.
