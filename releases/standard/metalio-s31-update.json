@@ -1,14 +1,14 @@
 {
   "schema": 1,
   "edition": "standard",
-  "version": "2.0.1-vn",
+  "version": "2.0.2-vn",
   "project": "Kiikoread_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "layout": "metalio-s31-dual-5m-v1",
   "minimum_base_version": "1.4.2",
   "usb_only": false,
   "url": "https://dephia31.github.io/dpReader31/releases/standard/dpReader_metalio47_firmware.bin",
-  "notes": "Thêm giao diện Shadow, Nhật Ký và màn khóa Đặt Lệch.\nMặc định mới: Shadow Cửa sổ, Tủ sách Bìa lớn, khóa Đặt Lệch.\nLàm mới trang Tập tin với 4 lối tắt và cỡ chữ to hơn.\nTải bìa sách nhanh, sắc nét hơn và khôi phục dpMetal White.\nTiết kiệm pin khi bật đèn nền và căn chữ đều đẹp hơn.",
+  "notes": "Khắc phục lỗi sạc chậm ~1W và tự khôi phục dòng sạc ổn định khi cắm cáp.\nThêm số sách đã đọc xong cho giao diện Shadow (Khung cửa sổ và Nắng chiều).\nBổ sung trích dẫn in đậm nghiêng và làm đậm bóng bìa sách ở Shadow Nắng chiều.\nThêm công tắc bật tắt chữ ký thanh trạng thái trong Cá nhân hóa.",
   "usb_parts": {
     "bootloader.bin": {
       "size": 18688,
@@ -22,19 +22,17 @@
     },
     "storage-empty.bin": {
       "size": 5898240,
-      "sha256": "8b6e145085614a1b4ba48e8ef765955bc73582e3cac9d70e150d4f34fe9b7d95",
-      "md5": "c96beb46c4e9863e46a686d01cb37b14"
+      "sha256": "c9772628550cb5b031589dbb414365d65989c59e8615d28db1b54993d323976b",
+      "md5": "380e83ea3ab2d25722945cfe6f703dba"
     }
   },
-  "size": 4563216,
-  "sha256": "6859b9023fb39ceff7d432bdfb2e6e9bedb161a59b3ae223623808c195694693",
-  "md5": "aff971eba16bda7e4230aeb551932ef0",
+  "size": 4567632,
+  "sha256": "8e0ef18a614cf06905859fd86dc16b411736fc8ec783ba14babd274203b055ca",
+  "md5": "803c42541d755bb373a0800522d47b31",
   "clean_image": {
-    "sha256": "f796adac2c386c1c63e86f34d4e0392139bfe3ee5a94ce598c0182f1cd975d65",
-    "md5": "fe5bbdf45fd3e37f53f1b9277b5b750d"
+    "sha256": "6e02c541e9a8dc4529bbe0ff4e81514163b2718770e796eea2f46e50e0c9f77e",
+    "md5": "d136ac0037330ae64f5b62227e4e447d"
   },
-  "notes_en": "Added Shadow and Journal Home themes plus Asymmetric Collage lock.\nNew defaults: Shadow Window, Large Covers shelf, Asymmetric Collage.\nRedesigned Files with 4 quick shortcuts and larger system text.\nFaster, sharper book covers and restored dpMetal White text style.\nBetter battery life with frontlight on and smoother text alignment.",
-  "flash_page": "https://dephia31.github.io/dpReader31/",
-  "previous_version": "2.0.0-vn",
-  "published_at": "2026-12-11T05:41:28Z"
+  "notes_en": "Fixes slow ~1W charging and automatically restores normal charging current when plugged in.\nAdds a finished-books counter to both Shadow Window and Afternoon Sun themes.\nAdds a bold-italic quote block and deeper cover shadow to Shadow Afternoon Sun.\nAdds a status bar signature toggle in Personalization settings.",
+  "previous_version": "2.0.1-vn"
 }

@@ -1,3 +1,14 @@
+## dpReader 2.0.2 · Metalio 4.7 (ESP32-S31) · Standard & Plus
+
+- **Khắc phục sạc chậm ~1W & ổn định dòng sạc**: Sửa thứ tự ghi cặp thanh ghi dòng sạc để đạt mức sạc chuẩn ổn định, tự khôi phục giới hạn dòng sạc khi cắm cáp nếu bị trôi và bổ sung thông tin bộ sạc vào tệp nhật ký lỗi.
+- **Nâng cấp giao diện `Shadow` (`Khung cửa sổ` & `Nắng chiều`)**: Hiển thị thêm dòng **`Đã đọc X cuốn sách`** (tính cho sách đã đọc `≥ 99%`) trên cả hai phong cách `Shadow`; cân đối lại khoảng trống và đẩy cụm **Đọc gần đây** xuống gọn gàng ở **Khung cửa sổ**; bổ sung khối trích dẫn in đậm nghiêng mặc định theo **Chữ ký thanh trạng thái** và tăng đậm bóng đổ bìa sách ở **Nắng chiều**.
+- **Công tắc bật/tắt chữ ký thanh trạng thái**: Thêm tùy chọn **Hiện chữ ký thanh trạng thái** trong *Cài đặt → Cá nhân hóa*, đồng bộ ẩn/hiện chữ ký trên thanh trạng thái, khối trích dẫn ở **Shadow — Nắng chiều** và **Nhật Ký**.
+- **Stable full-speed charging (fixes ~1W slow-charge)**: Fixes charger register-pair write ordering to keep full charging current, automatically restores drifted charging limits while plugged in, and adds charger diagnostics to exported device logs.
+- **Refined `Shadow` Home themes (`Window` & `Afternoon Sun`)**: Adds a **`X books finished`** counter (`≥ 99%` read) to both `Shadow` styles; rebalances spacing and lowers the **Recently Read** shelf cleanly on **Window**; adds a bold-italic quote block linked to the status bar signature and a deeper hero cover shadow on **Afternoon Sun**.
+- **Status bar signature toggle**: Adds **Show status bar signature** in *Settings → Personalization*, controlling the status bar, **Shadow — Afternoon Sun** quote block, and **Journal** fallback signature.
+
+Firmware source commit `2b89ee587e51fcaf65bf930fa8e4a393d6b54423`.
+
 ## dpReader 2.0.1 · Metalio 4.7 (ESP32-S31) · Standard & Plus
 
 - **Hai giao diện Trang chủ mới (`Shadow` & `Nhật Ký`) và bộ mặc định mới**: Bổ sung giao diện **Shadow** (gồm 2 phong cách **Khung cửa sổ** và **Nắng chiều** tùy chọn trong *Cá nhân hóa*) và giao diện **Nhật Ký** (tiện ích nhanh, tủ sách và kệ sách đọc gần đây). Cài mới hoặc khôi phục cài đặt gốc trên bản Đầy đủ/Plus sẽ dùng mặc định **Shadow — Khung cửa sổ**, Tủ sách **Ảnh Bìa Lớn** và Màn hình khóa **Ghép bìa — Đặt Lệch** (người dùng vẫn tự do đổi lại trong Cài đặt).

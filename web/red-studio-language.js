@@ -53,7 +53,8 @@
   "Ảnh 16 MB dành cho máy đang dùng 1.4.1 trở xuống, firmware khác hoặc cần cứu máy. Xóa dữ liệu trong máy, giữ thẻ SD.": "16 MB image for 1.4.1 or earlier, other firmware or recovery. Erases internal data and preserves the SD card.",
   "Dành cho máy đã dùng dpReader 1.4.2 trở lên với NVS 256 KiB. Giữ cài đặt và dữ liệu.": "For dpReader 1.4.2 and later with 256 KiB NVS. Keeps settings and data.",
   "Phiên bản để nạp:": "Version to install:",
-  "2.0.1-vn — mới nhất": "2.0.1-vn — latest",
+  "2.0.2-vn — mới nhất": "2.0.2-vn — latest",
+  "2.0.1-vn — bản chính thức trước": "2.0.1-vn — previous release",
   "2.0.0-vn — bản chính thức trước": "2.0.0-vn — previous release",
   "1.9.9-vn — bản chính thức trước": "1.9.9-vn — previous release",
   "1.9.8-vn — bản chính thức trước": "1.9.8-vn — previous release",
@@ -115,6 +116,9 @@
   "Dự án": "Project",
   "· Firmware Metalio 4.7 Plus (ESP32-S31) · Mã nguồn mở Apache-2.0": "· Firmware for Metalio 4.7 Plus (ESP32-S31) · Apache-2.0",
   "Giao diện Home": "Home layouts",
+  "Shadow · Khung cửa sổ": "Shadow · Window",
+  "Shadow · Nắng chiều": "Shadow · Afternoon Sun",
+  "Nhật Ký": "Journal",
   "Đầy đủ": "Full",
   "💬 Góp ý & Báo lỗi Firmware": "💬 Firmware Feedback & Bug Report",
   "Vui lòng nhập email để nhóm phát triển (dev) có thể phản hồi, trao đổi thêm hoặc gửi bản sửa lỗi. Nếu có thể, vui lòng đính kèm thêm log máy từ thẻ nhớ (": "Please enter your email so the developer can reply, follow up, or send fix updates. If possible, please also attach your device log from the microSD card (",
@@ -162,7 +166,7 @@
   const fbVer = document.getElementById("fb-version");
   const fbEmail = document.getElementById("fb-email");
   const fbMsg = document.getElementById("fb-message");
-  if (fbVer) fbVer.placeholder = "e.g. 2.0.1-plus-vn";
+  if (fbVer) fbVer.placeholder = "e.g. 2.0.2-plus-vn";
   if (fbEmail) fbEmail.placeholder = "name@example.com";
   if (fbMsg) fbMsg.placeholder = "Describe the issue or share your suggestion…";
 })();
