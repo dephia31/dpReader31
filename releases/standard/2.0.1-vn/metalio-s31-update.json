@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "edition": "standard",
+  "version": "2.0.1-vn",
+  "project": "Kiikoread_Metalio_S31",
+  "board": "Metalio-EINK4-Plus-S31",
+  "layout": "metalio-s31-dual-5m-v1",
+  "minimum_base_version": "1.4.2",
+  "usb_only": false,
+  "url": "https://dephia31.github.io/dpReader31/releases/standard/dpReader_metalio47_firmware.bin",
+  "notes": "Thêm giao diện Shadow, Nhật Ký và màn khóa Đặt Lệch.\nMặc định mới: Shadow Cửa sổ, Tủ sách Bìa lớn, khóa Đặt Lệch.\nLàm mới trang Tập tin với 4 lối tắt và cỡ chữ to hơn.\nTải bìa sách nhanh, sắc nét hơn và khôi phục dpMetal White.\nTiết kiệm pin khi bật đèn nền và căn chữ đều đẹp hơn.",
+  "usb_parts": {
+    "bootloader.bin": {
+      "size": 18688,
+      "sha256": "6f33c79e55b7fd1ca1f1b8d99337c4fb41635a2da8836c5a6736a47bf824fe52",
+      "md5": "db7a67bfe9e9b0d64183a80ef930fbcd"
+    },
+    "partitions.bin": {
+      "size": 3072,
+      "sha256": "5fb13c31d7bb5501fe7fbe00b34b12adfe1b304be8b3ce87f277efb613281ade",
+      "md5": "94ea2f661d23db44c71445b089ce5279"
+    },
+    "storage-empty.bin": {
+      "size": 5898240,
+      "sha256": "8b6e145085614a1b4ba48e8ef765955bc73582e3cac9d70e150d4f34fe9b7d95",
+      "md5": "c96beb46c4e9863e46a686d01cb37b14"
+    }
+  },
+  "size": 4563216,
+  "sha256": "6859b9023fb39ceff7d432bdfb2e6e9bedb161a59b3ae223623808c195694693",
+  "md5": "aff971eba16bda7e4230aeb551932ef0",
+  "clean_image": {
+    "sha256": "f796adac2c386c1c63e86f34d4e0392139bfe3ee5a94ce598c0182f1cd975d65",
+    "md5": "fe5bbdf45fd3e37f53f1b9277b5b750d"
+  },
+  "notes_en": "Added Shadow and Journal Home themes plus Asymmetric Collage lock.\nNew defaults: Shadow Window, Large Covers shelf, Asymmetric Collage.\nRedesigned Files with 4 quick shortcuts and larger system text.\nFaster, sharper book covers and restored dpMetal White text style.\nBetter battery life with frontlight on and smoother text alignment.",
+  "flash_page": "https://dephia31.github.io/dpReader31/",
+  "previous_version": "2.0.0-vn",
+  "published_at": "2026-12-11T05:41:28Z"
+}

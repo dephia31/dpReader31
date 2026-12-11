@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://dpreader.pages.dev/?lang=en"><img src="https://img.shields.io/badge/Web%20Flash-Install%20from%20your%20browser-D52843?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Open Web Flash to install dpReader"></a>
-  <a href="https://github.com/dephia31/dpReader31/releases/tag/v2.0.1-vn"><img src="https://img.shields.io/badge/dpReader-2.0.1-222?style=for-the-badge&amp;logo=github" alt="dpReader 2.0.1"></a>
+  <a href="https://github.com/dephia31/dpReader31/releases/tag/v2.0.2-vn"><img src="https://img.shields.io/badge/dpReader-2.0.2-222?style=for-the-badge&amp;logo=github" alt="dpReader 2.0.2"></a>
 </p>
 
 **Install or update dpReader directly in Chrome or Edge.** Connect your Metalio with a USB-C data cable and open Web Flash. No desktop installer is required.
@@ -13,7 +13,7 @@
 | :---: | :---: | :---: | :---: |
 | Full Home | I Love Book | New Home | Library |
 
-## dpReader 2.0.1
+## dpReader 2.0.2
 
 Firmware for reading EPUB and TXT on the **Metalio E-Ink 4 Plus** (`metalio4.7`, 4.7 inches, ESP32-S31, 16 MB flash).
 
@@ -21,7 +21,13 @@ Firmware for reading EPUB and TXT on the **Metalio E-Ink 4 Plus** (`metalio4.7`,
   <img src="docs/screenshots/showcase/hero.jpg" width="460" alt="dpReader on Metalio E-Ink 4 Plus">
 </p>
 
-[Web Flash in English](https://dpreader.pages.dev/?lang=en) · [Download firmware 2.0.1](https://github.com/dephia31/dpReader31/releases/tag/v2.0.1-vn)
+[Web Flash in English](https://dpreader.pages.dev/?lang=en) · [Download firmware 2.0.2](https://github.com/dephia31/dpReader31/releases/tag/v2.0.2-vn)
+
+### What's new in 2.0.2
+
+- **Stable full-speed charging (fixes ~1W slow-charge)**: Fixes charger register-pair write ordering to keep full charging current, automatically restores drifted charging limits while plugged in, and adds charger diagnostics to exported device logs.
+- **Refined `Shadow` Home themes (`Window` & `Afternoon Sun`)**: Adds a **`X books finished`** counter (`≥ 99%` read) to both `Shadow` styles; rebalances spacing and lowers the **Recently Read** shelf cleanly on **Window**; adds a bold-italic quote block linked to the status bar signature and a deeper hero cover shadow on **Afternoon Sun**.
+- **Status bar signature toggle**: Adds **Show status bar signature** in *Settings → Personalization*, controlling the status bar, **Shadow — Afternoon Sun** quote block, and **Journal** fallback signature.
 
 ### What's new in 2.0.1
 
