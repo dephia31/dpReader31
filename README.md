@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://dpreader.pages.dev/"><img src="https://img.shields.io/badge/Web%20Flash-C%C3%A0i%20ngay%20tr%C3%AAn%20tr%C3%ACnh%20duy%E1%BB%87t-D52843?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Mở Web Flash để cài dpReader"></a>
-  <a href="https://github.com/dephia31/dpReader31/releases/tag/v2.0.0-vn"><img src="https://img.shields.io/badge/dpReader-2.0.0-222?style=for-the-badge&amp;logo=github" alt="dpReader 2.0.0"></a>
+  <a href="https://github.com/dephia31/dpReader31/releases/tag/v2.0.1-vn"><img src="https://img.shields.io/badge/dpReader-2.0.1-222?style=for-the-badge&amp;logo=github" alt="dpReader 2.0.1"></a>
 </p>
 
 **Cài hoặc cập nhật dpReader ngay trên Chrome hoặc Edge.** Kết nối Metalio bằng cáp USB-C có truyền dữ liệu rồi mở Web Flash. Bạn có thể nạp trực tiếp từ trình duyệt.
@@ -13,7 +13,7 @@
 | :---: | :---: | :---: | :---: |
 | Đầy đủ | I Love Book | New Home | Tủ sách |
 
-## dpReader 2.0.0
+## dpReader 2.0.1
 
 Firmware đọc EPUB và TXT dành cho **Metalio E-Ink 4 Plus 4,7 inch** (`metalio4.7`, ESP32-S31, flash 16 MB).
 
@@ -21,14 +21,14 @@ Firmware đọc EPUB và TXT dành cho **Metalio E-Ink 4 Plus 4,7 inch** (`metal
   <img src="docs/screenshots/showcase/hero.jpg" width="460" alt="dpReader trên Metalio E-Ink 4 Plus">
 </p>
 
-[Web Flash](https://dpreader.pages.dev/) · [Tải firmware 2.0.0](https://github.com/dephia31/dpReader31/releases/tag/v2.0.0-vn)
+[Web Flash](https://dpreader.pages.dev/) · [Tải firmware 2.0.1](https://github.com/dephia31/dpReader31/releases/tag/v2.0.1-vn)
 
-### Điểm mới trên 2.0.0
+### Điểm mới trên 2.0.1
 
-- **Nâng cấp nét chữ `dpMetal Dark` đen sâu bền tương phản & làm rõ menu lật trang**: Nâng cấp thuật toán hiển thị **`dpMetal Dark`** giúp nét chữ đậm đặc, đen sâu và giữ độ tương phản tốt ngay cả khi bật đèn nền sáng cao; đổi nhãn mục **"Hiệu ứng lật trang"** thành **"Lật Trang & Làm Mới"** kèm mô tả tốc độ lật trực quan, dễ hiểu hơn.
-- **Lật trang mượt sau khi qua chương, sửa vuốt về Trang chủ & tinh chỉnh cỡ tiêu đề chương**: Cắt bỏ độ khựng khi lật trang đầu tiên ngay sau khi vừa chuyển chương bằng cách dời thao tác lưu tiến độ sang lúc dừng đọc hoặc thoát sách; sửa lỗi vuốt từ cạnh dưới lên để về Trang chủ đôi khi bị nhận nhầm thành lật trang; tự động giảm cỡ chữ số chương và tiêu đề chương hài hòa hơn khi cỡ chữ đọc lớn (`≥ 50 px`).
-- **Đo phần trăm pin ổn định khi cắm sạc & thức dậy**: Khắc phục tình trạng phần trăm pin bị nhảy tăng/giảm bất thường khi cắm hoặc rút cáp USB, hoặc ngay sau khi đánh thức máy từ chế độ ngủ.
-- **Thanh vuốt đáy kiểu iOS ở Kho ứng dụng & nâng cấp `Readest Sync`**: Bổ sung thanh ngang chỉ dẫn ở cạnh dưới màn hình cho **Kho ứng dụng (`dpStore`)** và toàn bộ **Mini App** (vuốt từ dưới lên để quay về nhanh), căn giữa gọn nút **Làm mới** trên Kho ứng dụng; nâng cấp **`Readest Sync` (`v1.0.7`)** với thanh điều hướng 4 nút (`Đầu / Trước / Sau / Cuối`), bộ lọc đa tiêu chí, nhãn sách đã hoàn thành và hiển thị đúng phần trăm tiến độ trực tiếp từ đám mây Readest.
+- **Hai giao diện Trang chủ mới (`Shadow` & `Nhật Ký`) và bộ mặc định mới**: Bổ sung giao diện **Shadow** (gồm 2 phong cách **Khung cửa sổ** và **Nắng chiều** tùy chọn trong *Cá nhân hóa*) và giao diện **Nhật Ký** (tiện ích nhanh, tủ sách và kệ sách đọc gần đây). Cài mới hoặc khôi phục cài đặt gốc trên bản Đầy đủ/Plus sẽ dùng mặc định **Shadow — Khung cửa sổ**, Tủ sách **Ảnh Bìa Lớn** và Màn hình khóa **Ghép bìa — Đặt Lệch** (người dùng vẫn tự do đổi lại trong Cài đặt).
+- **Màn hình khóa mới `Ghép bìa — Đặt Lệch` & tăng tốc tải ảnh bìa**: Thêm kiểu màn hình khóa **Đặt Lệch** (ghép bìa lộn xộn hỗ trợ ngẫu nhiên ảnh bìa, đặt cuốn đang đọc nổi bật phía trên, dải đen đáy hiển thị tên người dùng, `%` pin lúc khóa, số sách, tên sách, thanh tiến độ và tùy chọn ẩn/hiện chữ ký). Tăng tốc đáng kể tốc độ tải ảnh bìa ở Tủ sách lẫn màn hình khóa mà không làm hao thêm pin, đồng thời khắc phục lỗi vỡ hạt/đảo màu ảnh bìa.
+- **Thiết kế mới trang Tập tin & nâng cỡ chữ toàn hệ thống**: Làm mới trang **Tập tin** cho mọi giao diện — chạm trực tiếp ô thẻ nhớ để duyệt tập tin, thêm 4 lối tắt nhanh (**Sách**, **Ảnh**, **Font**, **Lockscreen**), nút **Tiện Ích** và khu truyền tệp rõ ràng; đổi nút Tập tin trên thanh dock mặc định thành **Kho tiện ích**; nâng cỡ chữ dễ đọc trên trang Tập tin, Cài đặt và các giao diện Trang chủ.
+- **Tối ưu hiển thị chữ đọc sách & tiết kiệm pin khi bật đèn nền**: Khôi phục nét chữ **dpMetal White** ở vị trí đầu danh sách (mặc định vẫn là **dpMetal Bold**); tự cân bằng cỡ chữ hiển thị giữa các phông chữ khác nhau để giãn dòng hài hòa hơn; cải thiện căn đều hai bên giảm khoảng trống thưa giữa các từ; bật **Ngủ nhẹ tự động** khi đọc có đèn nền (không nhấp nháy đèn) giúp kéo dài thời lượng pin ban đêm.
 
 ### 1. Khung viền trang sách nghệ thuật (8 kiểu) & Tùy chỉnh lề tới khung
 
