@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "edition": "plus",
+  "version": "2.0.0-plus-vn",
+  "project": "Kiikoread_Metalio_S31",
+  "board": "Metalio-EINK4-Plus-S31",
+  "layout": "metalio-s31-dual-5m-v1",
+  "minimum_base_version": "1.4.2",
+  "usb_only": false,
+  "url": "https://dephia31.github.io/dpReader31/releases/plus/dpReader_metalio47_firmware.bin",
+  "notes": "Nâng cấp dpMetal Dark đen sâu bền tương phản khi bật đèn và đổi tên Lật Trang & Làm Mới.\nHết khựng sau khi qua chương, sửa vuốt về Trang chủ và tinh chỉnh cỡ tiêu đề chương.\nHết nhảy phần trăm pin khi cắm sạc hoặc ngủ dậy.\nThêm thanh vuốt đáy kiểu iOS ở Kho ứng dụng và nâng cấp Readest Sync.",
+  "usb_parts": {
+    "bootloader.bin": {
+      "size": 18688,
+      "sha256": "afb9818170be8bfd923b346e2e127419fca33084a613c96451ac9be22c187fcd",
+      "md5": "7c5c08bbda2393f16c5d8635bc60435a"
+    },
+    "partitions.bin": {
+      "size": 3072,
+      "sha256": "5fb13c31d7bb5501fe7fbe00b34b12adfe1b304be8b3ce87f277efb613281ade",
+      "md5": "94ea2f661d23db44c71445b089ce5279"
+    },
+    "storage-empty.bin": {
+      "size": 5898240,
+      "sha256": "199687e6f439d1555057b68be27815911b2fc079fb7c970b62c6fc7f7008b346",
+      "md5": "72147d1cb61490137b8c211e9e1d1218"
+    }
+  },
+  "size": 4705312,
+  "sha256": "52add39ae1cf848b1981ee7fded868578ba3c008330ae7a9e927ae27fe3973a0",
+  "md5": "78b0f094bdef80b73fcc70afb021d5b1",
+  "clean_image": {
+    "sha256": "cc10e6d9a74a400f3b5b3fac4236fb2b888573da10c00a89a23f6c732570d97c",
+    "md5": "5643204e86e1eab5add8251dec8d683f"
+  },
+  "notes_en": "Upgrades dpMetal Dark for deeper black contrast with frontlight and renames Page Turn & Refresh.\nEliminates post-chapter turn stutter, fixes swipe-up Home gesture, and refines chapter heading sizes.\nFixes battery percentage jumps when plugging in USB or waking from sleep.\nAdds iOS-style swipe-up exit bar to dpStore/mini-apps and upgrades Readest Sync.",
+  "flash_page": "https://dephia31.github.io/dpReader31/",
+  "previous_version": "1.9.9-plus-vn",
+  "published_at": "2026-12-10T08:59:03Z"
+}

@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "edition": "plus",
-  "version": "2.0.0-plus-vn",
+  "version": "2.0.1-plus-vn",
   "project": "Kiikoread_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "layout": "metalio-s31-dual-5m-v1",
   "minimum_base_version": "1.4.2",
   "usb_only": false,
   "url": "https://dephia31.github.io/dpReader31/releases/plus/dpReader_metalio47_firmware.bin",
-  "notes": "Nâng cấp dpMetal Dark đen sâu bền tương phản khi bật đèn và đổi tên Lật Trang & Làm Mới.\nHết khựng sau khi qua chương, sửa vuốt về Trang chủ và tinh chỉnh cỡ tiêu đề chương.\nHết nhảy phần trăm pin khi cắm sạc hoặc ngủ dậy.\nThêm thanh vuốt đáy kiểu iOS ở Kho ứng dụng và nâng cấp Readest Sync.",
+  "notes": "Thêm giao diện Shadow, Nhật Ký và màn khóa Đặt Lệch.\nMặc định mới: Shadow Cửa sổ, Tủ sách Bìa lớn, khóa Đặt Lệch.\nLàm mới trang Tập tin với 4 lối tắt và cỡ chữ to hơn.\nTải bìa sách nhanh, sắc nét hơn và khôi phục dpMetal White.\nTiết kiệm pin khi bật đèn nền và căn chữ đều đẹp hơn.",
   "usb_parts": {
     "bootloader.bin": {
       "size": 18688,
-      "sha256": "afb9818170be8bfd923b346e2e127419fca33084a613c96451ac9be22c187fcd",
-      "md5": "7c5c08bbda2393f16c5d8635bc60435a"
+      "sha256": "52b0d39b6cacb662ece7e5dcce61aad0977979896315d127d909c2ab390b189e",
+      "md5": "942dfe063218edc8c9f8644a9db9dd60"
     },
     "partitions.bin": {
       "size": 3072,
@@ -22,19 +22,19 @@
     },
     "storage-empty.bin": {
       "size": 5898240,
-      "sha256": "199687e6f439d1555057b68be27815911b2fc079fb7c970b62c6fc7f7008b346",
-      "md5": "72147d1cb61490137b8c211e9e1d1218"
+      "sha256": "deacf10863786c0ac7d4dd10e8c139d5eaf5a4610c9238cb59e6274c0f89557c",
+      "md5": "e79001314bf004250e3b156a0da62b7f"
     }
   },
-  "size": 4705312,
-  "sha256": "52add39ae1cf848b1981ee7fded868578ba3c008330ae7a9e927ae27fe3973a0",
-  "md5": "78b0f094bdef80b73fcc70afb021d5b1",
+  "size": 4741328,
+  "sha256": "a572c2a33ba40320ccc37c0f6da4f93353cb29a1f7294853ff487a4bc031ffad",
+  "md5": "396af943db70e0d4ea1db3de8b44c661",
   "clean_image": {
-    "sha256": "cc10e6d9a74a400f3b5b3fac4236fb2b888573da10c00a89a23f6c732570d97c",
-    "md5": "5643204e86e1eab5add8251dec8d683f"
+    "sha256": "a8fdd00a7a9d468ac0c580cd5046e7e3a33a489e6273a0eb3e3e8d4ab156a19d",
+    "md5": "8318ed26d1660609130ef8b4559943df"
   },
-  "notes_en": "Upgrades dpMetal Dark for deeper black contrast with frontlight and renames Page Turn & Refresh.\nEliminates post-chapter turn stutter, fixes swipe-up Home gesture, and refines chapter heading sizes.\nFixes battery percentage jumps when plugging in USB or waking from sleep.\nAdds iOS-style swipe-up exit bar to dpStore/mini-apps and upgrades Readest Sync.",
+  "notes_en": "Added Shadow and Journal Home themes plus Asymmetric Collage lock.\nNew defaults: Shadow Window, Large Covers shelf, Asymmetric Collage.\nRedesigned Files with 4 quick shortcuts and larger system text.\nFaster, sharper book covers and restored dpMetal White text style.\nBetter battery life with frontlight on and smoother text alignment.",
   "flash_page": "https://dephia31.github.io/dpReader31/",
-  "previous_version": "1.9.9-plus-vn",
-  "published_at": "2026-12-10T08:59:03Z"
+  "previous_version": "2.0.0-plus-vn",
+  "published_at": "2026-12-11T05:41:28Z"
 }
