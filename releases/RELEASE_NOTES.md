@@ -1,3 +1,16 @@
+## dpReader 2.0.5 · Metalio 4.7 (ESP32-S31) · Standard & Plus
+
+- **Nét chữ mặc định mới `dpMetal spBold` & `dpMetal DarkS`**: Đặt **`dpMetal spBold`** làm kiểu nét chữ mặc định ban đầu (nét đậm sắc, chuyển trang êm mắt và vẫn giữ tốc độ lật nhanh); thay thế `dpMetal Dark` bằng **`dpMetal DarkS`** giúp chữ đen sâu sắc nét, nền sạch dịu mắt và lật trang mượt hơn; sửa lỗi chọn `dpMetal White` bị quay về mặc định sau khi khởi động lại.
+- **Nâng cấp hiệu ứng lật trang `Sóng Nhanh` và `Sóng Trắng Vỗ Bờ`**: Làm mịn làn sóng chuyển trang tự nhiên hơn và cân chỉnh độ sắc nét viền chữ khi lật trang.
+- **Sửa lỗi làm mới toàn trang và chữ in đậm trên `Shadow`**: Khắc phục tình trạng tự động làm mới mỗi 8 trang khi bật đèn nền cao dù đã chọn chu kỳ khác (như 20 trang, 30 trang hoặc Tắt); sửa lỗi nhòe chữ đen in đậm trên giao diện Trang chủ **Shadow** và tối ưu bộ nhớ khi vẽ.
+- **Ổn định Tủ sách & Kho ứng dụng**: Ngăn hiện tượng đứng/chậm Tủ sách khi tải ảnh bìa nhanh liên tiếp và mở rộng bộ đệm tiêu đề mạng cho **Kho ứng dụng (`dpStore`)**.
+- **New default `dpMetal spBold` & `dpMetal DarkS`**: Sets **`dpMetal spBold`** as the new default text style (crisp bold ink with gentle transitions and fast turns); replaces `dpMetal Dark` with **`dpMetal DarkS`** for deep crisp black ink on a clean background; fixes `dpMetal White` reverting after reboot.
+- **Upgraded `Fast Wave` & `White Wave` page turns**: Delivers smoother, more natural wave motion across the page with sharper glyph edges during turns.
+- **Fixes 8-page forced refresh & `Shadow` bold text blur**: Respects the chosen full-refresh interval (e.g., 20, 30, or Off) at high frontlight levels; fixes blurry bold black text on the **Shadow** Home theme and moves its temporary buffer to PSRAM.
+- **Bookshelf & `dpStore` stability**: Prevents Bookshelf stalls during rapid cover loading and increases HTTP header buffer capacity in **App Store (`dpStore`)**.
+
+Firmware source commit `eddab84f601a9b83b26d6909153173764bc3c616`.
+
 ## dpReader 2.0.4 · Metalio 4.7 (ESP32-S31) · Standard & Plus
 
 - **Tối ưu tốc độ chuyển trang & tải ảnh bìa trên Tủ sách**: Tăng tốc rõ rệt thao tác lật trang và tải ảnh bìa trong **Tủ sách** nhờ tận dụng cache ảnh bìa 96 bìa trên RAM, luồng làm mới nhanh vi sai (giữ cố định thanh điều hướng đáy), hoãn ghi bộ đệm khi lật nhiều trang liên tiếp và nạp lại đầy đủ ảnh bìa khi từ sách quay về Tủ sách — vẫn giữ nguyên độ sắc nét ảnh bìa và không chạy ngầm gây hao pin.

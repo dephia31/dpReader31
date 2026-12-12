@@ -1,14 +1,14 @@
 {
   "schema": 1,
   "edition": "standard",
-  "version": "2.0.4-vn",
+  "version": "2.0.5-vn",
   "project": "Kiikoread_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "layout": "metalio-s31-dual-5m-v1",
   "minimum_base_version": "1.4.2",
   "usb_only": false,
   "url": "https://dephia31.github.io/dpReader31/releases/standard/dpReader_metalio47_firmware.bin",
-  "notes": "Tối ưu tốc độ chuyển trang và tải ảnh bìa trên Tủ sách nhanh, mượt hơn mà vẫn giữ trọn độ nét.\nLoại bỏ độ khựng khi lật nhiều trang liên tiếp và không gây hao pin nền.\nHỗ trợ 3 mức Công suất đèn trong Cài đặt Đèn nền giúp tăng độ sáng tối đa khi đọc ban ngày.",
+  "notes": "Đặt dpMetal spBold làm kiểu chữ mặc định và thay dpMetal Dark bằng dpMetal DarkS sắc nét.\nNâng cấp hiệu ứng lật trang Sóng Nhanh và Sóng Trắng Vỗ Bờ mượt hơn.\nSửa lỗi tự làm mới mỗi 8 trang khi bật đèn cao, sửa nhòe chữ đậm Shadow và ổn định Tủ sách.",
   "usb_parts": {
     "bootloader.bin": {
       "size": 18688,
@@ -22,17 +22,17 @@
     },
     "storage-empty.bin": {
       "size": 5898240,
-      "sha256": "d7b99d2952a2bf391e1c30ff21a82d45da46491b1d4599286f8975aa6816efa3",
-      "md5": "89c1eb8f6879a0fa92606196fe620eed"
+      "sha256": "ec566b9b13531731cfc6a70d5074ad6b585461351980c2074990c7619ff57459",
+      "md5": "0be3113b9a4d465bca44d2793ffeaffc"
     }
   },
-  "size": 4573056,
-  "sha256": "2985b0630ade6c3b1d5207515b0a0925acfce7f3230460e682d3a9ebef47b6dc",
-  "md5": "a01bdb6254a1c3d67cd15dcca908d4eb",
+  "size": 4575920,
+  "sha256": "73d776e95044e5c7c0993a14b7536046939139eb07dd192eb0282b68a684c9aa",
+  "md5": "2dce64101af6d4462c4bb462beef6232",
+  "notes_en": "Sets dpMetal spBold as default and replaces dpMetal Dark with crisp dpMetal DarkS.\nUpgrades Fast Wave and White Wave page turns for smoother, sharper transitions.\nFixes forced 8-page refresh, Shadow bold text blur, and Bookshelf/dpStore stability.",
+  "previous_version": "2.0.4-vn",
   "clean_image": {
-    "sha256": "7fac415142300c58cefa395770b31a8adb9604ca83d279eee4b2b684ce4bb9a3",
-    "md5": "174af794b5898dd39a6681c84304a17b"
-  },
-  "notes_en": "Optimizes Bookshelf page turns and cover loading for noticeably faster, smoother browsing with full sharpness.\nEliminates stutter during rapid paging with zero extra background battery drain.\nIncludes 3-level Frontlight Power in Display settings for brighter daytime reading.",
-  "previous_version": "2.0.3-vn"
+    "sha256": "9fb15b95c1714e5758132dff6f1a97b52e18ad79b41b13c3b2ae492088e9a2a9",
+    "md5": "b2932812832e44ad83231f5341a75fc2"
+  }
 }

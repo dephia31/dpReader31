@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "updated_at": "2026-12-10",
+  "apps": [
+    {
+      "id": "com.dpreader.lunar",
+      "name": "Lịch Âm Việt Nam",
+      "name_en": "Vietnamese Lunar Calendar",
+      "version": "1.0.6",
+      "summary": "Âm lịch, Can Chi, Tiết khí & Giờ Hoàng Đạo offline",
+      "summary_en": "Offline Vietnamese Lunar Calendar, Can Chi & Auspicious Hours",
+      "category": "Tiện ích",
+      "icon": "lunar",
+      "permissions": [
+        "time"
+      ],
+      "size": 26824,
+      "sha256": "6d559973485b5e5a7668ab06aab935bce7851c503d567215319555baa23d9b45",
+      "url": "https://dpreader.pages.dev/store/packages/com.dpreader.lunar.dpa"
+    },
+    {
+      "id": "com.dpreader.readest",
+      "name": "Readest Sync",
+      "name_en": "Readest Sync",
+      "version": "1.0.7",
+      "summary": "Đăng nhập QR Readest, lọc & sắp xếp tủ sách, xem tiến độ & đồng bộ",
+      "summary_en": "QR sign-in to Readest Cloud, filter/sort books, progress & sync",
+      "category": "Đồng bộ",
+      "icon": "readest",
+      "permissions": [
+        "network",
+        "books"
+      ],
+      "size": 53869,
+      "sha256": "edc28df50bd2d12a9701a79fe9cc3f54d9ff0032c9176fe3b98314ffdd94a501",
+      "url": "https://dpreader.pages.dev/store/packages/com.dpreader.readest.dpa"
+    }
+  ]
+}
