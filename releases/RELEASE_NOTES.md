@@ -1,3 +1,14 @@
+## dpReader 2.0.6 · Metalio 4.7 (ESP32-S31) · Standard & Plus
+
+- **Tối ưu hóa giao diện hệ thống**: Làm mượt và đen sâu nét chữ trên toàn bộ giao diện Cài đặt, Tập tin, Tủ sách và các trang con (16 mức xám sắc nét thay vì răng cưa); đồng bộ lại cỡ chữ tiêu đề `"Cài đặt"` và tinh chỉnh nhẹ cỡ chữ các dòng tiêu đề cho cân đối, dễ đọc hơn.
+- **Phản hồi nhanh hơn trong menu đọc sách**: Tăng tốc độ đáp ứng khi chạm các mục cài đặt và công cụ ngay trong lúc đọc sách.
+- **Kiểu màn hình khóa mới `Nguyên bản tràn viền`**: Hiển thị trọn vẹn ảnh bìa sách đang đọc ở 16 mức xám nguyên bản (không chữ, không khung phủ) trong mục *Bìa sách đang đọc*, rút ngắn thời gian vào màn hình khóa và tự động dựng bìa thay thế cho sách TXT/EPUB không có bìa.
+- **System UI optimization**: Delivers smoother, crisper, and deeper black 16-level grayscale system typography across Settings, Files, Bookshelf, and sub-pages; aligns the root Settings header size and refines bold heading sizes for cleaner readability.
+- **Snappier reader menu tap response**: Speeds up touch responsiveness across all in-reader bottom menu sheets.
+- **New `Pure Full Cover` lock screen style**: Displays the current book cover full-screen in native 16-level grayscale (no text or overlay card) with faster lock-screen entry and automatic cover fallback for TXT/coverless books.
+
+Firmware source commit `38ef0cce9400f0c868137de00ca5b17fbd780228`.
+
 ## dpReader 2.0.5 · Metalio 4.7 (ESP32-S31) · Standard & Plus
 
 - **Nét chữ mặc định mới `dpMetal spBold` & `dpMetal DarkS`**: Đặt **`dpMetal spBold`** làm kiểu nét chữ mặc định ban đầu (nét đậm sắc, chuyển trang êm mắt và vẫn giữ tốc độ lật nhanh); thay thế `dpMetal Dark` bằng **`dpMetal DarkS`** giúp chữ đen sâu sắc nét, nền sạch dịu mắt và lật trang mượt hơn; sửa lỗi chọn `dpMetal White` bị quay về mặc định sau khi khởi động lại.
