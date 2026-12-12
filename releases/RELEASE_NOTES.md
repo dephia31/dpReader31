@@ -1,3 +1,12 @@
+## dpReader 2.0.4 · Metalio 4.7 (ESP32-S31) · Standard & Plus
+
+- **Tối ưu tốc độ chuyển trang & tải ảnh bìa trên Tủ sách**: Tăng tốc rõ rệt thao tác lật trang và tải ảnh bìa trong **Tủ sách** nhờ tận dụng cache ảnh bìa 96 bìa trên RAM, luồng làm mới nhanh vi sai (giữ cố định thanh điều hướng đáy), hoãn ghi bộ đệm khi lật nhiều trang liên tiếp và nạp lại đầy đủ ảnh bìa khi từ sách quay về Tủ sách — vẫn giữ nguyên độ sắc nét ảnh bìa và không chạy ngầm gây hao pin.
+- **Công suất đèn nền 3 mức**: Hỗ trợ tùy chọn **Công suất đèn** (nổi bật trong *Cài đặt → Hiển thị → Đèn nền & Rung*) với 3 mức **Mức 0 (Mặc định)**, **Mức 1 (Sáng hơn)** và **Mức 2 (Sáng mạnh)** giúp tăng độ sáng tối đa khi đọc ban ngày mà vẫn giữ ánh sáng dịu mắt ở mức thấp ban đêm.
+- **Faster Bookshelf page turns & cover loading**: Noticeably speeds up **Bookshelf** paging and cover rendering by reusing a 96-cover RAM raster cache, switching shelf turns to the differential fast-page refresh path (keeping the bottom dock steady), debouncing pack writes during rapid paging, and reliably reloading covers when returning from a book — preserving full cover sharpness with zero extra background battery drain.
+- **3-level Frontlight Power**: Includes **Frontlight power** (highlighted in *Settings → Display → Light & Haptic*) with **Level 0 (Default)**, **Level 1 (Brighter)**, and **Level 2 (Maximum)** for brighter daytime reading while retaining the gentle low-end night curve.
+
+Firmware source commit `19f04927cce3fe1e73f93b3f65b7af74402e14b6`.
+
 ## dpReader 2.0.3 · Metalio 4.7 (ESP32-S31) · Standard & Plus
 
 - **Tăng mức sáng đèn nền với 3 mức Công suất đèn**: Thêm tùy chọn **Công suất đèn** (nổi bật nền đen chữ trắng trong *Cài đặt → Hiển thị → Đèn nền & Rung*) với 3 mức **Mức 0 (Mặc định)**, **Mức 1 (Sáng hơn)** và **Mức 2 (Sáng mạnh)** giúp đọc ban ngày rõ nét hơn, vẫn giữ nguyên đường cong gamma dịu mắt ở mức sáng thấp.

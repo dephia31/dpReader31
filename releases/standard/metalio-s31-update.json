@@ -1,14 +1,14 @@
 {
   "schema": 1,
   "edition": "standard",
-  "version": "2.0.3-vn",
+  "version": "2.0.4-vn",
   "project": "Kiikoread_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "layout": "metalio-s31-dual-5m-v1",
   "minimum_base_version": "1.4.2",
   "usb_only": false,
   "url": "https://dephia31.github.io/dpReader31/releases/standard/dpReader_metalio47_firmware.bin",
-  "notes": "Thêm tùy chọn Công suất đèn 3 mức giúp tăng độ sáng tối đa khi đọc ban ngày.\nTối ưu giao diện và tăng tốc phản hồi khi từ Cài đặt, Tập tin, Tủ sách về Trang chủ.\nNâng cấp trang chọn Giao diện dạng danh sách có chú thích và lồng phong cách Shadow.\nTinh gọn trang Đèn nền và Rung gọn gàng hơn.",
+  "notes": "Tối ưu tốc độ chuyển trang và tải ảnh bìa trên Tủ sách nhanh, mượt hơn mà vẫn giữ trọn độ nét.\nLoại bỏ độ khựng khi lật nhiều trang liên tiếp và không gây hao pin nền.\nHỗ trợ 3 mức Công suất đèn trong Cài đặt Đèn nền giúp tăng độ sáng tối đa khi đọc ban ngày.",
   "usb_parts": {
     "bootloader.bin": {
       "size": 18688,
@@ -22,17 +22,17 @@
     },
     "storage-empty.bin": {
       "size": 5898240,
-      "sha256": "794e9507cad634316b21661c545c1cafc6ec7f1c57adc3c4bbd968d69621e86c",
-      "md5": "b156b1e28de842f2db7721f726af142a"
+      "sha256": "d7b99d2952a2bf391e1c30ff21a82d45da46491b1d4599286f8975aa6816efa3",
+      "md5": "89c1eb8f6879a0fa92606196fe620eed"
     }
   },
-  "size": 4571952,
-  "sha256": "928e1a008dbbb839280f0512634f1780e855bd643ceb611b659227d9ecc0c593",
-  "md5": "52f324383d361a95f651a366c70a81de",
+  "size": 4573056,
+  "sha256": "2985b0630ade6c3b1d5207515b0a0925acfce7f3230460e682d3a9ebef47b6dc",
+  "md5": "a01bdb6254a1c3d67cd15dcca908d4eb",
   "clean_image": {
-    "sha256": "e5337a35b95b9d8c36f1c1acf9ecb095c2f12ca70166b57b7d56bf071cf5ebc0",
-    "md5": "f6e933877498e115d84229b32b9785b7"
+    "sha256": "7fac415142300c58cefa395770b31a8adb9604ca83d279eee4b2b684ce4bb9a3",
+    "md5": "174af794b5898dd39a6681c84304a17b"
   },
-  "notes_en": "Adds 3-level Frontlight Power for brighter daytime reading while keeping gentle low light.\nOptimizes UI rendering and speeds up returning to Home from Settings, Files, and Bookshelf.\nUpgrades Theme selection to a descriptive list with Shadow styles nested inside.\nStreamlines the Light & Haptic settings page.",
-  "previous_version": "2.0.2-vn"
+  "notes_en": "Optimizes Bookshelf page turns and cover loading for noticeably faster, smoother browsing with full sharpness.\nEliminates stutter during rapid paging with zero extra background battery drain.\nIncludes 3-level Frontlight Power in Display settings for brighter daytime reading.",
+  "previous_version": "2.0.3-vn"
 }

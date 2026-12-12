@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "edition": "plus",
+  "version": "2.0.3-plus-vn",
+  "project": "Kiikoread_Metalio_S31",
+  "board": "Metalio-EINK4-Plus-S31",
+  "layout": "metalio-s31-dual-5m-v1",
+  "minimum_base_version": "1.4.2",
+  "usb_only": false,
+  "url": "https://dephia31.github.io/dpReader31/releases/plus/dpReader_metalio47_firmware.bin",
+  "notes": "Thêm tùy chọn Công suất đèn 3 mức giúp tăng độ sáng tối đa khi đọc ban ngày.\nTối ưu giao diện và tăng tốc phản hồi khi từ Cài đặt, Tập tin, Tủ sách về Trang chủ.\nNâng cấp trang chọn Giao diện dạng danh sách có chú thích và lồng phong cách Shadow.\nTinh gọn trang Đèn nền và Rung gọn gàng hơn.",
+  "usb_parts": {
+    "bootloader.bin": {
+      "size": 18688,
+      "sha256": "52b0d39b6cacb662ece7e5dcce61aad0977979896315d127d909c2ab390b189e",
+      "md5": "942dfe063218edc8c9f8644a9db9dd60"
+    },
+    "partitions.bin": {
+      "size": 3072,
+      "sha256": "5fb13c31d7bb5501fe7fbe00b34b12adfe1b304be8b3ce87f277efb613281ade",
+      "md5": "94ea2f661d23db44c71445b089ce5279"
+    },
+    "storage-empty.bin": {
+      "size": 5898240,
+      "sha256": "c7a3ff73935c5abe1b852714be8eb46ec164634c0f189bda5506ce220549802d",
+      "md5": "f04b1a9c47202d2b50371ea1964b2e29"
+    }
+  },
+  "size": 4750064,
+  "sha256": "d430b6c8ae78e90d3188937234f05f32b8df036530ea4fbc688debff8bdddf38",
+  "md5": "3351f01b58970dd0a5722cf31be2f727",
+  "clean_image": {
+    "sha256": "e9ccabf2afd5644873dddd067017632fdd318c8bb53a5b42d19bcf4d8fbdedc7",
+    "md5": "42906f26cf6b58b6f9ad406a7810b9fe"
+  },
+  "notes_en": "Adds 3-level Frontlight Power for brighter daytime reading while keeping gentle low light.\nOptimizes UI rendering and speeds up returning to Home from Settings, Files, and Bookshelf.\nUpgrades Theme selection to a descriptive list with Shadow styles nested inside.\nStreamlines the Light & Haptic settings page.",
+  "previous_version": "2.0.2-plus-vn"
+}

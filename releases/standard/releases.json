@@ -2,21 +2,56 @@
   "schema": 1,
   "releases": [
     {
-      "version": "2.0.3-vn",
+      "version": "2.0.4-vn",
       "edition": "standard",
       "board": "Metalio-EINK4-Plus-S31",
       "project": "Kiikoread_Metalio_S31",
       "layout": "metalio-s31-dual-5m-v1",
       "minimum_base_version": "1.4.2",
-      "url": "./releases/standard/2.0.3-vn/dpReader_metalio47_firmware.bin",
+      "url": "./releases/standard/dpReader_metalio47_firmware.bin",
       "manifest": "./releases/standard/metalio-s31-update.json",
-      "usb_zip": "./releases/standard/dpReader-metalio47-2.0.3-vn-USB.zip",
-      "size": 4571952,
-      "sha256": "928e1a008dbbb839280f0512634f1780e855bd643ceb611b659227d9ecc0c593",
-      "md5": "52f324383d361a95f651a366c70a81de",
-      "notes": "Thêm tùy chọn Công suất đèn 3 mức giúp tăng độ sáng tối đa khi đọc ban ngày.\nTối ưu giao diện và tăng tốc phản hồi khi từ Cài đặt, Tập tin, Tủ sách về Trang chủ.\nNâng cấp trang chọn Giao diện dạng danh sách có chú thích và lồng phong cách Shadow.\nTinh gọn trang Đèn nền và Rung gọn gàng hơn.",
-      "notes_en": "Adds 3-level Frontlight Power for brighter daytime reading while keeping gentle low light.\nOptimizes UI rendering and speeds up returning to Home from Settings, Files, and Bookshelf.\nUpgrades Theme selection to a descriptive list with Shadow styles nested inside.\nStreamlines the Light & Haptic settings page.",
-      "source_commit": "e73e66c9ab77e75298eb52031765d913ae2e5e57"
+      "usb_zip": "./releases/standard/dpReader-metalio47-2.0.4-vn-USB.zip",
+      "size": 4573056,
+      "sha256": "2985b0630ade6c3b1d5207515b0a0925acfce7f3230460e682d3a9ebef47b6dc",
+      "md5": "a01bdb6254a1c3d67cd15dcca908d4eb",
+      "notes": "Tối ưu tốc độ chuyển trang và tải ảnh bìa trên Tủ sách nhanh, mượt hơn mà vẫn giữ trọn độ nét.\nLoại bỏ độ khựng khi lật nhiều trang liên tiếp và không gây hao pin nền.\nHỗ trợ 3 mức Công suất đèn trong Cài đặt Đèn nền giúp tăng độ sáng tối đa khi đọc ban ngày.",
+      "notes_en": "Optimizes Bookshelf page turns and cover loading for noticeably faster, smoother browsing with full sharpness.\nEliminates stutter during rapid paging with zero extra background battery drain.\nIncludes 3-level Frontlight Power in Display settings for brighter daytime reading.",
+      "source_commit": "19f04927cce3fe1e73f93b3f65b7af74402e14b6"
+    },
+    {
+      "version": "2.0.3-vn",
+      "source_commit": "e73e66c9ab77e75298eb52031765d913ae2e5e57",
+      "path": "releases/standard/2.0.3-vn",
+      "files": {
+        "dpReader_metalio47_firmware.bin": {
+          "size": 4571952,
+          "sha256": "928e1a008dbbb839280f0512634f1780e855bd643ceb611b659227d9ecc0c593"
+        },
+        "bootloader.bin": {
+          "size": 18688,
+          "sha256": "6f33c79e55b7fd1ca1f1b8d99337c4fb41635a2da8836c5a6736a47bf824fe52"
+        },
+        "partitions.bin": {
+          "size": 3072,
+          "sha256": "5fb13c31d7bb5501fe7fbe00b34b12adfe1b304be8b3ce87f277efb613281ade"
+        },
+        "storage-empty.bin": {
+          "size": 5898240,
+          "sha256": "794e9507cad634316b21661c545c1cafc6ec7f1c57adc3c4bbd968d69621e86c"
+        },
+        "dpReader-metalio47-2.0.3-vn-USB.zip": {
+          "size": 9196320,
+          "sha256": "0e93ccc78427edef49061c62c90fc0df4240678c12c8b6b2ee7f156939eed37b"
+        },
+        "SHA256SUMS.txt": {
+          "size": 620,
+          "sha256": "48686a4b66ddbe93ec21e18d267b3aad10151273f9018d599980443deb03c98b"
+        },
+        "metalio-s31-update.json": {
+          "size": 1963,
+          "sha256": "6487addb01fb5c6a84d2b274cf1d3dab5c71b6365ed94a9c6f9a72df0195c36b"
+        }
+      }
     },
     {
       "version": "2.0.2-vn",
@@ -2702,6 +2737,6 @@
       }
     }
   ],
-  "previous_version": "2.0.2-vn",
+  "previous_version": "2.0.3-vn",
   "latest": "2.0.3-vn"
 }
