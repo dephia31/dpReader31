@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "edition": "plus",
+  "version": "2.0.4-plus-vn",
+  "project": "Kiikoread_Metalio_S31",
+  "board": "Metalio-EINK4-Plus-S31",
+  "layout": "metalio-s31-dual-5m-v1",
+  "minimum_base_version": "1.4.2",
+  "usb_only": false,
+  "url": "https://dephia31.github.io/dpReader31/releases/plus/dpReader_metalio47_firmware.bin",
+  "notes": "Tối ưu tốc độ chuyển trang và tải ảnh bìa trên Tủ sách nhanh, mượt hơn mà vẫn giữ trọn độ nét.\nLoại bỏ độ khựng khi lật nhiều trang liên tiếp và không gây hao pin nền.\nHỗ trợ 3 mức Công suất đèn trong Cài đặt Đèn nền giúp tăng độ sáng tối đa khi đọc ban ngày.",
+  "usb_parts": {
+    "bootloader.bin": {
+      "size": 18688,
+      "sha256": "52b0d39b6cacb662ece7e5dcce61aad0977979896315d127d909c2ab390b189e",
+      "md5": "942dfe063218edc8c9f8644a9db9dd60"
+    },
+    "partitions.bin": {
+      "size": 3072,
+      "sha256": "5fb13c31d7bb5501fe7fbe00b34b12adfe1b304be8b3ce87f277efb613281ade",
+      "md5": "94ea2f661d23db44c71445b089ce5279"
+    },
+    "storage-empty.bin": {
+      "size": 5898240,
+      "sha256": "ea517bca1299fbe3a1578c6499d059a2192a8660524aba020fc1f38c03d4e78f",
+      "md5": "a63aaa1970216d1ff808ce27f03c794b"
+    }
+  },
+  "size": 4751168,
+  "sha256": "af9252f4b97c2406b63fb963b003c02218d851a872eafa046bd42fc9df2e2e25",
+  "md5": "c7014bd8506f87242464d5a5d4f80b3c",
+  "clean_image": {
+    "sha256": "6dc92075a769431b9dad5a59ab2a8a6aa00e026c14898249bbdb407ab2bd58a2",
+    "md5": "bc702ca8fe8a43b577dda1e30104dba0"
+  },
+  "notes_en": "Optimizes Bookshelf page turns and cover loading for noticeably faster, smoother browsing with full sharpness.\nEliminates stutter during rapid paging with zero extra background battery drain.\nIncludes 3-level Frontlight Power in Display settings for brighter daytime reading.",
+  "previous_version": "2.0.3-plus-vn"
+}
