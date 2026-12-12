@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "edition": "plus",
+  "version": "2.0.2-plus-vn",
+  "project": "Kiikoread_Metalio_S31",
+  "board": "Metalio-EINK4-Plus-S31",
+  "layout": "metalio-s31-dual-5m-v1",
+  "minimum_base_version": "1.4.2",
+  "usb_only": false,
+  "url": "https://dephia31.github.io/dpReader31/releases/plus/dpReader_metalio47_firmware.bin",
+  "notes": "Khắc phục lỗi sạc chậm ~1W và tự khôi phục dòng sạc ổn định khi cắm cáp.\nThêm số sách đã đọc xong cho giao diện Shadow (Khung cửa sổ và Nắng chiều).\nBổ sung trích dẫn in đậm nghiêng và làm đậm bóng bìa sách ở Shadow Nắng chiều.\nThêm công tắc bật tắt chữ ký thanh trạng thái trong Cá nhân hóa.",
+  "usb_parts": {
+    "bootloader.bin": {
+      "size": 18688,
+      "sha256": "52b0d39b6cacb662ece7e5dcce61aad0977979896315d127d909c2ab390b189e",
+      "md5": "942dfe063218edc8c9f8644a9db9dd60"
+    },
+    "partitions.bin": {
+      "size": 3072,
+      "sha256": "5fb13c31d7bb5501fe7fbe00b34b12adfe1b304be8b3ce87f277efb613281ade",
+      "md5": "94ea2f661d23db44c71445b089ce5279"
+    },
+    "storage-empty.bin": {
+      "size": 5898240,
+      "sha256": "2bca5f39dd3743d7998e6cfc8a327d041b19d852c73d903d1cef168a01f08cc9",
+      "md5": "9900582b6954649d42ba8d0c4f74b8a7"
+    }
+  },
+  "size": 4745760,
+  "sha256": "75f3758761d05d1be4012bb39ae6d2ca50a1247b1b2f324e5c96e316e40c5a6c",
+  "md5": "75c292693665b94258f5838ceba162df",
+  "clean_image": {
+    "sha256": "dd4943f7b60d5c31a1444bab91575572b7f166c4dece6ed5c6432c499b9de81c",
+    "md5": "b31d76569ef9f84fe80399265568b646"
+  },
+  "notes_en": "Fixes slow ~1W charging and automatically restores normal charging current when plugged in.\nAdds a finished-books counter to both Shadow Window and Afternoon Sun themes.\nAdds a bold-italic quote block and deeper cover shadow to Shadow Afternoon Sun.\nAdds a status bar signature toggle in Personalization settings.",
+  "previous_version": "2.0.1-plus-vn"
+}

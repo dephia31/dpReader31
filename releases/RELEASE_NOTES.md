@@ -1,3 +1,12 @@
+## dpReader 2.0.3 · Metalio 4.7 (ESP32-S31) · Standard & Plus
+
+- **Tăng mức sáng đèn nền với 3 mức Công suất đèn**: Thêm tùy chọn **Công suất đèn** (nổi bật nền đen chữ trắng trong *Cài đặt → Hiển thị → Đèn nền & Rung*) với 3 mức **Mức 0 (Mặc định)**, **Mức 1 (Sáng hơn)** và **Mức 2 (Sáng mạnh)** giúp đọc ban ngày rõ nét hơn, vẫn giữ nguyên đường cong gamma dịu mắt ở mức sáng thấp.
+- **Tối ưu tốc độ quay về Trang chủ & tinh gọn Cài đặt**: Cache nền giao diện **Shadow**, tối ưu dựng bóng đổ/ảnh bìa, bỏ đọc tệp thừa và tăng tốc CPU + chuẩn bị nguồn màn hình sớm khi chuyển từ *Cài đặt / Tập tin / Tủ sách* về **Trang chủ** giúp thao tác mượt mà hơn hẳn. Làm nổi bật mục **Giao diện**, chuyển sang trang danh sách kèm chú thích ngắn, lồng chọn phong cách **Shadow** (*Khung cửa sổ / Nắng chiều*) vào ngay trong mục Shadow và tinh gọn trang **Đèn nền & Rung**.
+- **Higher frontlight brightness with 3 Power Levels**: Adds **Frontlight power** (highlighted black-and-white card in *Settings → Display → Light & Haptic*) with **Level 0 (Default)**, **Level 1 (Brighter)**, and **Level 2 (Maximum)** for brighter daytime readability while preserving the gentle low-end gamma curve at night.
+- **Faster return to Home & streamlined Settings UI**: Caches the **Shadow** background in PSRAM, optimizes shadow/cover rendering, skips redundant flash reads, and boosts CPU + display power preparation when returning to **Home** from *Settings / Files / Bookshelf* for noticeably snappier navigation. Highlights **Theme** in *Personalization*, moves theme selection to a descriptive list with **Shadow** style selection nested inside, and streamlines **Light & Haptic**.
+
+Firmware source commit `e73e66c9ab77e75298eb52031765d913ae2e5e57`.
+
 ## dpReader 2.0.2 · Metalio 4.7 (ESP32-S31) · Standard & Plus
 
 - **Khắc phục sạc chậm ~1W & ổn định dòng sạc**: Sửa thứ tự ghi cặp thanh ghi dòng sạc để đạt mức sạc chuẩn ổn định, tự khôi phục giới hạn dòng sạc khi cắm cáp nếu bị trôi và bổ sung thông tin bộ sạc vào tệp nhật ký lỗi.

@@ -1,14 +1,14 @@
 {
   "schema": 1,
   "edition": "plus",
-  "version": "2.0.2-plus-vn",
+  "version": "2.0.3-plus-vn",
   "project": "Kiikoread_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "layout": "metalio-s31-dual-5m-v1",
   "minimum_base_version": "1.4.2",
   "usb_only": false,
   "url": "https://dephia31.github.io/dpReader31/releases/plus/dpReader_metalio47_firmware.bin",
-  "notes": "Khắc phục lỗi sạc chậm ~1W và tự khôi phục dòng sạc ổn định khi cắm cáp.\nThêm số sách đã đọc xong cho giao diện Shadow (Khung cửa sổ và Nắng chiều).\nBổ sung trích dẫn in đậm nghiêng và làm đậm bóng bìa sách ở Shadow Nắng chiều.\nThêm công tắc bật tắt chữ ký thanh trạng thái trong Cá nhân hóa.",
+  "notes": "Thêm tùy chọn Công suất đèn 3 mức giúp tăng độ sáng tối đa khi đọc ban ngày.\nTối ưu giao diện và tăng tốc phản hồi khi từ Cài đặt, Tập tin, Tủ sách về Trang chủ.\nNâng cấp trang chọn Giao diện dạng danh sách có chú thích và lồng phong cách Shadow.\nTinh gọn trang Đèn nền và Rung gọn gàng hơn.",
   "usb_parts": {
     "bootloader.bin": {
       "size": 18688,
@@ -22,17 +22,17 @@
     },
     "storage-empty.bin": {
       "size": 5898240,
-      "sha256": "2bca5f39dd3743d7998e6cfc8a327d041b19d852c73d903d1cef168a01f08cc9",
-      "md5": "9900582b6954649d42ba8d0c4f74b8a7"
+      "sha256": "c7a3ff73935c5abe1b852714be8eb46ec164634c0f189bda5506ce220549802d",
+      "md5": "f04b1a9c47202d2b50371ea1964b2e29"
     }
   },
-  "size": 4745760,
-  "sha256": "75f3758761d05d1be4012bb39ae6d2ca50a1247b1b2f324e5c96e316e40c5a6c",
-  "md5": "75c292693665b94258f5838ceba162df",
+  "size": 4750064,
+  "sha256": "d430b6c8ae78e90d3188937234f05f32b8df036530ea4fbc688debff8bdddf38",
+  "md5": "3351f01b58970dd0a5722cf31be2f727",
   "clean_image": {
-    "sha256": "dd4943f7b60d5c31a1444bab91575572b7f166c4dece6ed5c6432c499b9de81c",
-    "md5": "b31d76569ef9f84fe80399265568b646"
+    "sha256": "e9ccabf2afd5644873dddd067017632fdd318c8bb53a5b42d19bcf4d8fbdedc7",
+    "md5": "42906f26cf6b58b6f9ad406a7810b9fe"
   },
-  "notes_en": "Fixes slow ~1W charging and automatically restores normal charging current when plugged in.\nAdds a finished-books counter to both Shadow Window and Afternoon Sun themes.\nAdds a bold-italic quote block and deeper cover shadow to Shadow Afternoon Sun.\nAdds a status bar signature toggle in Personalization settings.",
-  "previous_version": "2.0.1-plus-vn"
+  "notes_en": "Adds 3-level Frontlight Power for brighter daytime reading while keeping gentle low light.\nOptimizes UI rendering and speeds up returning to Home from Settings, Files, and Bookshelf.\nUpgrades Theme selection to a descriptive list with Shadow styles nested inside.\nStreamlines the Light & Haptic settings page.",
+  "previous_version": "2.0.2-plus-vn"
 }
