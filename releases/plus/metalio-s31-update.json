@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "edition": "plus",
-  "version": "2.0.5-plus-vn",
+  "version": "2.0.6-plus-vn",
   "project": "Kiikoread_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "layout": "metalio-s31-dual-5m-v1",
   "minimum_base_version": "1.4.2",
   "usb_only": false,
   "url": "https://dephia31.github.io/dpReader31/releases/plus/dpReader_metalio47_firmware.bin",
-  "notes": "Đặt dpMetal spBold làm kiểu chữ mặc định và thay dpMetal Dark bằng dpMetal DarkS sắc nét.\nNâng cấp hiệu ứng lật trang Sóng Nhanh và Sóng Trắng Vỗ Bờ mượt hơn.\nSửa lỗi tự làm mới mỗi 8 trang khi bật đèn cao, sửa nhòe chữ đậm Shadow và ổn định Tủ sách.",
+  "notes": "Tối ưu giao diện hệ thống với chữ mượt, sắc nét và đen sâu hơn trên mọi trang.\nTinh chỉnh cỡ chữ tiêu đề trong Cài đặt cân đối và dễ nhìn hơn.\nTăng tốc độ phản hồi khi chạm các mục trong menu đọc sách.\nThêm màn hình khóa Ảnh bìa nguyên bản tràn viền 16 mức xám và mở khóa nhanh hơn.",
   "usb_parts": {
     "bootloader.bin": {
       "size": 18688,
-      "sha256": "52b0d39b6cacb662ece7e5dcce61aad0977979896315d127d909c2ab390b189e",
-      "md5": "942dfe063218edc8c9f8644a9db9dd60"
+      "sha256": "7a415364d2f264f022a737b8a112ab5d5ec1ce4db768abb140af46440637ea4f",
+      "md5": "1a6041f3166e4c07f9b3bd7c414cc51d"
     },
     "partitions.bin": {
       "size": 3072,
@@ -22,17 +22,17 @@
     },
     "storage-empty.bin": {
       "size": 5898240,
-      "sha256": "156b56e4019e9c277f14aa376d650a7c3f2a8da3cd46e2b591d45c0094cddd41",
-      "md5": "c0878a910343192897b9bddce53188dd"
+      "sha256": "608c881594851bffbe85e388c7605d36ff6869e54e93fe5edfbeb26cc51dbb7c",
+      "md5": "e53be6ddd7692bdc17445d4a43951c33"
     }
   },
-  "size": 4754048,
-  "sha256": "ed3526f9900357169cc1ca85ffa66545494b19173ab51bb341d527d492c06eb2",
-  "md5": "4d58b1b77c8361ff684c7c32c46f548c",
-  "notes_en": "Sets dpMetal spBold as default and replaces dpMetal Dark with crisp dpMetal DarkS.\nUpgrades Fast Wave and White Wave page turns for smoother, sharper transitions.\nFixes forced 8-page refresh, Shadow bold text blur, and Bookshelf/dpStore stability.",
-  "previous_version": "2.0.4-plus-vn",
+  "size": 4759632,
+  "sha256": "3958c3b5a0b77171cfbe4b6fbd42b44db93f4ae2bdd1188d5e1ae33291ccbdab",
+  "md5": "00501cd9aab9959691ea02c246621aff",
+  "notes_en": "Optimized system interface typography for smoother, sharper, and deeper black text across all screens.\nBalanced heading sizes in Settings for cleaner readability.\nImproved tap responsiveness across reader menu sheets.\nAdded Pure Full Cover 16-level grayscale lock screen style with faster lock-screen entry.",
+  "previous_version": "2.0.5-plus-vn",
   "clean_image": {
-    "sha256": "a2f99e5a90de277e6cbcf154218f00ea2d7983d11c732bd0dce255bb5c2f1321",
-    "md5": "c9e0c4dcc55e3820ecb203d5822d727e"
+    "sha256": "7252c38f0ff2ca8f12b55df30a7c32fbe6b0cf85ab10b83f41340115d99428d2",
+    "md5": "f05184b81814c03da2e25d8252ad6a4a"
   }
 }

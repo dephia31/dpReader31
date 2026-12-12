@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "edition": "plus",
+  "version": "2.0.5-plus-vn",
+  "project": "Kiikoread_Metalio_S31",
+  "board": "Metalio-EINK4-Plus-S31",
+  "layout": "metalio-s31-dual-5m-v1",
+  "minimum_base_version": "1.4.2",
+  "usb_only": false,
+  "url": "https://dephia31.github.io/dpReader31/releases/plus/dpReader_metalio47_firmware.bin",
+  "notes": "Đặt dpMetal spBold làm kiểu chữ mặc định và thay dpMetal Dark bằng dpMetal DarkS sắc nét.\nNâng cấp hiệu ứng lật trang Sóng Nhanh và Sóng Trắng Vỗ Bờ mượt hơn.\nSửa lỗi tự làm mới mỗi 8 trang khi bật đèn cao, sửa nhòe chữ đậm Shadow và ổn định Tủ sách.",
+  "usb_parts": {
+    "bootloader.bin": {
+      "size": 18688,
+      "sha256": "52b0d39b6cacb662ece7e5dcce61aad0977979896315d127d909c2ab390b189e",
+      "md5": "942dfe063218edc8c9f8644a9db9dd60"
+    },
+    "partitions.bin": {
+      "size": 3072,
+      "sha256": "5fb13c31d7bb5501fe7fbe00b34b12adfe1b304be8b3ce87f277efb613281ade",
+      "md5": "94ea2f661d23db44c71445b089ce5279"
+    },
+    "storage-empty.bin": {
+      "size": 5898240,
+      "sha256": "156b56e4019e9c277f14aa376d650a7c3f2a8da3cd46e2b591d45c0094cddd41",
+      "md5": "c0878a910343192897b9bddce53188dd"
+    }
+  },
+  "size": 4754048,
+  "sha256": "ed3526f9900357169cc1ca85ffa66545494b19173ab51bb341d527d492c06eb2",
+  "md5": "4d58b1b77c8361ff684c7c32c46f548c",
+  "notes_en": "Sets dpMetal spBold as default and replaces dpMetal Dark with crisp dpMetal DarkS.\nUpgrades Fast Wave and White Wave page turns for smoother, sharper transitions.\nFixes forced 8-page refresh, Shadow bold text blur, and Bookshelf/dpStore stability.",
+  "previous_version": "2.0.4-plus-vn",
+  "clean_image": {
+    "sha256": "a2f99e5a90de277e6cbcf154218f00ea2d7983d11c732bd0dce255bb5c2f1321",
+    "md5": "c9e0c4dcc55e3820ecb203d5822d727e"
+  }
+}

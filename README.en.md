@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://dpreader.pages.dev/?lang=en"><img src="https://img.shields.io/badge/Web%20Flash-Install%20from%20your%20browser-D52843?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Open Web Flash to install dpReader"></a>
-  <a href="https://github.com/dephia31/dpReader31/releases/tag/v2.0.5-vn"><img src="https://img.shields.io/badge/dpReader-2.0.5-222?style=for-the-badge&amp;logo=github" alt="dpReader 2.0.5"></a>
+  <a href="https://github.com/dephia31/dpReader31/releases/tag/v2.0.6-vn"><img src="https://img.shields.io/badge/dpReader-2.0.6-222?style=for-the-badge&amp;logo=github" alt="dpReader 2.0.6"></a>
 </p>
 
 **Install or update dpReader directly in Chrome or Edge.** Connect your Metalio with a USB-C data cable and open Web Flash. No desktop installer is required.
@@ -13,7 +13,7 @@
 | :---: | :---: | :---: | :---: |
 | Full Home | I Love Book | New Home | Library |
 
-## dpReader 2.0.5
+## dpReader 2.0.6
 
 Firmware for reading EPUB and TXT on the **Metalio E-Ink 4 Plus** (`metalio4.7`, 4.7 inches, ESP32-S31, 16 MB flash).
 
@@ -21,7 +21,13 @@ Firmware for reading EPUB and TXT on the **Metalio E-Ink 4 Plus** (`metalio4.7`,
   <img src="docs/screenshots/showcase/hero.jpg" width="460" alt="dpReader on Metalio E-Ink 4 Plus">
 </p>
 
-[Web Flash in English](https://dpreader.pages.dev/?lang=en) · [Download firmware 2.0.5](https://github.com/dephia31/dpReader31/releases/tag/v2.0.5-vn)
+[Web Flash in English](https://dpreader.pages.dev/?lang=en) · [Download firmware 2.0.6](https://github.com/dephia31/dpReader31/releases/tag/v2.0.6-vn)
+
+### What's new in 2.0.6
+
+- **System UI optimization**: Delivers smoother, crisper, and deeper black 16-level grayscale system typography across Settings, Files, Bookshelf, and sub-pages; aligns the root Settings header size and refines bold heading sizes for cleaner readability.
+- **Snappier reader menu tap response**: Speeds up touch responsiveness across all in-reader bottom menu sheets.
+- **New `Pure Full Cover` lock screen style**: Displays the current book cover full-screen in native 16-level grayscale (no text or overlay card) with faster lock-screen entry and automatic cover fallback for TXT/coverless books.
 
 ### What's new in 2.0.5
 

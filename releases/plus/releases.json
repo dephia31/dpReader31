@@ -3,13 +3,38 @@
   "releases": [
     {
       "version": "2.0.5-plus-vn",
-      "url": "https://dephia31.github.io/dpReader31/releases/plus/dpReader_metalio47_firmware.bin",
-      "usb_zip": "https://dephia31.github.io/dpReader31/releases/plus/dpReader-metalio47-2.0.5-plus-vn-USB.zip",
-      "size": 4754048,
-      "sha256": "ed3526f9900357169cc1ca85ffa66545494b19173ab51bb341d527d492c06eb2",
-      "notes": "Đặt dpMetal spBold làm kiểu chữ mặc định và thay dpMetal Dark bằng dpMetal DarkS sắc nét.\nNâng cấp hiệu ứng lật trang Sóng Nhanh và Sóng Trắng Vỗ Bờ mượt hơn.\nSửa lỗi tự làm mới mỗi 8 trang khi bật đèn cao, sửa nhòe chữ đậm Shadow và ổn định Tủ sách.",
-      "notes_en": "Sets dpMetal spBold as default and replaces dpMetal Dark with crisp dpMetal DarkS.\nUpgrades Fast Wave and White Wave page turns for smoother, sharper transitions.\nFixes forced 8-page refresh, Shadow bold text blur, and Bookshelf/dpStore stability.",
-      "source_commit": "eddab84f601a9b83b26d6909153173764bc3c616"
+      "source_commit": "eddab84f601a9b83b26d6909153173764bc3c616",
+      "path": "releases/plus/2.0.5-plus-vn",
+      "files": {
+        "dpReader_metalio47_firmware.bin": {
+          "size": 4754048,
+          "sha256": "ed3526f9900357169cc1ca85ffa66545494b19173ab51bb341d527d492c06eb2"
+        },
+        "bootloader.bin": {
+          "size": 18688,
+          "sha256": "52b0d39b6cacb662ece7e5dcce61aad0977979896315d127d909c2ab390b189e"
+        },
+        "partitions.bin": {
+          "size": 3072,
+          "sha256": "5fb13c31d7bb5501fe7fbe00b34b12adfe1b304be8b3ce87f277efb613281ade"
+        },
+        "storage-empty.bin": {
+          "size": 5898240,
+          "sha256": "156b56e4019e9c277f14aa376d650a7c3f2a8da3cd46e2b591d45c0094cddd41"
+        },
+        "dpReader-metalio47-2.0.5-plus-vn-USB.zip": {
+          "size": 9540402,
+          "sha256": "cead62d187cb0ef0649e05ac71f5a37f566892207bf1d180d7f4267d4e8d9fcf"
+        },
+        "SHA256SUMS.txt": {
+          "size": 625,
+          "sha256": "722c6047c86d446e29caa554e73259c8c7bc51558b0a1c20e31a395fcc83f355"
+        },
+        "metalio-s31-update.json": {
+          "size": 1853,
+          "sha256": "7e89de769cde60eea69f49bead9b964e08b489060379b254ac6707ca9376e9ef"
+        }
+      }
     },
     {
       "version": "2.0.4-plus-vn",
@@ -572,6 +597,6 @@
       }
     }
   ],
-  "previous_version": "2.0.4-plus-vn",
+  "previous_version": "2.0.5-plus-vn",
   "latest": "2.0.3-plus-vn"
 }
