@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://dpreader.pages.dev/?lang=en"><img src="https://img.shields.io/badge/Web%20Flash-Install%20from%20your%20browser-D52843?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Open Web Flash to install dpReader"></a>
-  <a href="https://github.com/dephia31/dpReader31/releases/tag/v2.0.2-vn"><img src="https://img.shields.io/badge/dpReader-2.0.2-222?style=for-the-badge&amp;logo=github" alt="dpReader 2.0.2"></a>
+  <a href="https://github.com/dephia31/dpReader31/releases/tag/v2.0.3-vn"><img src="https://img.shields.io/badge/dpReader-2.0.3-222?style=for-the-badge&amp;logo=github" alt="dpReader 2.0.3"></a>
 </p>
 
 **Install or update dpReader directly in Chrome or Edge.** Connect your Metalio with a USB-C data cable and open Web Flash. No desktop installer is required.
@@ -13,7 +13,7 @@
 | :---: | :---: | :---: | :---: |
 | Full Home | I Love Book | New Home | Library |
 
-## dpReader 2.0.2
+## dpReader 2.0.3
 
 Firmware for reading EPUB and TXT on the **Metalio E-Ink 4 Plus** (`metalio4.7`, 4.7 inches, ESP32-S31, 16 MB flash).
 
@@ -21,7 +21,12 @@ Firmware for reading EPUB and TXT on the **Metalio E-Ink 4 Plus** (`metalio4.7`,
   <img src="docs/screenshots/showcase/hero.jpg" width="460" alt="dpReader on Metalio E-Ink 4 Plus">
 </p>
 
-[Web Flash in English](https://dpreader.pages.dev/?lang=en) · [Download firmware 2.0.2](https://github.com/dephia31/dpReader31/releases/tag/v2.0.2-vn)
+[Web Flash in English](https://dpreader.pages.dev/?lang=en) · [Download firmware 2.0.3](https://github.com/dephia31/dpReader31/releases/tag/v2.0.3-vn)
+
+### What's new in 2.0.3
+
+- **Higher frontlight brightness with 3 Power Levels**: Adds **Frontlight power** (highlighted black-and-white card in *Settings → Display → Light & Haptic*) with **Level 0 (Default)**, **Level 1 (Brighter)**, and **Level 2 (Maximum)** for brighter daytime readability while preserving the gentle low-end gamma curve at night.
+- **Faster return to Home & streamlined Settings UI**: Caches the **Shadow** background in PSRAM, optimizes shadow/cover rendering, skips redundant flash reads, and boosts CPU + display power preparation when returning to **Home** from *Settings / Files / Bookshelf* for noticeably snappier navigation. Highlights **Theme** in *Personalization*, moves theme selection to a descriptive list with **Shadow** style selection nested inside, and streamlines **Light & Haptic**.
 
 ### What's new in 2.0.2
 

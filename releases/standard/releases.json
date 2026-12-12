@@ -2,6 +2,58 @@
   "schema": 1,
   "releases": [
     {
+      "version": "2.0.3-vn",
+      "edition": "standard",
+      "board": "Metalio-EINK4-Plus-S31",
+      "project": "Kiikoread_Metalio_S31",
+      "layout": "metalio-s31-dual-5m-v1",
+      "minimum_base_version": "1.4.2",
+      "url": "./releases/standard/2.0.3-vn/dpReader_metalio47_firmware.bin",
+      "manifest": "./releases/standard/metalio-s31-update.json",
+      "usb_zip": "./releases/standard/dpReader-metalio47-2.0.3-vn-USB.zip",
+      "size": 4571952,
+      "sha256": "928e1a008dbbb839280f0512634f1780e855bd643ceb611b659227d9ecc0c593",
+      "md5": "52f324383d361a95f651a366c70a81de",
+      "notes": "Thêm tùy chọn Công suất đèn 3 mức giúp tăng độ sáng tối đa khi đọc ban ngày.\nTối ưu giao diện và tăng tốc phản hồi khi từ Cài đặt, Tập tin, Tủ sách về Trang chủ.\nNâng cấp trang chọn Giao diện dạng danh sách có chú thích và lồng phong cách Shadow.\nTinh gọn trang Đèn nền và Rung gọn gàng hơn.",
+      "notes_en": "Adds 3-level Frontlight Power for brighter daytime reading while keeping gentle low light.\nOptimizes UI rendering and speeds up returning to Home from Settings, Files, and Bookshelf.\nUpgrades Theme selection to a descriptive list with Shadow styles nested inside.\nStreamlines the Light & Haptic settings page.",
+      "source_commit": "e73e66c9ab77e75298eb52031765d913ae2e5e57"
+    },
+    {
+      "version": "2.0.2-vn",
+      "source_commit": "2b89ee587e51fcaf65bf930fa8e4a393d6b54423",
+      "path": "releases/standard/2.0.2-vn",
+      "files": {
+        "dpReader_metalio47_firmware.bin": {
+          "size": 4567632,
+          "sha256": "8e0ef18a614cf06905859fd86dc16b411736fc8ec783ba14babd274203b055ca"
+        },
+        "bootloader.bin": {
+          "size": 18688,
+          "sha256": "6f33c79e55b7fd1ca1f1b8d99337c4fb41635a2da8836c5a6736a47bf824fe52"
+        },
+        "partitions.bin": {
+          "size": 3072,
+          "sha256": "5fb13c31d7bb5501fe7fbe00b34b12adfe1b304be8b3ce87f277efb613281ade"
+        },
+        "storage-empty.bin": {
+          "size": 5898240,
+          "sha256": "c9772628550cb5b031589dbb414365d65989c59e8615d28db1b54993d323976b"
+        },
+        "dpReader-metalio47-2.0.2-vn-USB.zip": {
+          "size": 9189598,
+          "sha256": "dba7a3789713c326fe7cf51454995512c4852653e39ed015040396d879ce2b82"
+        },
+        "SHA256SUMS.txt": {
+          "size": 620,
+          "sha256": "9b05c04e345f5aef4f0a7efad32f9bfeaddc50c800c2f1b19e5b0322fce8ea43"
+        },
+        "metalio-s31-update.json": {
+          "size": 1975,
+          "sha256": "fbacb111e00047e61bb0da7143b8269a264aec23bdaae55a721d1cc2c7d9d6e2"
+        }
+      }
+    },
+    {
       "version": "2.0.1-vn",
       "source_commit": "0435aade938e9d0a62f776ead995b02abddbb37b",
       "path": "releases/standard/2.0.1-vn",
@@ -2650,6 +2702,6 @@
       }
     }
   ],
-  "previous_version": "2.0.1-vn",
-  "latest": "1.9.9-vn"
+  "previous_version": "2.0.2-vn",
+  "latest": "2.0.3-vn"
 }
