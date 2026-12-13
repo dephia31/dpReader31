@@ -57,7 +57,7 @@ function syncInstallationGuide() {
   const automatic = automaticLayoutSelected();
   const ed = canonicalEdition(editionSelect?.value);
   const version = document.getElementById("release-version")?.value ||
-    (ed === "plus" ? "2.0.6-plus-vn" : ed === "love-book" ? "1.8.8-love-vn" : "2.0.6-vn");
+    (ed === "plus" ? "2.0.7-plus-vn" : ed === "love-book" ? "1.8.8-love-vn" : "2.0.7-vn");
   const archivedTransition = /^1\.4\.2(?:-(?:plus|love))?-vn$/.test(version);
   document.getElementById("flash-modes").hidden = archivedTransition;
   document.getElementById("legacy-downloads").hidden = automatic;
@@ -126,7 +126,11 @@ document.querySelectorAll("input[name='flash-mode']").forEach(input => {
 customFileInput.addEventListener("change", resetRiskAgreement);
 
 // Kết nối USB Serial
+let isConnecting = false;
 connectBtn.addEventListener("click", async () => {
+  if (isConnecting) return;
+  isConnecting = true;
+  connectBtn.disabled = true;
   try {
     terminal.clean();
     terminal.writeLine(t("[*] Đang mở hộp thoại chọn cổng Serial...", "[*] Opening the serial port picker…"));
@@ -163,9 +167,23 @@ connectBtn.addEventListener("click", async () => {
     updateFlashReadiness();
 
   } catch (error) {
+    if (transport) {
+      try { await transport.disconnect(); } catch (_) {}
+    } else if (device && device.opened) {
+      try { await device.close(); } catch (_) {}
+    }
+    device = null;
+    transport = null;
+    esploader = null;
+    connectBtn.style.display = "inline-flex";
+    disconnectBtn.style.display = "none";
+    updateFlashReadiness();
     terminal.writeLine(t(`[!] Lỗi kết nối: ${error.message || error}`, `[!] Connection error: ${error.message || error}`));
     console.error(error);
     alert(t(`Không thể kết nối với thiết bị: ${error.message || error}\n\nHướng dẫn: Hãy thử giữ nút Nguồn + AI khoảng 3 giây rồi nhả ra để vào chế độ BOOT và kết nối lại.`, `Could not connect: ${error.message || error}\n\nHold Power and AI for about 3 seconds, then release them and reconnect in BOOT mode.`));
+  } finally {
+    isConnecting = false;
+    if (!esploader) connectBtn.disabled = false;
   }
 });
 
@@ -298,11 +316,22 @@ async function fetchLatestRelease() {
         const ghRes = await fetch(`https://api.github.com/repos/dephia31/dpReader31/releases/${targetTag}`);
         if (ghRes.ok) {
           const ghData = await ghRes.json();
-          data = {
-            version: (ghData.tag_name || "").replace(/^v/, ""),
-            notes: ghData.body || t("Bản phát hành mới nhất từ GitHub Releases.", "Latest release from GitHub Releases."),
-            size: ghData.assets && ghData.assets[0] ? ghData.assets[0].size : 0,
-          };
+          const manifestAsset = Array.isArray(ghData.assets)
+            ? ghData.assets.find(a => a.name === "manifest.json" || a.name === "verification.json")
+            : null;
+          if (manifestAsset && manifestAsset.browser_download_url) {
+            try {
+              const mRes = await fetch(manifestAsset.browser_download_url, { cache: "no-store" });
+              if (mRes.ok) data = await mRes.json();
+            } catch (_) {}
+          }
+          if (!data || !data.version) {
+            data = {
+              version: (ghData.tag_name || "").replace(/^v/, ""),
+              notes: ghData.body || t("Bản phát hành mới nhất từ GitHub Releases.", "Latest release from GitHub Releases."),
+              size: ghData.assets && ghData.assets[0] ? ghData.assets[0].size : 0,
+            };
+          }
         }
       } catch (_) {}
     }
@@ -444,15 +473,23 @@ function arrayBufferToBinaryString(buffer) {
 }
 
 // Tải file firmware từ đường dẫn URL (kèm fallback GitHub raw)
-async function fetchBinary(primaryUrl, fallbackUrl) {
-  terminal.writeLine(t(`[*] Đang tải firmware từ: ${primaryUrl}`, `[*] Downloading firmware from: ${primaryUrl}`));
+function withCacheBust(url, cacheKey) {
+  if (!cacheKey) return url;
+  const sep = url.includes("?") ? "&" : "?";
+  return `${url}${sep}v=${encodeURIComponent(String(cacheKey))}`;
+}
+
+async function fetchBinary(primaryUrl, fallbackUrl, cacheKey = "") {
+  const url1 = withCacheBust(primaryUrl, cacheKey);
+  const url2 = withCacheBust(fallbackUrl, cacheKey);
+  terminal.writeLine(t(`[*] Đang tải firmware từ: ${url1}`, `[*] Downloading firmware from: ${url1}`));
   try {
-    const res = await fetch(primaryUrl);
+    const res = await fetch(url1, { cache: "no-store" });
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     return await res.arrayBuffer();
   } catch (err) {
-    terminal.writeLine(t(`[!] Tải từ nguồn chính thất bại. Thử nguồn dự phòng: ${fallbackUrl}`, `[!] Primary download failed. Trying the fallback: ${fallbackUrl}`));
-    const res2 = await fetch(fallbackUrl);
+    terminal.writeLine(t(`[!] Tải từ nguồn chính thất bại. Thử nguồn dự phòng: ${url2}`, `[!] Primary download failed. Trying the fallback: ${url2}`));
+    const res2 = await fetch(url2, { cache: "no-store" });
     if (!res2.ok) throw new Error(`HTTP ${res2.status}`);
     return await res2.arrayBuffer();
   }
@@ -545,7 +582,7 @@ async function fetchVerifiedPart(name, part) {
   if (!part || !/^[a-f0-9]{32}$/i.test(part.md5 || "") || !Number.isSafeInteger(part.size) || part.size <= 0 || !/^[a-f0-9]{64}$/i.test(part.sha256))
     throw new Error(t(`Thiếu thông tin xác minh ${name}.`, `Missing verification metadata for ${name}.`));
   const folder = selectedReleaseFolder();
-  const bytes = new Uint8Array(await fetchBinary(`./${folder}/${name}`, `https://raw.githubusercontent.com/dephia31/dpReader31/main/${folder}/${name}`));
+  const bytes = new Uint8Array(await fetchBinary(`./${folder}/${name}`, `https://raw.githubusercontent.com/dephia31/dpReader31/main/${folder}/${name}`, part.sha256));
   const sha = Array.from(new Uint8Array(await crypto.subtle.digest("SHA-256", bytes)), n => n.toString(16).padStart(2,"0")).join("");
   if (bytes.length !== part.size || sha !== part.sha256.toLowerCase()) throw new Error(`Sai checksum ${name}.`);
   return bytes;

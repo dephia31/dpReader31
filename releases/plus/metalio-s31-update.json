@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "edition": "plus",
-  "version": "2.0.6-plus-vn",
+  "version": "2.0.7-plus-vn",
   "project": "Kiikoread_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "layout": "metalio-s31-dual-5m-v1",
   "minimum_base_version": "1.4.2",
   "usb_only": false,
   "url": "https://dephia31.github.io/dpReader31/releases/plus/dpReader_metalio47_firmware.bin",
-  "notes": "Tối ưu giao diện hệ thống với chữ mượt, sắc nét và đen sâu hơn trên mọi trang.\nTinh chỉnh cỡ chữ tiêu đề trong Cài đặt cân đối và dễ nhìn hơn.\nTăng tốc độ phản hồi khi chạm các mục trong menu đọc sách.\nThêm màn hình khóa Ảnh bìa nguyên bản tràn viền 16 mức xám và mở khóa nhanh hơn.",
+  "notes": "Cài đặt nhanh sắc nét hơn, dịu chữ đậm Shadow và giữ đúng độ đậm font sách.\nSửa hiển thị Chế độ tối và cảm ứng xoay ngang 270 độ.\nGiọng đọc AI và Bluetooth phản hồi nhanh, ổn định hơn.\nMở máy mượt, tiết kiệm pin và bảo vệ dữ liệu tốt hơn.\nCập nhật Readest Sync 1.0.8.",
   "usb_parts": {
     "bootloader.bin": {
       "size": 18688,
-      "sha256": "7a415364d2f264f022a737b8a112ab5d5ec1ce4db768abb140af46440637ea4f",
-      "md5": "1a6041f3166e4c07f9b3bd7c414cc51d"
+      "sha256": "2713219223a7177e783c3b1e60d9d00b736e532e57a97c991503194ae24c4566",
+      "md5": "64db74f6e44a832eb1a5add49299a77c"
     },
     "partitions.bin": {
       "size": 3072,
@@ -22,17 +22,17 @@
     },
     "storage-empty.bin": {
       "size": 5898240,
-      "sha256": "608c881594851bffbe85e388c7605d36ff6869e54e93fe5edfbeb26cc51dbb7c",
-      "md5": "e53be6ddd7692bdc17445d4a43951c33"
+      "sha256": "802774f61a6fec578c8a94e2237d06856deef72e6ebea359909b4593af1d43af",
+      "md5": "5121178e6a02431c52263c36cd0b5779"
     }
   },
-  "size": 4759632,
-  "sha256": "3958c3b5a0b77171cfbe4b6fbd42b44db93f4ae2bdd1188d5e1ae33291ccbdab",
-  "md5": "00501cd9aab9959691ea02c246621aff",
-  "notes_en": "Optimized system interface typography for smoother, sharper, and deeper black text across all screens.\nBalanced heading sizes in Settings for cleaner readability.\nImproved tap responsiveness across reader menu sheets.\nAdded Pure Full Cover 16-level grayscale lock screen style with faster lock-screen entry.",
-  "previous_version": "2.0.5-plus-vn",
+  "size": 4772480,
+  "sha256": "85ab2aa421ae4bbb61675a373dac8e0b2230ecc1b28d308a848f509af826cd68",
+  "md5": "98e17fd07254abba40c9a0d66f7e8915",
+  "notes_en": "Sharper Quick Settings text, balanced Shadow Home bold weight, and accurate book font weights.\nFixed Night Mode display and 270-degree landscape touch.\nFaster, more reliable AI voice reading and Bluetooth connectivity.\nSmoother wake-up, better battery life, and safer data storage.\nUpdated Readest Sync to 1.0.8.",
+  "previous_version": "2.0.6-plus-vn",
   "clean_image": {
-    "sha256": "7252c38f0ff2ca8f12b55df30a7c32fbe6b0cf85ab10b83f41340115d99428d2",
-    "md5": "f05184b81814c03da2e25d8252ad6a4a"
+    "sha256": "89c1a11fbbfa6a710f422ab276af2e82780acba5396071525b8d3eee9cc4120c",
+    "md5": "8e1e9e3c04d4c4818f996ca3e78a5e17"
   }
 }

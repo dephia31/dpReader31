@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://dpreader.pages.dev/"><img src="https://img.shields.io/badge/Web%20Flash-C%C3%A0i%20ngay%20tr%C3%AAn%20tr%C3%ACnh%20duy%E1%BB%87t-D52843?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Mở Web Flash để cài dpReader"></a>
-  <a href="https://github.com/dephia31/dpReader31/releases/tag/v2.0.6-vn"><img src="https://img.shields.io/badge/dpReader-2.0.6-222?style=for-the-badge&amp;logo=github" alt="dpReader 2.0.6"></a>
+  <a href="https://github.com/dephia31/dpReader31/releases/tag/v2.0.7-vn"><img src="https://img.shields.io/badge/dpReader-2.0.7-222?style=for-the-badge&amp;logo=github" alt="dpReader 2.0.7"></a>
 </p>
 
 **Cài hoặc cập nhật dpReader ngay trên Chrome hoặc Edge.** Kết nối Metalio bằng cáp USB-C có truyền dữ liệu rồi mở Web Flash. Bạn có thể nạp trực tiếp từ trình duyệt.
@@ -13,7 +13,7 @@
 | :---: | :---: | :---: | :---: |
 | Đầy đủ | I Love Book | New Home | Tủ sách |
 
-## dpReader 2.0.6
+## dpReader 2.0.7
 
 Firmware đọc EPUB và TXT dành cho **Metalio E-Ink 4 Plus 4,7 inch** (`metalio4.7`, ESP32-S31, flash 16 MB).
 
@@ -21,7 +21,14 @@ Firmware đọc EPUB và TXT dành cho **Metalio E-Ink 4 Plus 4,7 inch** (`metal
   <img src="docs/screenshots/showcase/hero.jpg" width="460" alt="dpReader trên Metalio E-Ink 4 Plus">
 </p>
 
-[Web Flash](https://dpreader.pages.dev/) · [Tải firmware 2.0.6](https://github.com/dephia31/dpReader31/releases/tag/v2.0.6-vn)
+[Web Flash](https://dpreader.pages.dev/) · [Tải firmware 2.0.7](https://github.com/dephia31/dpReader31/releases/tag/v2.0.7-vn)
+
+### Điểm mới trên 2.0.7
+
+- **Cải thiện độ nét Cài đặt nhanh, giao diện Shadow & font sách**: Nâng cấp chữ trên bảng **Cài đặt nhanh** sắc nét và to hơn; làm dịu nét chữ đậm trên giao diện Trang chủ **Shadow**; khắc phục lỗi font sách bị mảnh nét (giữ đúng độ đậm chuẩn của các font đa nét như Merriweather).
+- **Sửa hiển thị Chế độ tối & cảm ứng xoay ngang 270°**: Khắc phục lỗi thiếu nét phần dưới màn hình ở **Chế độ tối** và lỗi lệch vùng chạm **Cài đặt nhanh** khi xoay ngang 270°; sửa tự động cập nhật bìa sách gần đây và đồng hồ trên Trang chủ.
+- **Tối ưu đọc sách, Giọng đọc AI & Readest Sync 1.0.8**: Dựng bìa sách tự động nhanh hơn, xử lý chuẩn ký tự đặc biệt; tăng tốc độ phản hồi **Giọng đọc AI (dpVTTS)** trên bản Plus; cập nhật **Readest Sync 1.0.8** hỗ trợ đồng bộ đầy đủ danh sách sách nhiều trang.
+- **Ổn định Bluetooth, tiết kiệm pin & bảo vệ dữ liệu**: Cải thiện độ ổn định **nút bấm lật trang Bluetooth** và âm thanh Bluetooth (Plus); mở khóa mượt và tiết kiệm pin chờ hơn; tăng cường an toàn lưu cài đặt, sao lưu, **Truyền sách Wi-Fi**, **dpStore** và cập nhật **OTA**; bấm **Quay lại** có thể đóng nhanh hộp thoại đang kết nối mạng.
 
 ### Điểm mới trên 2.0.6
 

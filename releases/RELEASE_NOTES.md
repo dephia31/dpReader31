@@ -1,3 +1,16 @@
+## dpReader 2.0.7 · Metalio 4.7 (ESP32-S31) · Standard & Plus
+
+- **Cải thiện độ nét Cài đặt nhanh, giao diện Shadow & font sách**: Nâng cấp chữ trên bảng **Cài đặt nhanh** sắc nét và to hơn; làm dịu nét chữ đậm trên giao diện Trang chủ **Shadow**; khắc phục lỗi font sách bị mảnh nét (giữ đúng độ đậm chuẩn của các font đa nét như Merriweather).
+- **Sửa hiển thị Chế độ tối & cảm ứng xoay ngang 270°**: Khắc phục lỗi thiếu nét phần dưới màn hình ở **Chế độ tối** và lỗi lệch vùng chạm **Cài đặt nhanh** khi xoay ngang 270°; sửa tự động cập nhật bìa sách gần đây và đồng hồ trên Trang chủ.
+- **Tối ưu đọc sách, Giọng đọc AI & Readest Sync 1.0.8**: Dựng bìa sách tự động nhanh hơn, xử lý chuẩn ký tự đặc biệt; tăng tốc độ phản hồi **Giọng đọc AI (dpVTTS)** trên bản Plus; cập nhật **Readest Sync 1.0.8** hỗ trợ đồng bộ đầy đủ danh sách sách nhiều trang.
+- **Ổn định Bluetooth, tiết kiệm pin & bảo vệ dữ liệu**: Cải thiện độ ổn định **nút bấm lật trang Bluetooth** và âm thanh Bluetooth (Plus); mở khóa mượt và tiết kiệm pin chờ hơn; tăng cường an toàn lưu cài đặt, sao lưu, **Truyền sách Wi-Fi**, **dpStore** và cập nhật **OTA**; bấm **Quay lại** có thể đóng nhanh hộp thoại đang kết nối mạng.
+- **Sharper Quick Settings, balanced Shadow Home & accurate book fonts**: Renders **Quick Settings** with crisper, slightly larger system text; softens bold weight on **Shadow** Home; fixes variable fonts (such as Merriweather) rendering thinner than expected.
+- **Night Mode & 270° landscape touch fixes**: Fixes **Night Mode** rendering on the lower half of the screen and **Quick Settings** touch alignment in 270° landscape; fixes recent-book cover updates and minute-by-minute Home clock refresh.
+- **Smoother reading, AI Voice & Readest Sync 1.0.8**: Faster auto-generated covers and cleaner special-character handling; more responsive **AI Voice Reading (dpVTTS)** on Plus; updates **Readest Sync to 1.0.8** with full multi-page library sync.
+- **Bluetooth stability, battery life & data safety**: More reliable **Bluetooth page-turners** and Bluetooth audio (Plus); smoother wake-up and better standby battery life; safer settings/backup storage, **Wi-Fi Transfer**, **dpStore**, and **OTA** updates; **Back** now cleanly dismisses active network dialogs.
+
+Firmware source commit `e2052804dbfae6fd58125efbd0f425bb3832033c`.
+
 ## dpReader 2.0.6 · Metalio 4.7 (ESP32-S31) · Standard & Plus
 
 - **Tối ưu hóa giao diện hệ thống**: Làm mượt và đen sâu nét chữ trên toàn bộ giao diện Cài đặt, Tập tin, Tủ sách và các trang con (16 mức xám sắc nét thay vì răng cưa); đồng bộ lại cỡ chữ tiêu đề `"Cài đặt"` và tinh chỉnh nhẹ cỡ chữ các dòng tiêu đề cho cân đối, dễ đọc hơn.
