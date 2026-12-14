@@ -1,189 +1,188 @@
-# dpReader — Chương mới cho máy đọc sách Metalio
-
-**Tiếng Việt** · [English](README.en.md) · [English overview](#english-overview)
-
 <p align="center">
-  <a href="https://dpreader.pages.dev/"><img src="https://img.shields.io/badge/Web%20Flash-C%C3%A0i%20ngay%20tr%C3%AAn%20tr%C3%ACnh%20duy%E1%BB%87t-D52843?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Mở Web Flash để cài dpReader"></a>
-  <a href="https://github.com/dephia31/dpReader31/releases/tag/v2.0.7-vn"><img src="https://img.shields.io/badge/dpReader-2.0.7-222?style=for-the-badge&amp;logo=github" alt="dpReader 2.0.7"></a>
+  <img src="web/assets/dpreader-logo-red-studio.png" width="220" alt="dpReader">
 </p>
 
-**Cài hoặc cập nhật dpReader ngay trên Chrome hoặc Edge.** Kết nối Metalio bằng cáp USB-C có truyền dữ liệu rồi mở Web Flash. Bạn có thể nạp trực tiếp từ trình duyệt.
-
-| <a href="web/assets/home-full.webp"><img src="docs/screenshots/interface/readme/home-full.png" width="170" height="255" alt="Đầy đủ"></a> | <a href="web/assets/home-love-book.webp"><img src="docs/screenshots/interface/readme/home-love-book.png" width="170" height="255" alt="I Love Book"></a> | <a href="web/assets/home-new.webp"><img src="docs/screenshots/interface/readme/home-new.png" width="170" height="255" alt="New Home"></a> | <a href="docs/screenshots/interface/library.png"><img src="docs/screenshots/interface/readme/library.png" width="170" height="255" alt="Tủ sách"></a> |
-| :---: | :---: | :---: | :---: |
-| Đầy đủ | I Love Book | New Home | Tủ sách |
-
-## dpReader 2.0.7
-
-Firmware đọc EPUB và TXT dành cho **Metalio E-Ink 4 Plus 4,7 inch** (`metalio4.7`, ESP32-S31, flash 16 MB).
-
 <p align="center">
-  <img src="docs/screenshots/showcase/hero.jpg" width="460" alt="dpReader trên Metalio E-Ink 4 Plus">
+  <strong>English</strong> · <a href="README.vi.md">Tiếng Việt</a>
 </p>
 
-[Web Flash](https://dpreader.pages.dev/) · [Tải firmware 2.0.7](https://github.com/dephia31/dpReader31/releases/tag/v2.0.7-vn)
-
-### Điểm mới trên 2.0.7
-
-- **Cải thiện độ nét Cài đặt nhanh, giao diện Shadow & font sách**: Nâng cấp chữ trên bảng **Cài đặt nhanh** sắc nét và to hơn; làm dịu nét chữ đậm trên giao diện Trang chủ **Shadow**; khắc phục lỗi font sách bị mảnh nét (giữ đúng độ đậm chuẩn của các font đa nét như Merriweather).
-- **Sửa hiển thị Chế độ tối & cảm ứng xoay ngang 270°**: Khắc phục lỗi thiếu nét phần dưới màn hình ở **Chế độ tối** và lỗi lệch vùng chạm **Cài đặt nhanh** khi xoay ngang 270°; sửa tự động cập nhật bìa sách gần đây và đồng hồ trên Trang chủ.
-- **Tối ưu đọc sách, Giọng đọc AI & Readest Sync 1.0.8**: Dựng bìa sách tự động nhanh hơn, xử lý chuẩn ký tự đặc biệt; tăng tốc độ phản hồi **Giọng đọc AI (dpVTTS)** trên bản Plus; cập nhật **Readest Sync 1.0.8** hỗ trợ đồng bộ đầy đủ danh sách sách nhiều trang.
-- **Ổn định Bluetooth, tiết kiệm pin & bảo vệ dữ liệu**: Cải thiện độ ổn định **nút bấm lật trang Bluetooth** và âm thanh Bluetooth (Plus); mở khóa mượt và tiết kiệm pin chờ hơn; tăng cường an toàn lưu cài đặt, sao lưu, **Truyền sách Wi-Fi**, **dpStore** và cập nhật **OTA**; bấm **Quay lại** có thể đóng nhanh hộp thoại đang kết nối mạng.
-
-### Điểm mới trên 2.0.6
-
-- **Tối ưu hóa giao diện hệ thống**: Làm mượt và đen sâu nét chữ trên toàn bộ giao diện Cài đặt, Tập tin, Tủ sách và các trang con (16 mức xám sắc nét); đồng bộ lại cỡ chữ tiêu đề `"Cài đặt"` và tinh chỉnh nhẹ cỡ chữ các dòng tiêu đề cho cân đối, dễ nhìn hơn.
-- **Phản hồi nhanh hơn trong menu đọc sách**: Tăng tốc độ đáp ứng khi chạm các mục cài đặt và công cụ ngay trong lúc đọc sách.
-- **Kiểu màn hình khóa mới `Nguyên bản tràn viền`**: Hiển thị trọn vẹn ảnh bìa sách đang đọc ở 16 mức xám nguyên bản (không chữ, không khung phủ) trong mục *Bìa sách đang đọc*, rút ngắn thời gian vào màn hình khóa và tự động dựng bìa thay thế cho sách TXT/EPUB không có bìa.
-
-### Điểm mới trên 2.0.5
-
-- **Nét chữ mặc định mới `dpMetal spBold` & `dpMetal DarkS`**: Đặt **`dpMetal spBold`** làm mặc định ban đầu (nét đậm sắc, chuyển trang êm mắt và lật nhanh); thay `dpMetal Dark` bằng **`dpMetal DarkS`** giúp chữ đen sâu sắc nét, nền sạch dịu mắt và sửa lỗi chọn `dpMetal White` bị quay về mặc định khi khởi động lại.
-- **Nâng cấp hiệu ứng lật trang `Sóng Nhanh` và `Sóng Trắng Vỗ Bờ`**: Làm mịn làn sóng chuyển trang tự nhiên hơn và cân chỉnh độ sắc nét viền chữ khi lật trang.
-- **Sửa lỗi làm mới 8 trang & chữ in đậm trên `Shadow`**: Tuân thủ đúng chu kỳ làm mới toàn trang đã chọn (20, 30 hoặc Tắt) khi bật đèn nền cao; sửa lỗi nhòe chữ in đậm trên **Shadow**, ổn định Tủ sách và mở rộng bộ đệm **Kho ứng dụng (`dpStore`)**.
-
-### Điểm mới trên 2.0.4
-
-- **Tối ưu tốc độ chuyển trang & tải ảnh bìa trên Tủ sách**: Tăng tốc rõ rệt thao tác lật trang và tải ảnh bìa trong **Tủ sách** nhờ tận dụng cache ảnh bìa 96 bìa trên RAM, luồng làm mới nhanh vi sai (giữ cố định thanh điều hướng đáy), hoãn ghi bộ đệm khi lật nhiều trang liên tiếp và nạp lại đầy đủ ảnh bìa khi từ sách quay về Tủ sách — vẫn giữ nguyên độ sắc nét ảnh bìa và không chạy ngầm gây hao pin.
-- **Công suất đèn nền 3 mức**: Hỗ trợ tùy chọn **Công suất đèn** (nổi bật trong *Cài đặt → Hiển thị → Đèn nền & Rung*) với 3 mức **Mức 0 (Mặc định)**, **Mức 1 (Sáng hơn)** và **Mức 2 (Sáng mạnh)** giúp tăng độ sáng tối đa khi đọc ban ngày mà vẫn giữ ánh sáng dịu mắt ở mức thấp ban đêm.
-
-### Điểm mới trên 2.0.3
-
-- **Tăng mức sáng đèn nền với 3 mức Công suất đèn**: Thêm tùy chọn **Công suất đèn** (nổi bật nền đen chữ trắng trong *Cài đặt → Hiển thị → Đèn nền & Rung*) với 3 mức **Mức 0 (Mặc định)**, **Mức 1 (Sáng hơn)** và **Mức 2 (Sáng mạnh)** giúp đọc ban ngày rõ nét hơn, vẫn giữ nguyên đường cong gamma dịu mắt ở mức sáng thấp.
-- **Tối ưu tốc độ quay về Trang chủ & tinh gọn Cài đặt**: Cache nền giao diện **Shadow**, tối ưu dựng bóng đổ/ảnh bìa, bỏ đọc tệp thừa và tăng tốc CPU + chuẩn bị nguồn màn hình sớm khi chuyển từ *Cài đặt / Tập tin / Tủ sách* về **Trang chủ** giúp thao tác mượt mà hơn hẳn. Làm nổi bật mục **Giao diện**, chuyển sang trang danh sách kèm chú thích ngắn, lồng chọn phong cách **Shadow** (*Khung cửa sổ / Nắng chiều*) vào ngay trong mục Shadow và tinh gọn trang **Đèn nền & Rung**.
-
-### Điểm mới trên 2.0.2
-
-- **Khắc phục sạc chậm ~1W & ổn định dòng sạc**: Sửa thứ tự ghi cặp thanh ghi dòng sạc để đạt mức sạc chuẩn ổn định, tự khôi phục giới hạn dòng sạc khi cắm cáp nếu bị trôi và bổ sung thông tin bộ sạc vào tệp nhật ký lỗi.
-- **Nâng cấp giao diện `Shadow` (`Khung cửa sổ` & `Nắng chiều`)**: Hiển thị thêm dòng **`Đã đọc X cuốn sách`** (tính cho sách đã đọc `≥ 99%`) trên cả hai phong cách `Shadow`; cân đối lại khoảng trống và đẩy cụm **Đọc gần đây** xuống gọn gàng ở **Khung cửa sổ**; bổ sung khối trích dẫn in đậm nghiêng mặc định theo **Chữ ký thanh trạng thái** và tăng đậm bóng đổ bìa sách ở **Nắng chiều**.
-- **Công tắc bật/tắt chữ ký thanh trạng thái**: Thêm tùy chọn **Hiện chữ ký thanh trạng thái** trong *Cài đặt → Cá nhân hóa*, đồng bộ ẩn/hiện chữ ký trên thanh trạng thái, khối trích dẫn ở **Shadow — Nắng chiều** và **Nhật Ký**.
-
-### Điểm mới trên 2.0.1
-
-- **Hai giao diện Trang chủ mới (`Shadow` & `Nhật Ký`) và bộ mặc định mới**: Bổ sung giao diện **Shadow** (gồm 2 phong cách **Khung cửa sổ** và **Nắng chiều** tùy chọn trong *Cá nhân hóa*) và giao diện **Nhật Ký** (tiện ích nhanh, tủ sách và kệ sách đọc gần đây). Cài mới hoặc khôi phục cài đặt gốc trên bản Đầy đủ/Plus sẽ dùng mặc định **Shadow — Khung cửa sổ**, Tủ sách **Ảnh Bìa Lớn** và Màn hình khóa **Ghép bìa — Đặt Lệch** (người dùng vẫn tự do đổi lại trong Cài đặt).
-- **Màn hình khóa mới `Ghép bìa — Đặt Lệch` & tăng tốc tải ảnh bìa**: Thêm kiểu màn hình khóa **Đặt Lệch** (ghép bìa lộn xộn hỗ trợ ngẫu nhiên ảnh bìa, đặt cuốn đang đọc nổi bật phía trên, dải đen đáy hiển thị tên người dùng, `%` pin lúc khóa, số sách, tên sách, thanh tiến độ và tùy chọn ẩn/hiện chữ ký). Tăng tốc đáng kể tốc độ tải ảnh bìa ở Tủ sách lẫn màn hình khóa mà không làm hao thêm pin, đồng thời khắc phục lỗi vỡ hạt/đảo màu ảnh bìa.
-- **Thiết kế mới trang Tập tin & nâng cỡ chữ toàn hệ thống**: Làm mới trang **Tập tin** cho mọi giao diện — chạm trực tiếp ô thẻ nhớ để duyệt tập tin, thêm 4 lối tắt nhanh (**Sách**, **Ảnh**, **Font**, **Lockscreen**), nút **Tiện Ích** và khu truyền tệp rõ ràng; đổi nút Tập tin trên thanh dock mặc định thành **Kho tiện ích**; nâng cỡ chữ dễ đọc trên trang Tập tin, Cài đặt và các giao diện Trang chủ.
-- **Tối ưu hiển thị chữ đọc sách & tiết kiệm pin khi bật đèn nền**: Khôi phục nét chữ **dpMetal White** ở vị trí đầu danh sách (mặc định vẫn là **dpMetal Bold**); tự cân bằng cỡ chữ hiển thị giữa các phông chữ khác nhau để giãn dòng hài hòa hơn; cải thiện căn đều hai bên giảm khoảng trống thưa giữa các từ; bật **Ngủ nhẹ tự động** khi đọc có đèn nền (không nhấp nháy đèn) giúp kéo dài thời lượng pin ban đêm.
-
-### 1. Khung viền trang sách nghệ thuật (8 kiểu) & Tùy chỉnh lề tới khung
+<h1 align="center">dpReader — Reading reinvented, flashed straight from your browser</h1>
 
 <p align="center">
-  <img src="docs/screenshots/showcase/page-borders.jpg" width="680" alt="Khung viền trang sách 8 kiểu (mặc định Vân mây Như Ý) và chỉnh lề tới khung">
+  Open-source EPUB &amp; TXT firmware engineered for <strong>Metalio 4.7</strong> (<code>ESP32-S31</code>, 16 MB flash): crisp <strong>dpMetal</strong> text rendering, <strong>Lua 5.4 dpStore</strong> mini-apps, offline <strong>dpVTTS</strong> neural speech, an in-book <strong>AI Assistant</strong>, and multi-tier battery optimization.
 </p>
-
-- **8 mẫu khung viền đen đậm sắc nét**: Chọn trực tiếp trong **Công cụ đọc sách → Phông chữ → Tùy chỉnh → Khung viền trang**, gồm **Không viền**, **Cổ điển**, **Hoa lá**, **Hoài cổ**, **Hiện đại**, **Bo góc mềm**, **Vân mây Như Ý** (mặc định) và **Art Deco** — hiển thị sắc nét mà vẫn giữ nguyên tốc độ lật trang nhanh.
-- **Chỉnh riêng lề tới khung & bảo vệ viền khi xem ảnh**: Tùy chỉnh độc lập **Lề trái / phải** và **Lề trên / dưới** (`10–58 px`) giữa nội dung sách và khung viền; tự động giữ nguyên khung viền khi trang sách có ảnh minh họa hoặc khi xoay ngang màn hình.
-
-### 2. Màn hình khóa mới: Ghép bìa Tủ sách (5 kiểu, gồm Bàn Sách & Vòng Tròn) & Bìa sách đang đọc (B1/B3)
 
 <p align="center">
-  <img src="docs/screenshots/showcase/lock-collage.jpg" width="680" alt="Màn hình khóa Ghép bìa Tủ sách — Mẫu C3 & C4">
+  <a href="https://dpreader.pages.dev/?lang=en"><img src="https://img.shields.io/badge/Web%20Flash-Install%20from%20Browser-D52843?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Open dpReader Web Flash"></a>
+  <a href="https://github.com/dephia31/dpReader31/releases/tag/v2.0.7-vn"><img src="https://img.shields.io/badge/dpReader-2.0.7-14131c?style=for-the-badge&amp;logo=github" alt="dpReader 2.0.7"></a>
+  <a href="https://dpreader.pages.dev/voices.html?lang=en"><img src="https://img.shields.io/badge/Voices%20%26%20AI-Setup%20Guide-2b2636?style=for-the-badge" alt="dpVTTS Voices & AI Setup Guide"></a>
 </p>
 
-- **Ghép bìa Tủ sách**: Dựng ảnh nhanh hơn, hỗ trợ **5 phong cách** (**C1**, **C3**, **C4**, **Bàn Sách** và **Vòng Tròn**). Chọn tới **48 cuốn sách**, 3 mật độ bìa, sắp xếp theo **Gần đây / Xáo mỗi lần khóa / Ngẫu nhiên cố định**, kèm nút **Xáo lại** chớp phản hồi và đếm `#N`.
+| Pillar | Highlight |
+| :--- | :--- |
+| **dpMetal + PIE SIMD** | Crisp 4-level ink (`dpMetal spBold` default) & smooth water-wave page turns on Core 1 |
+| **Offline dpVTTS & Bluetooth** | 4 Vietnamese & bilingual neural voices (`0.9x`–`1.75x`) & screen-off Pocket Listen mode (Plus) |
+| **dpStore Mini-Apps (Lua 5.4)** | Readest Cloud 2-way sync, offline Vietnamese Lunar Calendar & 0 B RAM release on exit |
+| **Deep Power Optimization** | 40 MHz DFS idle clock, USB PHY suspend on battery, Light Sleep → Deep Sleep → Scheduled Off |
+
+---
+
+## Multiple Home Styles Built for E-Ink
+
+Switch instantly anytime under **Settings → Personalization → Theme** — from the atmospheric **Shadow Home** (default on Standard & Plus) to distraction-free **I Love Book**:
+
+| Shadow · Window (Default) | Shadow · Afternoon Sun | Journal |
+| :---: | :---: | :---: |
+| <img src="web/assets/home-shadow-window.webp" width="210" alt="Shadow Home · Window Light (Default)"> | <img src="web/assets/home-shadow-sunset.webp" width="210" alt="Shadow Home · Afternoon Sun"> | <img src="web/assets/home-journal.webp" width="210" alt="Journal Home"> |
+| PSRAM-cached static background, bilingual date header, recent books strip, and 4-tab dock. | Large reading percentage, finished book counter (`>= 99.99%`), and your status quote block. | Date badge, high-contrast Continue Reading card, 4 quick utility slots, and floating pill dock. |
+
+| Full Dashboard | New Home | I Love Book |
+| :---: | :---: | :---: |
+| <img src="web/assets/home-full.webp" width="210" alt="Full Home Dashboard"> | <img src="web/assets/home-new.webp" width="210" alt="New Home"> | <img src="web/assets/home-love-book.webp" width="210" alt="I Love Book"> |
+| Continue Reading card, daily goal ring, 4 customizable shortcut slots (14 actions + pinned Mini-Apps). | Centered book cover, prominent Continue Reading pill, 7-day streak bar, and swipe-up quick menu. | Classic direct-to-reader layout, lightweight folder browser, no heavy shelf chrome, 2-button dock. |
+
+---
+
+## Complete Firmware Capabilities (7 Pillars)
+
+### 01 · Display & Reader Engine (`dpMetal`)
 
 <p align="center">
-  <img src="docs/screenshots/showcase/lock-currentbook.jpg" width="680" alt="Màn hình khóa Bìa sách đang đọc — Mẫu B1 & B3">
+  <img src="web/assets/feature-reader-dpmetal.webp" width="240" alt="dpMetal Reader with Woodcut Border">
 </p>
 
-- **Bìa sách đang đọc**: Hiển thị bìa cuốn sách đang đọc, tên chương, thanh tiến độ `%` và chữ ký cá nhân theo 2 kiểu: **B1** (thẻ nổi bo góc) và **B3** (dải thông tin tối bán trong suốt + dải chữ ký đen đặc sát đáy).
+Dual-core E-Ink pipeline using **Core 1 RISC-V PIE SIMD** acceleration for fast, crisp page turns without constant full-screen flashes on the 4.7" 1216×684 panel, backed by a 4-slot SD layout cache and PSRAM next-chapter pre-layout:
 
-### 3. Chữ siêu nét như in giấy: `dpMetal Core`, `dpMetal Bold`, `dpMetal Dark` & `dpMetal Dark 2`
+- **5 Text Rendering Modes**: `dpMetal spBold` (default), `dpMetal Bold`, `dpMetal DarkS`, `dpMetal White` (16-level grayscale AA), and Pure Monochrome (1-bit).
+- **Water-Wave Turns & Night Mode**: Fast Wave, Silk Wave, plus dedicated Night Mode eliminating 6-page white flashes.
+- **27 Page Borders & 4 Reading Guides**: 11 vector + 16 full-bleed woodcut borders, 4 line guides, independent inner margins, and automatic frontlight-adaptive emboldening.
+- **360° Rotation & Smart Headings**: Rotate `0°`/`90°`/`180°`/`270°` (button or two-finger twist), smart centered chapter title split, and instant EPUB/TXT chapter pre-layout.
+
+### 02 · Bookshelf, Notes & Reading Stats
 
 <p align="center">
-  <img src="docs/screenshots/showcase/dpmetal-macro.jpg" width="680" alt="Cận cảnh độ nét chữ dpMetal trên màn hình E-Ink">
+  <img src="web/assets/feature-library.webp" width="220" alt="dpReader Bookshelf">
+  <img src="web/assets/feature-stats.webp" width="220" alt="dpReader Reading Statistics">
 </p>
 
-- **Chữ đen sâu, hết bạc màu cuối lượt quét**: Tinh chỉnh các dạng sóng `GC48`, `GC36`, `GL37` và `22 pha` kết hợp tăng tốc **Core 1 RISC-V PIE SIMD**, giữ lực kéo đen sâu ngay cả với nét chữ mảnh.
-- **Chế độ `dpMetal Dark` & `dpMetal Dark 2`**: Giữ nguyên nét thanh thoát của `dpMetal Core` với lật trang nhanh 22 pha (`dpMetal Dark` kéo đen sâu; `dpMetal Dark 2` nét đều sắc nét, hạn chế bệt mực), kèm tùy chọn bật/tắt tự động tăng độ đậm khi bật đèn nền sáng cao.
-- **`dpMetal Bold` & chữ nhãn giao diện sắc mịn**: Nét chữ đen đậm đồng đều ở mọi cỡ chữ, không nháy đen cuối lượt lật trang; toàn bộ menu đọc sách, Mục lục, popup chọn và Quick Setting dùng raster `dpMetal Bold`.
-- **Mặc định tối ưu**: Giữ **`dpMetal Core`** làm mặc định, tự động bật **Chữ cái đầu đoạn lớn (`Lớn · Nhô lên`)** và tắt mặc định **Phông chữ nhúng trong sách**.
+Bookshelf scans once and caches covers and progress in PSRAM — zero background battery drain while browsing your library:
 
-### 4. Sóng nước 2 lựa chọn (22 pha & 37 pha), tối ưu SRAM & vuốt mép trái quay lại
+- **4 Shelf Styles & Completed Badges**: Large Cover, Grid, List, and Compact views; books `>= 99.99%` automatically show the **Completed** badge synced with Readest.
+- **Smart Organization**: Filter by Author, Folder, Favorites, live Search, or Bulk Manage (clear progress, remove from shelf, delete files).
+- **Long-Press Notes & Offline Dictionary**: Highlight text, add notes, open inline footnotes, search full book (accented & accent-insensitive Vietnamese), and look up **StarDict** dictionaries offline.
+- **Reading Goals & Streak Matrix**: Daily reading goal (`5–180 min`), monthly streak calendar, and 7-day / 30-day reading time charts.
+
+### 03 · `dpStore` Mini-Apps (`Lua 5.4`)
 
 <p align="center">
-  <img src="docs/screenshots/showcase/menus.jpg" width="680" alt="Menu đọc sách phản hồi nhanh và chọn hiệu ứng lật trang">
+  <img src="web/assets/feature-dpstore.webp" width="220" alt="dpStore Readest Sync">
+  <img src="web/assets/feature-lunar.webp" width="220" alt="Vietnamese Lunar Calendar Mini-App">
 </p>
 
-- **2 lựa chọn hiệu ứng Sóng nước**: Chọn **Sóng nước nhanh (22 pha)** để ưu tiên tốc độ, hoặc **Sóng nước mượt (37 pha)** để chuyển trang êm dịu mà chữ vẫn đen sâu.
-- **Tối ưu SRAM nội bộ & an toàn nguồn**: Đặt dữ liệu ngắt I2C, cảm ứng, bộ mở rộng I/O và gia tốc kế vào SRAM nội bộ (`CONFIG_I2C_ISR_IRAM_SAFE=y`); tự động lưu tiến độ, đồng bộ thẻ SD và tắt nguồn an toàn khi pin cạn; tắt sạch I/O, rung và xung màn hình khi ngủ sâu.
-- **Menu đọc sách tải nhanh & vuốt mép trái quay lại**: Đóng/mở đồng thời thanh công cụ trên & dưới trong một lượt quét duy nhất; **vuốt phải từ mép trái** để quay lại trong toàn bộ menu đọc sách (dọc & ngang) và Mục lục.
+Mini-apps run strictly inside a **512 KiB PSRAM sandbox** and release 100% of memory and network resources the moment you exit:
 
-### 5. Quick Setting & Đèn nền sáng dần êm mắt
+- **Readest Sync (`v1.0.10`)**: 1-tap QR pairing for Session + CrossPoint KOSync, browse cloud EPUBs, download straight to microSD, and 2-way sync reading progress & **Completed** status.
+- **Vietnamese Lunar Calendar**: 100% offline astronomical calculation (UTC+7) with Can Chi, 24 solar terms, Auspicious Hours, and interactive month grid.
+- **Pin & Online Catalog**: Pin any mini-app directly to Home shortcut slots and install verified SHA-256 updates online.
+
+### 04 · Plus Edition · Offline `dpVTTS` & Bluetooth Audio
 
 <p align="center">
-  <img src="docs/screenshots/showcase/quick-settings.jpg" width="460" alt="Quick Setting 10 nút và 3 chế độ đèn nền tùy biến">
+  <img src="web/assets/feature-tts-pocket.webp" width="240" alt="Offline dpVTTS Reader and Pocket Listen Mode">
 </p>
 
-- Kéo từ cạnh trên để mở **Quick Setting** với **10 nút bật/tắt nhanh**, **3 cấu hình đèn nền** (đổi tên được bằng tiếng Việt UTF-8) và **2 thanh trượt độ sáng / nhiệt màu**.
-- Đèn nền **sáng dần mềm mại (soft-start)** đồng nhất khi thức từ cả **Light Sleep** và **Deep Sleep**.
+Quantized int8 VITS speech synthesis running directly in PSRAM with RISC-V PIE acceleration — natural Vietnamese & English reading anywhere with zero internet:
 
-### 6. Tìm kiếm tiếng Việt trong sách, Mục lục thông minh & Kết nối
+- **4 Neural Voice Packs**: Female Vietnamese & bilingual Vietnamese–English (`M`/`S` sizes), adjustable speed `0.9x`–`1.75x`, sleep timer, and soft volume limiter.
+- **Paragraph Tracking & Docked Player**: Smoothly underlines the spoken paragraph, hides footer clutter, and auto-advances across chapters.
+- **Pocket Listen Mode**: Turns off the frontlight and locks touch wake to only the Unlock button region to eliminate accidental pocket taps.
+- **Speaker or Bluetooth Headphones**: Switch cleanly between built-in speaker and BT headphones with automatic 5-minute idle disconnect.
+
+### 05 · AI Assistant & Push-to-Talk Voice
 
 <p align="center">
-  <img src="docs/screenshots/showcase/search-toc.jpg" width="680" alt="Tìm kiếm trong sách tiếng Việt và Mục lục">
+  <img src="web/assets/feature-ai-notes.webp" width="240" alt="AI Assistant and Push-to-Talk">
 </p>
 
-- **Tìm kiếm nội dung trong sách (TXT & EPUB)**: Hỗ trợ tiếng Việt có dấu và không dấu, lưu từ khóa gần đây, nút **Dừng & xem kết quả** tức thì, tìm nhanh từ menu chọn chữ.
-- **Mục lục cha–con & nhảy theo phần trăm (%)**: Hỗ trợ đầy đủ cả hướng dọc và xoay ngang.
-- **Kết nối đa dạng**: **KOSync**, duyệt kho sách **OPDS**, truyền sách qua **Wi-Fi / Hotspot / USB**, điều khiển **nút lật trang Bluetooth** (kể cả **JX-11**) và **Góp ý & Báo lỗi** trực tuyến.
+Completely **OFF by default** (`0 RAM`, `0 battery`). When enabled, Wi-Fi stays off until needed and closes immediately on exit or lock:
 
-### 7. Đọc sách ngoại tuyến `dpVTTS` & Tai nghe Bluetooth (bản Plus)
+- **5 AI Providers & Presets**: Gemini Native (with optional Google Search Grounding), Groq, OpenRouter, OpenAI, and local Ollama LAN — each keeping its own saved API key.
+- **In-Book Lookup & Vocab Log**: Long-press any passage to Explain, Translate to Vietnamese, Learn Vocabulary (IPA + example), or Summarize, and save to `ai-vocab.txt`.
+- **Spoiler-Free Story Catch-Up**: Builds a multi-chapter snapshot strictly up to your exact current page so AI never spoils upcoming chapters.
+- **Voice Push-to-Talk (Plus Edition)**: Hold the side AI key (`GPIO61`) or tap Speak to ask by voice and hear answers read aloud via `dpVTTS`.
+
+### 06 · Quick Settings, Controls & Deep Battery
 
 <p align="center">
-  <img src="docs/screenshots/showcase/dpvtts-audio.jpg" width="680" alt="Đọc sách nói ngoại tuyến dpVTTS với gạch chân đoạn đang đọc, thanh điều khiển nổi và cài đặt tai nghe Bluetooth">
+  <img src="web/assets/feature-quick-sync.webp" width="240" alt="Quick Settings and Dual-Tone Frontlight">
 </p>
 
-- **Đọc sách tiếng Việt & tiếng Anh ngoại tuyến**: Phát trực tiếp qua loa ngoài hoặc tai nghe Bluetooth không cần Internet, hỗ trợ các mức tốc độ **`0.9x`–`1.75x`**, hẹn giờ tắt, chuyển câu, gạch chân liền mạch dưới từng dòng của đoạn đang đọc và chế độ **Nghe bỏ túi** tắt màn hình siêu tiết kiệm pin.
-- **Tối ưu pin Bluetooth & tải giọng đọc nhanh qua QR**: Tự động giải phóng kết nối chờ Bluetooth khi hủy quét/rảnh hoặc dừng nghe; trang **Âm thanh & Tai nghe BT** tích hợp sẵn mã QR tải bộ giọng đọc Voices tại [Web Flash · Voices](https://dpreader.pages.dev/voices.html).
+- **Quick Settings & Daily Light Schedule**: Swipe down from the top edge for 10 quick toggles, separate Cold/Warm sliders, 3 presets, and automatic daily frontlight schedules.
+- **BLE Remotes & Custom Controls**: Pair Bluetooth page turners with key learning and 3-phase pointer deduplication; customize 7 hardware keys, 5 reading gestures, and AI Action Menu.
+- **6 Cover-Collage Lock Screens**: Display 6 creative collage layouts (including Asymmetric Collage) or Pure Full Cover in 16-level grayscale while locked.
+- **Multi-Tier Power Saving**: Idle drops CPU to 40 MHz DFS, suspends USB PHY on battery, escalates Light Sleep → Deep Sleep → Scheduled Power-Off, and backs up config separately from progress.
 
-### 8. Trợ lý AI tra cứu trong sách & Đàm thoại giọng nói
+### 07 · Transfer, Sync & Over-the-Air Updates
 
-<p align="center">
-  <img src="docs/screenshots/showcase/ai-assistant.jpg" width="680" alt="Trợ lý AI giải thích đoạn văn trong sách và đàm thoại giọng nói Push-to-Talk trên bản Plus">
-</p>
+- **Wi-Fi LAN & Direct Hotspot**: Send books, fonts, or voices wirelessly from phone or laptop via `dpreader.local` or direct QR hotspot.
+- **USB Mass Storage**: Switch directly into USB disk mode on-device to mount the microSD card on macOS, Windows, or Linux.
+- **OPDS & KOSync 2-Way**: Browse Calibre-Web OPDS catalogs directly on the e-reader and sync KOReader progress with conflict protection.
+- **Wi-Fi OTA & Online Fonts**: Check and install official Standard/Plus updates or browse online Vietnamese fonts directly on the device.
 
-- **Tra cứu trực tiếp đoạn văn đang chọn**: Hỗ trợ **Giải thích**, **Dịch Việt**, **Học từ**, **Tóm tắt** và lưu nhanh thành **Ghi chú** / **Sổ từ** trong sách; bổ sung **Nhắc lại mạch truyện** (**Tóm tắt đến đây**, **Nhắc nhân vật**) không làm lộ tình tiết phần sau.
-- **Đàm thoại giọng nói Push-to-Talk (bản Plus) & tiết kiệm pin Wi-Fi**: Nhấn giữ phím AI để đặt câu hỏi bằng giọng nói và nghe AI đọc trả lời; Wi-Fi chỉ bật trong phiên hỏi đáp và tự ngắt ngay lập tức khi thoát hoặc khóa màn hình.
+---
 
-## Chọn phiên bản và giao diện
+## Standard vs Plus
 
-<p align="center">
-  <img src="docs/screenshots/showcase/editions.jpg" width="760" alt="Ba giao diện trang chủ Full Home, Love Book và New Home">
-</p>
+Both editions share the exact same **dpMetal** reading engine, **Shadow Home**, **dpStore** mini-apps, text **AI Assistant**, and deep battery optimizations. **Plus** (default on Web Flash) unlocks audio hardware & voice features:
 
-- **Standard** gồm đầy đủ Tủ sách dạng bìa, tìm kiếm, sách yêu thích, lịch sử, trình đọc EPUB/TXT, trợ lý AI (nhập văn bản) và hỗ trợ đủ các kiểu trang chủ (**Đầy đủ**, **I Love Book**, **New Home**).
-- **Plus** kế thừa toàn bộ tính năng của **Standard** và bổ sung **đọc sách ngoại tuyến tiếng Việt & tiếng Anh** qua loa ngoài / tai nghe Bluetooth cùng **hỏi đáp AI bằng giọng nói**.
-- **Giao diện Trang chủ**: Cả **Standard** và **Plus** đều giữ đầy đủ **Đầy đủ**, **I Love Book** và **New Home**. Chạm **Đọc tiếp** để mở sách hoặc chạm vùng **Hôm nay** để xem thống kê. Chọn tại **Cài đặt → Cá nhân hóa → Giao diện**.
+| Feature | Standard (`-vn`) | Plus (`-plus-vn`) — *Default* |
+| :--- | :---: | :---: |
+| `dpMetal` + Core 1 PIE SIMD text rendering | ✓ | ✓ |
+| All Home styles (Shadow, Journal, Full, New, Love Book) & 4 Shelf styles | ✓ | ✓ |
+| `dpStore` Mini-Apps (Readest Sync, Lunar Calendar) | ✓ | ✓ |
+| Text AI Assistant, StarDict, KOSync, OPDS, BLE Remotes | ✓ | ✓ |
+| Offline `dpVTTS` neural reading (4 VI & VI-EN voices) + Pocket Listen | — | ✓ |
+| Bluetooth headphone audio + Push-to-Talk Voice AI (`GPIO61`) | — | ✓ |
 
-## Đọc sách và theo dõi tiến độ
+---
 
-Tùy chỉnh phông chữ, cỡ chữ, lề, giãn dòng và phím lật trang. Màn **Thống kê đọc sách** hiển thị số phút hôm nay, thời gian và số ngày đọc trong tháng, tổng thời gian và biểu đồ bảy ngày. Đặt số phút muốn đọc mỗi ngày trong **Mục tiêu đọc**.
+## Offline Voices Pack & AI Setup Guide
 
-<p align="center">
-  <img src="docs/screenshots/interface/reading-statistics.png" width="190" alt="Thống kê đọc sách">
-  <img src="docs/screenshots/interface/welcome.png" width="160" alt="Welcome và chọn ngôn ngữ">
-</p>
+Download all 4 natural offline Vietnamese & Vietnamese–English `.vtts` voice models (or individual files + `lex_en.bin`) and follow the step-by-step guide to install voices or configure your AI API key:
 
-## Cài đặt và cập nhật
+- **[Open Voices Pack & AI Setup Guide →](https://dpreader.pages.dev/voices.html?lang=en)**
+- **[Download Full Voices Pack (`dpReader-voices-vtts.zip` · 7.5 MB)](https://dpreader.pages.dev/voices/dpReader-voices-vtts.zip)**
 
-1. Sao lưu cấu hình ra microSD. Nếu có thể cần quay về 1.5.1, giữ riêng bản sao lưu trước khi nâng cấp. Bản sao lưu có lựa chọn ngôn ngữ của 1.5.2 dùng định dạng V33.
-2. Mở **Web Flash** bằng trình duyệt hỗ trợ Web Serial, kết nối máy bằng cáp USB-C có truyền dữ liệu và chọn **Standard** hoặc **Plus**. Nếu máy không hiện trong danh sách cổng, làm theo hướng dẫn vào BOOT trên trang.
-3. Chọn **Cập nhật ứng dụng** nếu máy đang chạy dpReader 1.4.2 trở lên với bố cục NVS 256 KiB. Chọn **Nạp toàn phần** khi chuyển từ firmware khác, từ 1.4.1 trở xuống hoặc khi cần cứu máy. Nạp toàn phần xóa bộ nhớ trong và giữ nguyên thẻ microSD.
-4. Kiểm tra phiên bản sau khi máy khởi động lại. Với máy đã dùng bố cục tương thích, có thể cập nhật qua Wi-Fi từ 1.4.3 hoặc dùng gói cập nhật microSD.
+---
 
-[Bộ USB Standard](releases/standard/dpReader-metalio47-1.9.9-vn-USB.zip) · [Bộ USB Plus](releases/plus/dpReader-metalio47-1.9.9-plus-vn-USB.zip) · [Hướng dẫn sao lưu](docs/BACKUP_AND_RESTORE.md)
+## Install or Update in 3 Steps
 
-## Chép sách và đổi ngôn ngữ
+1. **Back up settings to microSD** (`Settings → Backup & Restore`) if you are performing a clean install.
+2. **Open [dpReader Web Flash](https://dpreader.pages.dev/?lang=en)** in Chrome, Edge, Opera, or Brave, connect your Metalio 4.7 via a USB-C data cable, and click **Connect Device** (if needed, hold **AI + Power** for 3–5s to enter BOOT mode).
+3. **Choose Edition & Mode**:
+   - **Plus** is selected by default (or choose **Standard**).
+   - **Application update**: For devices already running dpReader `1.4.2` or later (`256 KiB NVS`). Keeps your settings and data.
+   - **Full install**: 16 MB clean image for devices on `1.4.1` or earlier, other firmware, or recovery. Erases internal storage and preserves the microSD card.
 
-Chép EPUB hoặc TXT vào thư mục sách trên microSD hoặc mở **Tệp** để truyền qua Wi-Fi, hotspot hay USB. Có thể duyệt kho OPDS và cài đặt KOSync trong phần kết nối.
+Offline desktop USB bundles & guides:
+- **[Plus USB Bundle (`2.0.7-plus-vn`)](releases/plus/dpReader-metalio47-2.0.7-plus-vn-USB.zip)** · **[Standard USB Bundle (`2.0.7-vn`)](releases/standard/dpReader-metalio47-2.0.7-vn-USB.zip)**
+- **[Backup & Restore Guide (VI)](docs/BACKUP_AND_RESTORE.md)** · **[Detailed Installation Guide (VI)](docs/CAI_DAT.md)**
 
-Màn Welcome cho chọn **Tiếng Việt** hoặc **English** khi cài mới. Đổi ngôn ngữ bất cứ lúc nào tại **Cài đặt → Cá nhân hóa → Ngôn ngữ**. Tên sách, tác giả và nội dung sách hiển thị theo dữ liệu gốc.
+---
 
-[Hướng dẫn cài đặt và sử dụng](docs/CAI_DAT.md) · [Giấy phép](LICENSE) · [Thông báo bên thứ ba](THIRD_PARTY_NOTICES.md)
+## Latest Release: dpReader 2.0.7
 
-## English overview
+- **Sharper Quick Settings, balanced Shadow Home & accurate book fonts**: Crisper, slightly larger Quick Settings text; softened bold weight on Shadow Home; fixes variable fonts (such as Merriweather) rendering thinner than expected.
+- **Night Mode & 270° landscape touch fixes**: Fixes Night Mode rendering on the lower half of the screen, Quick Settings touch alignment in 270° landscape, recent-book cover updates, and minute-by-minute Home clock refresh.
+- **Smoother reading, AI Voice & Readest Sync**: Faster auto-generated covers, cleaner special-character handling, more responsive `dpVTTS` on Plus, and multi-page Readest library sync.
+- **Bluetooth stability, battery life & data safety**: More reliable Bluetooth page-turners and Bluetooth audio (Plus), smoother wake-up, better standby battery life, and safer settings/backup/Wi-Fi Transfer/dpStore/OTA handling.
 
-dpReader is EPUB and TXT reading firmware for the **Metalio E-Ink 4 Plus (4.7-inch, ESP32-S31)**. Version **1.9.2** adds 8 crisp artistic page borders (default **Ruyi Cloud**) with adjustable inner margins, consistent `dpMetal Bold` weight across all frontlight levels, aligned status bar book titles, `0.9x` `dpVTTS` reading speed, and idle Bluetooth audio power savings alongside in-book & voice AI Assistant support. Choose **Standard** for core reading and text AI, or **Plus** for offline TTS and voice AI.
+See the full release history in **[releases/RELEASE_NOTES.md](releases/RELEASE_NOTES.md)** and **[GitHub Releases (`v2.0.7-vn`)](https://github.com/dephia31/dpReader31/releases/tag/v2.0.7-vn)**.
 
-[Read the full English guide](README.en.md) · [Open Web Flash in English](https://dpreader.pages.dev/?lang=en)
+---
+
+## Support & Feedback
+
+- Enjoying dpReader? Support **Mận Quý** with a **[5-star Google Review ↗](https://search.google.com/local/writereview?placeid=ChIJnxRLntTRcDERSv9tI4pc_EQ)** or visit the **[Mận Quý Facebook Page ↗](https://www.facebook.com/nemmanquy)**.
+- Found a bug or have a suggestion? **[Send Feedback & Attach Device Logs →](https://dpreader.pages.dev/?lang=en#feedback)**
+- **[License (Apache-2.0)](LICENSE)** · **[Third-Party Notices](THIRD_PARTY_NOTICES.md)**
