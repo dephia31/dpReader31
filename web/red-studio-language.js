@@ -12,6 +12,18 @@
 
   if (!english) return;
   document.documentElement.lang = "en";
+  document.querySelectorAll("[data-en]").forEach((el) => {
+    el.textContent = el.dataset.en;
+  });
+  document.querySelectorAll("[data-en-html]").forEach((el) => {
+    el.innerHTML = el.dataset.enHtml;
+  });
+  document.querySelectorAll("[data-en-alt]").forEach((el) => {
+    el.alt = el.dataset.enAlt;
+  });
+  document.querySelectorAll("[data-en-caption]").forEach((el) => {
+    el.dataset.caption = el.dataset.enCaption;
+  });
   const copy = new Map(Object.entries({
   "dpReader Metalio Plus Flasher - Trình Nạp Firmware Web": "dpReader Metalio Plus Web Flasher",
   "MỘT KẾT NỐI. MỘT KHỞI ĐẦU MỚI.": "USB FIRMWARE INSTALLER",
@@ -53,6 +65,8 @@
   "Ảnh 16 MB dành cho máy đang dùng 1.4.1 trở xuống, firmware khác hoặc cần cứu máy. Xóa dữ liệu trong máy, giữ thẻ SD.": "16 MB image for 1.4.1 or earlier, other firmware or recovery. Erases internal data and preserves the SD card.",
   "Dành cho máy đã dùng dpReader 1.4.2 trở lên với NVS 256 KiB. Giữ cài đặt và dữ liệu.": "For dpReader 1.4.2 and later with 256 KiB NVS. Keeps settings and data.",
   "Phiên bản để nạp:": "Version to install:",
+  "2.0.7-plus-vn — mới nhất": "2.0.7-plus-vn — latest",
+  "2.0.6-plus-vn — bản chính thức trước": "2.0.6-plus-vn — previous release",
   "2.0.7-vn — mới nhất": "2.0.7-vn — latest",
   "2.0.6-vn — bản chính thức trước": "2.0.6-vn — previous release",
   "2.0.6-vn — mới nhất": "2.0.6-vn — latest",
@@ -68,6 +82,7 @@
   "1.9.9-vn — bản chính thức trước": "1.9.9-vn — previous release",
   "1.9.8-vn — bản chính thức trước": "1.9.8-vn — previous release",
   "1.9.7-vn — bản chính thức trước": "1.9.7-vn — previous release",
+  "1.9.6-vn — mới nhất": "1.9.6-vn — latest",
   "1.9.5-vn — bản chính thức trước": "1.9.5-vn — previous release",
   "1.9.4-vn — bản chính thức trước": "1.9.4-vn — previous release",
   "1.9.3-vn — bản chính thức trước": "1.9.3-vn — previous release",

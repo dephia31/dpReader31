@@ -7,25 +7,320 @@
   <meta http-equiv="Pragma" content="no-cache">
   <meta http-equiv="Expires" content="0">
   <title>dpReader Metalio Plus Flasher - Trình Nạp Firmware Web</title>
-  <link rel="stylesheet" href="red-studio.css?v=16">
+  <link rel="stylesheet" href="red-studio.css?v=17">
 </head>
 <body>
-  <div class="container">
-    <nav id="language-switch" class="language-switch" aria-label="Ngôn ngữ trang">
-      <a id="language-vi" href="?lang=vi" lang="vi">Tiếng Việt</a>
-      <a id="language-en" href="?lang=en" lang="en">English</a>
-    </nav>
-    <header>
-      <div class="brand"><img class="brand-logo" src="assets/dpreader-logo-red-studio.png" width="512" height="176" alt="dpReader"><small>WEB FLASHER</small></div><div class="hero-eyebrow">MỘT KẾT NỐI. MỘT KHỞI ĐẦU MỚI.</div><h1>Sẵn sàng cho chương tiếp theo.</h1>
-      <p>Trình nạp & Nâng cấp Firmware trực tiếp qua cổng USB cho máy đọc sách Metalio 4.7 (ESP32-S31)</p>
-      <div id="browser-warning" class="badge badge-danger" style="display: none;">
-        ⚠️ Trình duyệt của bạn chưa hỗ trợ Web Serial. Vui lòng mở trang này trên Google Chrome, Microsoft Edge, Opera hoặc Brave.
+  <div class="topbar-wrap">
+    <div class="topbar">
+      <a class="topbar-brand" href="#top">
+        <img class="topbar-logo" src="assets/dpreader-logo-red-studio.png" width="512" height="176" alt="dpReader">
+        <span class="topbar-tag">WEB FLASHER</span>
+      </a>
+      <nav class="topbar-nav" aria-label="Điều hướng chính">
+        <a href="#showcase" data-en="Home Layouts">Giao diện</a>
+        <a href="#features" data-en="Features">Tính năng</a>
+        <a href="#editions" data-en="Standard vs Plus">Standard vs Plus</a>
+        <a href="#voices-banner" data-en="Voices &amp; AI">Voices &amp; AI</a>
+        <a href="#feedback" data-en="Feedback">Góp ý</a>
+      </nav>
+      <div class="topbar-actions">
+        <a class="topbar-cta" href="#flasher" data-en="Flash via USB">Nạp USB ngay</a>
+        <nav id="language-switch" class="language-switch" aria-label="Ngôn ngữ trang">
+          <a id="language-vi" href="?lang=vi" lang="vi">Tiếng Việt</a>
+          <a id="language-en" href="?lang=en" lang="en">English</a>
+        </nav>
       </div>
-      <div id="browser-ok" class="badge badge-success">
-        ✓ Trình duyệt hỗ trợ nạp Web Serial trực tiếp
+    </div>
+  </div>
+
+  <main id="top" class="page-shell">
+    <!-- HERO -->
+    <header class="hero-split">
+      <div class="hero-copy">
+        <div class="hero-eyebrow" data-en="FIRMWARE FOR METALIO 4.7 (ESP32-S31)">MỘT KẾT NỐI. MỘT KHỞI ĐẦU MỚI.</div>
+        <h1 data-en="Reading reinvented, flashed straight from your browser.">Trải nghiệm đọc sách sắc nét, nạp thẳng qua USB.</h1>
+        <p class="hero-lead" data-en="dpReader turns the Metalio 4.7 e-reader (ESP32-S31) into a fast, low-power bilingual reader with crisp dpMetal text rendering, Lua 5.4 mini-apps, offline dpVTTS neural voice, and AI assistance.">Firmware mã nguồn mở tối ưu riêng cho Metalio 4.7 (ESP32-S31): hiển thị chữ <strong>dpMetal</strong> sắc nét, kho tiện ích Mini-App, đọc sách giọng Việt ngoại tuyến <strong>dpVTTS</strong>, Trợ lý AI và thời lượng pin sâu.</p>
+
+        <div class="hero-cta-row">
+          <a class="btn btn-primary" href="#flasher" data-en="🔌 Flash Firmware Now">🔌 Nạp Firmware qua USB</a>
+          <a class="btn btn-guide" href="#features" data-en="Explore All Features ↓">Khám phá toàn bộ tính năng ↓</a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <strong data-en="dpMetal + PIE SIMD">dpMetal + PIE SIMD</strong>
+            <span data-en="Crisp 4-level ink &amp; fast water-wave turns">Chữ đen sâu, lật trang mượt Core 1</span>
+          </div>
+          <div class="hero-stat">
+            <strong data-en="Offline dpVTTS &amp; Bluetooth">Đọc sách Offline dpVTTS</strong>
+            <span data-en="4 VI / VI-EN neural voices &amp; Pocket Mode">4 giọng Việt tự nhiên &amp; Nghe bỏ túi</span>
+          </div>
+          <div class="hero-stat">
+            <strong data-en="dpStore Mini-Apps (Lua 5.4)">Kho Tiện Ích dpStore</strong>
+            <span data-en="Readest Cloud Sync &amp; Lunar Calendar">Readest Sync &amp; Lịch Âm Việt Nam</span>
+          </div>
+          <div class="hero-stat">
+            <strong data-en="Deep Power Optimization">Tối ưu Pin đa tầng</strong>
+            <span data-en="40 MHz DFS, Auto Light Sleep, USB Suspend">DFS 40 MHz, Light/Deep Sleep thông minh</span>
+          </div>
+        </div>
+
+        <div id="browser-warning" class="badge badge-danger" style="display: none;">
+          ⚠️ Trình duyệt của bạn chưa hỗ trợ Web Serial. Vui lòng mở trang này trên Google Chrome, Microsoft Edge, Opera hoặc Brave.
+        </div>
+        <div id="browser-ok" class="badge badge-success">
+          ✓ Trình duyệt hỗ trợ nạp Web Serial trực tiếp
+        </div>
+      </div>
+
+      <div class="hero-stage">
+        <img class="hero-device-side hero-device-left" src="assets/home-shadow-sunset.webp" alt="Giao diện Shadow Nắng chiều trên Metalio 4.7" data-en-alt="Shadow Afternoon Sun layout on Metalio 4.7" data-caption="Shadow Home · Nắng chiều" data-en-caption="Shadow Home · Afternoon Sun" data-lightbox loading="eager" decoding="async">
+        <img class="hero-device-main" src="assets/home-shadow-window.webp" alt="Giao diện Shadow Khung cửa sổ mặc định trên Metalio 4.7" data-en-alt="Default Shadow Window Light layout on Metalio 4.7" data-caption="Shadow Home · Khung cửa sổ (Mặc định)" data-en-caption="Shadow Home · Window Light (Default)" data-lightbox loading="eager" decoding="async">
+        <img class="hero-device-side hero-device-right" src="assets/home-journal.webp" alt="Giao diện Nhật Ký trên Metalio 4.7" data-en-alt="Journal Home layout on Metalio 4.7" data-caption="Giao diện Nhật Ký · Tiện ích &amp; Tủ sách" data-en-caption="Journal Layout · Shortcuts &amp; Shelf" data-lightbox loading="eager" decoding="async">
       </div>
     </header>
 
+    <!-- INTERACTIVE HOME & UI SHOWCASE -->
+    <section id="showcase" aria-labelledby="showcase-heading">
+      <div class="section-head">
+        <div class="section-eyebrow" data-en="MULTIPLE HOME STYLES">GIAO DIỆN LINH HOẠT</div>
+        <h2 id="showcase-heading" data-en="Multiple Home styles built for E-Ink">Đa dạng phong cách giao diện ngay trong Cài đặt</h2>
+        <p data-en="Click any tab below to preview how dpReader adapts from the atmospheric Shadow Home to classic distraction-free reading.">Bấm từng thẻ bên dưới để xem giao diện thực tế trên khung máy Metalio 4.7 (bấm vào ảnh để phóng to).</p>
+      </div>
+
+      <div class="showcase-card">
+        <div class="showcase-tabs" role="tablist" aria-label="Chọn giao diện minh họa">
+          <button type="button" class="showcase-tab active" role="tab" aria-selected="true" data-showcase-tab="shadow-window" data-en="Shadow · Window Light">Shadow · Khung cửa sổ</button>
+          <button type="button" class="showcase-tab" role="tab" aria-selected="false" data-showcase-tab="shadow-sunset" data-en="Shadow · Afternoon Sun">Shadow · Nắng chiều</button>
+          <button type="button" class="showcase-tab" role="tab" aria-selected="false" data-showcase-tab="journal" data-en="Journal">Nhật Ký</button>
+          <button type="button" class="showcase-tab" role="tab" aria-selected="false" data-showcase-tab="full" data-en="Full Dashboard">Đầy đủ</button>
+          <button type="button" class="showcase-tab" role="tab" aria-selected="false" data-showcase-tab="new" data-en="New Home">New Home</button>
+          <button type="button" class="showcase-tab" role="tab" aria-selected="false" data-showcase-tab="love" data-en="I Love Book">I Love Book</button>
+          <button type="button" class="showcase-tab" role="tab" aria-selected="false" data-showcase-tab="library" data-en="Library &amp; Stats">Tủ sách &amp; Thống kê</button>
+        </div>
+
+        <div class="showcase-grid">
+          <div>
+            <button type="button" class="device-frame-btn" data-lightbox aria-label="Phóng to ảnh giao diện">
+              <img id="showcase-active-img" src="assets/home-shadow-window.webp" alt="Shadow Home · Khung cửa sổ" data-caption="Shadow Home · Khung cửa sổ (Mặc định)" loading="eager" decoding="async">
+            </button>
+            <div class="zoom-hint" data-en="Click device image to zoom">Bấm vào ảnh máy để phóng to</div>
+          </div>
+          <div class="showcase-info">
+            <h3 id="showcase-active-title">Shadow Home (Mặc định · Khung cửa sổ / Nắng chiều)</h3>
+            <p id="showcase-active-desc">Giao diện mặc định trên bản Đầy đủ và Plus: nền tĩnh lưu cache PSRAM cho tốc độ quay về Home tức thì, hiển thị ngày giờ song ngữ, tổng số sách đã hoàn thành (>= 99.99%), bóng đổ mềm và thanh Dock đen đặc trưng.</p>
+            <div id="showcase-active-chips" class="chip-row">
+              <span>Nền tĩnh PSRAM</span><span>Đếm sách hoàn thành</span><span>Chữ ký trích dẫn</span><span>Window Dock 4 tab</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ALL FIRMWARE FEATURES -->
+    <section id="features" aria-labelledby="features-heading">
+      <div class="section-head">
+        <div class="section-eyebrow" data-en="COMPLETE FIRMWARE CAPABILITIES">TOÀN BỘ TÍNH NĂNG FIRMWARE</div>
+        <h2 id="features-heading" data-en="Everything packed inside dpReader for Metalio 4.7">Chi tiết 7 trụ cột tính năng trên dpReader</h2>
+        <p data-en="From E-Ink waveform engineering on Core 1 RISC-V PIE to offline neural TTS, Lua mini-apps, and multi-channel book transfer.">Từ thuật toán sóng E-Ink độc quyền trên Core 1 RISC-V PIE đến đọc sách giọng Việt offline, Mini-App sandbox và đồng bộ đám mây.</p>
+      </div>
+
+      <div class="features-stack">
+        <!-- Pillar 1 -->
+        <article class="feature-block">
+          <div class="feature-copy-col">
+            <span class="feature-tag" data-en="01 · DISPLAY &amp; READER ENGINE">01 · HIỂN THỊ DPMETAL &amp; TRÌNH ĐỌC SÁCH</span>
+            <h3 data-en="Razor-sharp Vietnamese typography &amp; dpMetal rendering">Chữ sắc nét dpMetal &amp; trình đọc tùy biến sâu</h3>
+            <p class="feature-lead" data-en="Dual-core E-Ink pipeline using Core 1 RISC-V PIE SIMD acceleration for fast, crisp page turns without constant full-screen flashes.">Tối ưu riêng cho tấm nền 4.7" 1216×684: đẩy xung dựng trang qua Core 1 RISC-V PIE SIMD, cache bố cục 4 slot trên SD và dựng trước chương kế tiếp trong PSRAM.</p>
+            <ul class="feature-list">
+              <li data-en-html="<strong>5 Text Rendering Modes:</strong> dpMetal spBold (default), dpMetal Bold, dpMetal DarkS, dpMetal White (16-level gray AA), and Pure Monochrome (1-bit)."><strong>5 Kiểu nét chữ:</strong> dpMetal spBold (mặc định nét chắc), dpMetal Bold, dpMetal DarkS, dpMetal White (16 mức xám mượt) và Đơn Sắc Gốc (1-bit).</li>
+              <li data-en-html="<strong>Water-Wave Turns &amp; Night Mode:</strong> Fast Wave, Silk Wave, plus dedicated Night Mode eliminating 6-page white flashes."><strong>Lật trang Sóng nước &amp; Night Mode:</strong> Sóng Nhanh, Sóng Trắng Vỗ Bờ và Night Mode chuyên dụng hạn chế nháy trắng.</li>
+              <li data-en-html="<strong>27 Page Borders &amp; 4 Reading Guides:</strong> 11 vector + 16 full-bleed woodcut borders, 4 line guides, and automatic frontlight-adaptive emboldening."><strong>27 Khung viền trang &amp; 4 Đường dẫn dòng:</strong> 11 kiểu vector + 16 kiểu khắc gỗ tràn viền; tự động bù nét theo mức đèn nền.</li>
+              <li data-en-html="<strong>360° Rotation &amp; Smart Headings:</strong> Rotate 0°/90°/180°/270° (or two-finger twist), smart centered chapter title split, and instant EPUB/TXT chapter pre-layout."><strong>Xoay 360° &amp; Tách tiêu đề thông minh:</strong> Xoay 4 chiều bằng nút hoặc 2 ngón tay, tự tách số/tên chương căn giữa, lật chương tức thì.</li>
+            </ul>
+          </div>
+          <div class="feature-media-col">
+            <button type="button" class="device-frame-btn" data-lightbox>
+              <img src="assets/feature-reader-dpmetal.webp" alt="Trình đọc dpMetal với khung viền khắc gỗ" data-en-alt="dpMetal reader with woodcut border" data-caption="Trình đọc dpMetal + Khung viền khắc gỗ" data-en-caption="dpMetal Reader + Woodcut Border" loading="lazy" decoding="async">
+            </button>
+            <div class="zoom-hint" data-en="Click to inspect full-size">Bấm ảnh để xem chi tiết</div>
+          </div>
+        </article>
+
+        <!-- Pillar 2 -->
+        <article class="feature-block reverse">
+          <div class="feature-copy-col">
+            <span class="feature-tag" data-en="02 · BOOKSHELF, NOTES &amp; STATS">02 · TỦ SÁCH, GHI CHÚ &amp; THỐNG KÊ</span>
+            <h3 data-en="Instant PSRAM bookshelf, StarDict lookup &amp; reading analytics">Tủ sách chỉ mục PSRAM, tra từ điển &amp; thống kê đọc</h3>
+            <p class="feature-lead" data-en="Bookshelf scans once and caches covers and progress in PSRAM—zero background battery drain while browsing your library.">Tủ sách quét 1 lần và giữ chỉ mục tiến độ trong PSRAM, mở lại tức thì không tốn pin quét thẻ nhớ lặp lại.</p>
+            <ul class="feature-list">
+              <li data-en-html="<strong>4 Shelf Styles &amp; Completed Badges:</strong> Large Cover, Grid, List, and Compact views; books &ge; 99.99% automatically show the “Completed” pill synced with Readest."><strong>4 Kiểu Tủ sách &amp; Nhãn Đã hoàn thành:</strong> Ảnh bìa lớn, Lưới, Danh sách, Tối giản; sách đạt &ge; 99,99% tự hiện nhãn “Đã hoàn thành”.</li>
+              <li data-en-html="<strong>Smart Organization:</strong> Filter by Author, Folder, Favorites, live Search, or Bulk Manage (delete progress, remove from shelf, delete files)."><strong>Quản lý thông minh:</strong> Lọc theo Tác giả, Thư mục, Yêu thích, Tìm kiếm nhanh và Quản lý hàng loạt (BULK).</li>
+              <li data-en-html="<strong>Long-Press Notes &amp; Offline Dictionary:</strong> Highlight text, add notes, open inline footnotes, search full book, and look up StarDict dictionaries offline."><strong>Nhấn giữ Ghi chú &amp; Từ điển StarDict:</strong> Tô sáng, ghi chú, xem chú thích chân trang, tìm kiếm toàn sách và tra từ điển offline.</li>
+              <li data-en-html="<strong>Reading Goals &amp; Streak Matrix:</strong> Daily reading goal (5–180 min), monthly GitHub-style streak calendar, and 7-day reading bar chart."><strong>Mục tiêu &amp; Thống kê đọc:</strong> Theo dõi số phút đọc trong ngày, chuỗi ngày đọc theo tháng và biểu đồ 7 ngày gần nhất.</li>
+            </ul>
+          </div>
+          <div class="feature-media-col">
+            <button type="button" class="device-frame-btn" data-lightbox>
+              <img id="pillar2-img" src="assets/feature-library.webp" alt="Tủ sách dpReader trên Metalio 4.7" data-en-alt="dpReader Bookshelf on Metalio 4.7" data-caption="Tủ sách 4 kiểu hiển thị &amp; Nhãn hoàn thành" data-en-caption="4-Style Bookshelf &amp; Completed Badges" loading="lazy" decoding="async">
+            </button>
+            <div class="swap-pills">
+              <button type="button" class="swap-pill active" data-swap-target="pillar2-img" data-swap-src="assets/feature-library.webp" data-swap-caption-vi="Tủ sách 4 kiểu hiển thị &amp; Nhãn hoàn thành" data-swap-caption-en="4-Style Bookshelf &amp; Completed Badges" data-en="Bookshelf">Tủ sách</button>
+              <button type="button" class="swap-pill" data-swap-target="pillar2-img" data-swap-src="assets/feature-stats.webp" data-swap-caption-vi="Thống kê thời lượng &amp; mục tiêu đọc" data-swap-caption-en="Reading Statistics &amp; Daily Goals" data-en="Reading Stats">Thống kê đọc</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Pillar 3 -->
+        <article class="feature-block">
+          <div class="feature-copy-col">
+            <span class="feature-tag" data-en="03 · DPSTORE MINI-APPS (LUA 5.4)">03 · KHO TIỆN ÍCH DPSTORE &amp; MINI-APP</span>
+            <h3 data-en="Sandboxed Lua 5.4 mini-apps with Readest Sync &amp; Lunar Calendar">Kho Mini-App Lua 5.4 PSRAM: Readest Sync &amp; Lịch Âm Việt Nam</h3>
+            <p class="feature-lead" data-en="Mini-apps run strictly inside a 512 KiB PSRAM sandbox and release 100% of memory and network resources the moment you exit.">Mỗi tiện ích chạy trong sandbox Lua 5.4 trên PSRAM, thoát ra là giải phóng về 0 B RAM và 0 tác vụ nền. Hỗ trợ ghim thẳng ra màn hình chính.</p>
+            <ul class="feature-list">
+              <li data-en-html="<strong>Readest Sync (v1.0.10):</strong> 1-tap QR pairing for Session + CrossPoint KOSync, browse cloud EPUBs, download straight to SD, and 2-way sync reading progress &amp; “Completed” status."><strong>Readest Sync (v1.0.10):</strong> Quét QR đăng nhập 1 lần, duyệt tủ sách Readest Cloud, tải EPUB về thẻ nhớ và đồng bộ tiến độ lẫn trạng thái “Đã hoàn thành” 2 chiều.</li>
+              <li data-en-html="<strong>Vietnamese Lunar Calendar:</strong> 100% offline astronomical calculation (Ho Ngoc Duc UTC+7) with Can Chi, 24 solar terms, Auspicious Hours, and interactive month grid."><strong>Lịch Âm Việt Nam:</strong> Thuật toán thiên văn ngoại tuyến UTC+7 chuẩn xác, hiển thị ngày Âm/Dương đối xứng, Can Chi, 24 Tiết khí và Giờ Hoàng Đạo.</li>
+              <li data-en-html="<strong>Pin &amp; Online Catalog:</strong> Pin any mini-app directly to Home shortcut slots and install verified SHA-256 updates online."><strong>Ghim ra Home &amp; Cập nhật SHA-256:</strong> Ghim tiện ích ưa thích ra Trang chủ và tải gói mở rộng kiểm tra chữ ký SHA-256.</li>
+            </ul>
+          </div>
+          <div class="feature-media-col">
+            <button type="button" class="device-frame-btn" data-lightbox>
+              <img id="pillar3-img" src="assets/feature-dpstore.webp" alt="Readest Sync đồng bộ 2 chiều trên dpStore" data-en-alt="Two-Way Readest Sync on dpStore" data-caption="dpStore · Readest Sync (đồng bộ 2 chiều)" data-en-caption="dpStore · Two-Way Readest Sync" loading="lazy" decoding="async">
+            </button>
+            <div class="swap-pills">
+              <button type="button" class="swap-pill active" data-swap-target="pillar3-img" data-swap-src="assets/feature-dpstore.webp" data-swap-caption-vi="dpStore · Readest Sync (đồng bộ 2 chiều)" data-swap-caption-en="dpStore · Two-Way Readest Sync" data-en="Readest Sync">Readest Sync</button>
+              <button type="button" class="swap-pill" data-swap-target="pillar3-img" data-swap-src="assets/feature-lunar.webp" data-swap-caption-vi="dpStore · Lịch Âm Việt Nam Offline" data-swap-caption-en="dpStore · Offline Vietnamese Lunar Calendar" data-en="Lunar Calendar">Lịch Âm VN</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Pillar 4 -->
+        <article class="feature-block reverse">
+          <div class="feature-copy-col">
+            <span class="feature-tag plus" data-en="04 · PLUS EDITION · OFFLINE DPVTTS &amp; BT AUDIO">04 · RIÊNG BẢN PLUS · ĐỌC SÁCH OFFLINE DPVTTS</span>
+            <h3 data-en="Neural Vietnamese &amp; Bilingual TTS with zero internet required">Engine đọc sách giọng Việt ngoại tuyến &amp; Tai nghe Bluetooth</h3>
+            <p class="feature-lead" data-en="Quantized int8 VITS speech synthesis running directly in PSRAM with RISC-V PIE acceleration—natural Vietnamese &amp; English reading anywhere.">Chạy trực tiếp mô hình giọng nói VITS lượng tử hóa trên PSRAM bằng tập lệnh PIE Core 1 — nghe sách mọi lúc không cần mạng.</p>
+            <ul class="feature-list">
+              <li data-en-html="<strong>4 Neural Voice Packs:</strong> Female Vietnamese &amp; bilingual Vietnamese–English (M/S sizes), adjustable speed 0.9x–1.75x, and soft volume limiter."><strong>4 Bộ giọng đọc tự nhiên:</strong> Giọng Nữ Tiếng Việt và song ngữ Việt–Anh (cỡ M / S), chỉnh tốc độ 0.9x–1.75x êm tai.</li>
+              <li data-en-html="<strong>Paragraph Tracking &amp; Docked Player:</strong> Smoothly underlines the spoken paragraph, hides footer clutter, and auto-advances across chapters."><strong>Theo dõi đoạn văn &amp; Qua chương tự động:</strong> Gạch chân rõ đoạn đang đọc, thanh điều khiển gọn đáy màn hình, tự qua chương mới.</li>
+              <li data-en-html="<strong>Pocket Listen Mode:</strong> Turns off the frontlight and locks touch wake to only the Unlock button region to eliminate accidental pocket taps."><strong>Chế độ Nghe bỏ túi:</strong> Tắt đèn nền và giới hạn vùng cảm ứng đánh thức phần cứng đúng nút Mở khóa, bỏ túi quần không chạm nhầm.</li>
+              <li data-en-html="<strong>Speaker or Bluetooth Headphones:</strong> Switch cleanly between built-in speaker and BT headphones with automatic 5-minute idle disconnect."><strong>Loa ngoài &amp; Tai nghe Bluetooth:</strong> Ghép nối tai nghe BT trong Cài đặt và tự ngắt sau 5 phút tạm dừng để tiết kiệm pin.</li>
+            </ul>
+          </div>
+          <div class="feature-media-col">
+            <button type="button" class="device-frame-btn" data-lightbox>
+              <img src="assets/feature-tts-pocket.webp" alt="Đọc sách ngoại tuyến dpVTTS và chế độ Nghe bỏ túi" data-en-alt="Offline dpVTTS reader and Pocket Mode" data-caption="dpVTTS Offline · Gạch chân đoạn &amp; Nghe bỏ túi" data-en-caption="Offline dpVTTS · Paragraph Tracking &amp; Pocket Mode" loading="lazy" decoding="async">
+            </button>
+            <div class="zoom-hint" data-en="Click to inspect full-size">Bấm ảnh để xem chi tiết</div>
+          </div>
+        </article>
+
+        <!-- Pillar 5 -->
+        <article class="feature-block">
+          <div class="feature-copy-col">
+            <span class="feature-tag" data-en="05 · AI ASSISTANT &amp; VOICE PUSH-TO-TALK">05 · TRỢ LÝ AI &amp; GIỌNG NÓI PUSH-TO-TALK</span>
+            <h3 data-en="Spoiler-free story catch-up, text explanation &amp; Push-to-Talk voice">Hỏi AI đoạn đang đọc, nhắc mạch truyện không spoil &amp; Push-to-Talk</h3>
+            <p class="feature-lead" data-en="Completely OFF by default (0 RAM, 0 battery). When enabled, supports 5 independent API presets and closes Wi-Fi automatically when idle.">Mặc định Tắt hoàn toàn (0 RAM, 0 pin). Khi bật, hỗ trợ 5 nhà cung cấp AI độc lập và tự ngắt Wi-Fi ngay khi thoát hoặc khóa máy.</p>
+            <ul class="feature-list">
+              <li data-en-html="<strong>5 AI Providers &amp; Presets:</strong> Gemini Native (with optional Google Search Grounding), Groq, OpenRouter, OpenAI, and local Ollama LAN—each keeping its own saved API key."><strong>5 Nhà cung cấp AI:</strong> Gemini Native (có Google Search), Groq, OpenRouter, OpenAI và Ollama LAN — chuyển 1 chạm không mất API Key.</li>
+              <li data-en-html="<strong>In-Book Lookup &amp; Vocab Log:</strong> Long-press any passage to Explain, Translate to Vietnamese, Learn Vocabulary (IPA + example), or Summarize, and save to <code>ai-vocab.txt</code>."><strong>Hỏi ngay khi đọc &amp; Sổ từ vựng:</strong> Bôi đen đoạn văn để Giải thích, Dịch Việt, Học từ vựng (IPA + ví dụ) hoặc lưu vào sổ từ trên thẻ SD.</li>
+              <li data-en-html="<strong>Spoiler-Free Story Catch-Up:</strong> Builds a multi-chapter snapshot strictly up to your exact current page so AI never spoils upcoming chapters."><strong>Nhắc lại mạch truyện không spoil:</strong> Tổng hợp ngữ cảnh các chương đã đọc dừng chính xác tại trang hiện tại.</li>
+              <li data-en-html="<strong>Voice Push-to-Talk (Plus Edition):</strong> Hold the side AI key (<code>GPIO61</code>) or tap Speak to ask by voice and hear answers read aloud via dpVTTS."><strong>Hỏi bằng giọng nói (Bản Plus):</strong> Nhấn giữ phím AI bên hông để hỏi thoại trực tiếp và tự động đọc câu trả lời qua dpVTTS.</li>
+            </ul>
+          </div>
+          <div class="feature-media-col">
+            <button type="button" class="device-frame-btn" data-lightbox>
+              <img src="assets/feature-ai-notes.webp" alt="Trợ lý AI và Push-to-Talk trên Metalio 4.7" data-en-alt="AI Assistant and Push-to-Talk on Metalio 4.7" data-caption="Trợ lý AI · Tóm tắt không spoil &amp; Push-to-Talk" data-en-caption="AI Assistant · Spoiler-Free Catch-Up &amp; Push-to-Talk" loading="lazy" decoding="async">
+            </button>
+            <div class="zoom-hint" data-en="Click to inspect full-size">Bấm ảnh để xem chi tiết</div>
+          </div>
+        </article>
+
+        <!-- Pillar 6 -->
+        <article class="feature-block reverse">
+          <div class="feature-copy-col">
+            <span class="feature-tag" data-en="06 · QUICK SETTINGS, CONTROLS &amp; BATTERY">06 · QUICK SETTINGS, ĐIỀU KHIỂN &amp; PIN SÂU</span>
+            <h3 data-en="Dual-tone frontlight, BLE page turners &amp; multi-stage sleep">Đèn nền 2 tông độc lập, tay bấm BLE &amp; tối ưu pin nhiều tầng</h3>
+            <p class="feature-lead" data-en="Every hardware button, gesture, lock-screen layout, and power state is tuned for weeks of standby and responsive daily reading.">Kiểm soát trọn vẹn đèn trắng/ấm, phím cứng, tay bấm Bluetooth BLE, màn hình khóa ghép bìa và cơ chế ngủ tiết kiệm pin.</p>
+            <ul class="feature-list">
+              <li data-en-html="<strong>Quick Settings &amp; Daily Light Schedule:</strong> Swipe down from the top edge for 10 quick toggles, separate Cold/Warm sliders, 3 presets, and automatic daily frontlight schedules."><strong>Quick Settings &amp; Lịch đèn nền:</strong> Vuốt cạnh trên mở 10 nút tắt nhanh, 2 thanh trượt Sáng/Ấm tách kênh bật/tắt, 3 preset và hẹn giờ bật tắt tự động.</li>
+              <li data-en-html="<strong>BLE Remotes &amp; Custom Controls:</strong> Pair Bluetooth page turners with key learning and 3-phase pointer deduplication; customize 7 hardware keys, 5 reading gestures, and AI Action Menu."><strong>Tay bấm BLE &amp; Tùy biến điều khiển:</strong> Học phím remote Bluetooth, tùy biến 7 phím cứng, 5 cử chỉ đọc và bảng phím tắt AI Action Menu.</li>
+              <li data-en-html="<strong>6 Cover-Collage Lock Screens:</strong> Display 6 creative collage layouts or full-bleed 16-gray book cover while locked."><strong>6 Kiểu màn hình khóa Ghép bìa:</strong> Ghép bìa nghệ thuật 6 kiểu (gồm Đặt Lệch) hoặc hiển thị ảnh bìa sách tràn viền 16 mức xám.</li>
+              <li data-en-html="<strong>Multi-Tier Power Saving:</strong> Idle drops CPU to 40 MHz DFS, suspends USB PHY on battery, escalates Light Sleep &rarr; Deep Sleep &rarr; Scheduled Power-Off, and backs up config separately from progress."><strong>Tiết kiệm pin đa tầng:</strong> Hạ xung 40 MHz khi đứng trang, ngắt USB PHY khi chạy pin, tự lên Deep Sleep &amp; hẹn giờ tắt nguồn; sao lưu cấu hình độc lập tiến độ.</li>
+            </ul>
+          </div>
+          <div class="feature-media-col">
+            <button type="button" class="device-frame-btn" data-lightbox>
+              <img src="assets/feature-quick-sync.webp" alt="Quick Settings đèn nền 2 tông trên Metalio 4.7" data-en-alt="Dual-tone frontlight Quick Settings on Metalio 4.7" data-caption="Quick Settings · 10 nút nhanh &amp; Đèn nền 2 tông" data-en-caption="Quick Settings · 10 Toggles &amp; Dual-Tone Light" loading="lazy" decoding="async">
+            </button>
+            <div class="zoom-hint" data-en="Click to inspect full-size">Bấm ảnh để xem chi tiết</div>
+          </div>
+        </article>
+
+        <!-- Pillar 7: Compact 4-card strip -->
+        <div class="connect-grid" aria-label="Truyền sách và Đồng bộ">
+          <div class="connect-mini-card">
+            <h4 data-en="Wi-Fi LAN &amp; Direct Hotspot">Wi-Fi LAN &amp; Điểm phát QR</h4>
+            <p data-en="Send books, fonts, or voices wirelessly from phone or laptop via dpreader.local or direct QR hotspot.">Gửi sách, font chữ, giọng đọc không dây từ điện thoại/máy tính qua trình duyệt hoặc quét QR Direct AP.</p>
+          </div>
+          <div class="connect-mini-card">
+            <h4 data-en="USB Mass Storage">Cáp USB Mass Storage</h4>
+            <p data-en="Switch directly into USB disk mode on-device to mount the microSD card on macOS, Windows, or Linux.">Chuyển nhanh sang chế độ ổ đĩa USB để chép hàng loạt sách trực tiếp từ máy tính.</p>
+          </div>
+          <div class="connect-mini-card">
+            <h4 data-en="OPDS &amp; KOSync 2-Way">OPDS &amp; Đồng bộ KOSync</h4>
+            <p data-en="Browse Calibre-Web OPDS catalogs directly on the e-reader and sync KOReader progress with conflict protection.">Duyệt kho sách OPDS trực tiếp trên máy và đồng bộ vị trí đọc 2 chiều chuẩn KOReader có cảnh báo xung đột.</p>
+          </div>
+          <div class="connect-mini-card">
+            <h4 data-en="Wi-Fi OTA &amp; Online Fonts">OTA Wi-Fi &amp; Tải Font Online</h4>
+            <p data-en="Check and install official Standard/Plus updates or browse online Vietnamese fonts directly on the device.">Cập nhật firmware trực tiếp qua Wi-Fi (hoặc thẻ TF) và tải phông chữ đọc sách ngay trên máy.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STANDARD VS PLUS -->
+    <section id="editions" aria-labelledby="editions-heading">
+      <div class="section-head">
+        <div class="section-eyebrow" data-en="CHOOSE YOUR EDITION">CHỌN PHIÊN BẢN PHÙ HỢP</div>
+        <h2 id="editions-heading" data-en="Standard vs Plus — One shared core, two hardware profiles">So sánh nhanh Standard và Plus</h2>
+        <p data-en="Both editions share the exact same dpMetal reading engine, Shadow Home, dpStore mini-apps, AI text assistant, and deep battery optimizations.">Cả hai phiên bản dùng chung lõi hiển thị dpMetal, Shadow Home, dpStore, Trợ lý AI văn bản và tối ưu pin. Bản Plus mở thêm phần cứng Âm thanh &amp; Giọng nói.</p>
+      </div>
+
+      <div class="editions-grid">
+        <div class="edition-card">
+          <div class="edition-head">
+            <h3>Standard</h3>
+            <span class="edition-badge" data-en="PURE READING · -vn">ĐỌC SÁCH THUẦN · -vn</span>
+          </div>
+          <p data-en="Built for pure, lightweight reading without compiling audio/TTS/voice drivers—leaving maximum free flash and zero audio overhead.">Dành cho nhu cầu đọc sách thuần túy gọn nhẹ, không biên dịch driver âm thanh, giữ dung lượng ứng dụng tối đa.</p>
+          <ul class="feature-list">
+            <li data-en="dpMetal + Core 1 PIE SIMD text rendering">Hiển thị dpMetal + Core 1 PIE SIMD</li>
+            <li data-en="All Home styles (Shadow, Journal, Full, New, Love Book)">Đủ các giao diện Home &amp; 4 kiểu Tủ sách</li>
+            <li data-en="dpStore Mini-Apps (Readest Sync, Lunar Calendar)">Kho tiện ích dpStore (Readest Sync, Lịch Âm)</li>
+            <li data-en="Text AI Assistant, StarDict, KOSync, OPDS, BLE Remotes">Trợ lý AI văn bản, Từ điển, KOSync, OPDS, BLE</li>
+          </ul>
+          <button type="button" id="select-edition-standard" class="btn" data-pick-edition="standard" data-en="Select Standard &amp; Flash ↓">Chọn bản Standard &amp; Nạp ↓</button>
+        </div>
+
+        <div class="edition-card featured">
+          <div class="edition-head">
+            <h3>Plus</h3>
+            <span class="edition-badge" data-en="FULL AUDIO + VOICE · -plus-vn">ĐẦY ĐỦ ÂM THANH · -plus-vn</span>
+          </div>
+          <p data-en="Everything in Standard plus full BH1098G audio hardware, Bluetooth headphones, offline neural dpVTTS reading, and Push-to-Talk voice AI.">Kế thừa trọn vẹn bản Standard và mở khóa phần cứng âm thanh BH1098G, tai nghe Bluetooth, đọc sách ngoại tuyến và AI giọng nói.</p>
+          <ul class="feature-list">
+            <li data-en="All Standard features included">Bao gồm toàn bộ tính năng của bản Standard</li>
+            <li data-en="Offline dpVTTS neural reading (4 VI &amp; VI-EN voices)">Đọc sách offline dpVTTS (4 giọng Việt &amp; Việt–Anh)</li>
+            <li data-en="Pocket Listen mode with hardware touch lock">Chế độ Nghe bỏ túi khóa cảm ứng chống chạm nhầm</li>
+            <li data-en="Bluetooth headphone audio + Push-to-Talk Voice AI">Tai nghe Bluetooth &amp; Hỏi Trợ lý AI bằng giọng nói PTT</li>
+          </ul>
+          <button type="button" id="select-edition-plus" class="btn btn-primary" data-pick-edition="plus" data-en="Select Plus &amp; Flash ↓">Chọn bản Plus &amp; Nạp ↓</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- VOICES & AI GUIDE HERO -->
     <section id="voices-banner" class="voices-hero" aria-labelledby="voices-hero-title">
       <div class="voices-hero-top">
         <div class="voices-hero-copy">
@@ -48,35 +343,241 @@
       </div>
     </section>
 
-    <section class="home-showcase" aria-labelledby="home-showcase-title">
-      <h2 id="home-showcase-title">Giao diện Home</h2>
-      <div class="home-showcase-grid">
-        <figure><img src="assets/home-shadow-window.webp" alt="Shadow — Khung cửa sổ" width="1024" height="1536" decoding="async"><figcaption>Shadow · Khung cửa sổ</figcaption></figure>
-        <figure><img src="assets/home-shadow-sunset.webp" alt="Shadow — Nắng chiều" width="1024" height="1536" decoding="async"><figcaption>Shadow · Nắng chiều</figcaption></figure>
-        <figure><img src="assets/home-journal.webp" alt="Nhật Ký" width="1024" height="1536" decoding="async"><figcaption>Nhật Ký</figcaption></figure>
-        <figure><img src="assets/home-full.webp" alt="" width="997" height="1577" decoding="async"><figcaption>Đầy đủ</figcaption></figure>
-        <figure><img src="assets/home-love-book.webp" alt="" width="1024" height="1536" decoding="async"><figcaption>I Love Book</figcaption></figure>
-        <figure><img src="assets/home-new.webp" alt="" width="1024" height="1536" decoding="async"><figcaption>New Home</figcaption></figure>
+    <!-- USB WEB FLASHER WORKBENCH -->
+    <section id="flasher" class="flasher-section" aria-labelledby="flasher-heading">
+      <div class="section-head">
+        <div class="section-eyebrow" data-en="WEB SERIAL INSTALLER">TRÌNH NẠP FIRMWARE QUA USB</div>
+        <h2 id="flasher-heading" data-en="Connect Metalio 4.7 and flash in 3 steps">Cài đặt hoặc nâng cấp dpReader trong 3 bước</h2>
+        <p data-en="Verify chip ID, partition layout, and SHA-256 automatically before writing. Existing settings and books are preserved when updating over NVS 256 KiB.">Tự động kiểm tra đúng chip ESP32-S31, bảng phân vùng và SHA-256 trước khi ghi. Giữ nguyên dữ liệu sách trên thẻ nhớ SD.</p>
+      </div>
+
+      <div class="flasher-grid">
+        <!-- BƯỚC 1: KẾT NỐI -->
+        <div class="card card-connect">
+          <div class="card-title">
+            <div><span class="step">1</span> Kết nối máy đọc sách qua cáp USB Type-C</div>
+          </div>
+          <p style="color: var(--text-secondary); margin-bottom: 16px; font-size: 14px;">
+            Cắm cáp USB Type-C nối máy đọc sách với máy tính, sau đó bấm nút bên dưới và chọn cổng kết nối.
+          </p>
+
+          <button id="connect-btn" class="btn btn-primary btn-large">
+            🔌 Kết Nối Thiết Bị
+          </button>
+
+          <button id="disconnect-btn" class="btn btn-danger btn-large" style="display: none;">
+            ✕ Ngắt Kết Nối
+          </button>
+
+          <aside class="community-card" aria-labelledby="community-connect-title">
+            <div class="community-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 10v11H3V10h4Z"/><path d="M7 10l5-7c.5-.7 1.7-.3 1.7.6V8H19a2 2 0 0 1 2 2.4l-1.4 8A3 3 0 0 1 16.7 21H7"/></svg>
+            </div>
+            <div class="community-copy">
+              <p class="community-eyebrow">MỘT CHÚT ỦNG HỘ, MỘT NIỀM VUI LỚN</p>
+              <h2 id="community-connect-title">Yêu thích dpReader? Ủng hộ Mận Quý nhé!</h2>
+              <p>Nếu yêu thích firmware dpReader, bạn có thể ủng hộ cửa hàng Mận Quý của mình bằng một lượt đánh giá 5 sao trên Google hoặc Thích / Theo dõi fanpage. Cảm ơn bạn rất nhiều!</p>
+            </div>
+            <div class="community-actions">
+              <a class="community-link community-link-google" href="https://search.google.com/local/writereview?placeid=ChIJnxRLntTRcDERSv9tI4pc_EQ" target="_blank" rel="noopener noreferrer">
+                <span class="community-stars" aria-hidden="true">★★★★★</span>
+                <span>Đánh giá 5 sao trên Google <span aria-hidden="true">↗</span></span>
+              </a>
+              <a class="community-link" href="https://www.facebook.com/nemmanquy" target="_blank" rel="noopener noreferrer">
+                <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 21v-8.2h2.8l.4-3.2h-3.2v-2c0-.9.3-1.6 1.6-1.6h1.7V3.1a22 22 0 0 0-2.5-.1c-2.5 0-4.1 1.5-4.1 4.3v2.3H7.4v3.2h2.8V21h3.3Z"/></svg>
+                <span>Ghé fanpage Mận Quý <span aria-hidden="true">↗</span></span>
+              </a>
+            </div>
+          </aside>
+
+          <div id="device-info" class="device-info-grid" style="display: none;">
+            <div class="info-item">
+              <span class="info-label">Trạng thái</span>
+              <span class="info-val" style="color: var(--success-color);">Đã kết nối ✓</span>
+            </div>
+            <div class="info-item">
+              <span class="info-label">Loại Chip</span>
+              <span id="chip-name" class="info-val">ESP32-S31</span>
+            </div>
+            <div class="info-item">
+              <span class="info-label">Địa chỉ MAC</span>
+              <span id="mac-address" class="info-val">Đang đọc...</span>
+            </div>
+            <div class="info-item">
+              <span class="info-label">Thiết bị</span>
+              <span class="info-val">Metalio Plus 4.7"</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- BƯỚC 2: CHỌN FIRMWARE -->
+        <div class="card card-firmware">
+          <div class="card-title">
+            <div><span class="step">2</span> Lựa chọn Firmware & Chế độ nạp</div>
+          </div>
+
+          <div class="form-group">
+            <label for="firmware-edition">Phiên bản firmware</label>
+            <select id="firmware-edition">
+              <option value="plus" selected>Plus — thêm âm thanh, Bluetooth tai nghe, đọc sách dpVTTS và Push-to-Talk AI</option>
+              <option value="standard">Standard — đầy đủ tính năng đọc sách và thư viện</option>
+            </select>
+          </div>
+          <section id="nvs256-guide" class="risk-agreement">
+            <h3>Cập nhật dpReader qua USB</h3>
+            <p><strong>Đang dùng 1.4.1 trở xuống hoặc firmware khác</strong> · Chọn ô <strong>Nạp toàn phần</strong> để nạp ảnh 16 MB. Trước khi nạp, sao lưu cấu hình ra thẻ SD. Nạp toàn phần xóa dữ liệu trong máy và giữ nguyên thẻ SD. Sau khi nạp, chọn <strong>Khôi phục cấu hình từ thẻ nhớ</strong> trong <strong>Cài đặt → Sao lưu &amp; Khôi phục</strong>.</p>
+            <p><strong>Đang dùng 1.4.2</strong> · Chọn ô <strong>Cập nhật ứng dụng</strong> để cập nhật bằng Web Flash. Bạn cũng có thể dùng bộ cài USB. Khi nhận diện đúng phân vùng NVS 256 KiB, trang chỉ nạp ứng dụng và giữ cài đặt. Từ 1.4.3 có thể cập nhật qua Wi-Fi.</p>
+            <p id="usb-only-guide" hidden>Bản 1.4.2 được chọn trong danh sách luôn cài sạch toàn phần.</p>
+            <p>Chọn Standard hoặc Plus, kết nối Metalio 4.7 S31 ở chế độ BOOT và bấm <strong>Bắt đầu nạp firmware</strong>. Với bộ cài tải về, chạy <code>FLASH_USB.command</code> trên macOS hoặc <code>FLASH_USB.bat</code> trên Windows.</p>
+          </section>
+          <div class="radio-cards" id="flash-modes">
+            <label class="radio-card radio-card-first-install active">
+              <input type="radio" name="flash-mode" id="mode-full" checked>
+              <h4>Nạp toàn phần</h4>
+              <p id="mode-full-description">Ảnh 16 MB dành cho máy đang dùng 1.4.1 trở xuống, firmware khác hoặc cần cứu máy. Xóa dữ liệu trong máy, giữ thẻ SD.</p>
+            </label>
+            <label class="radio-card">
+              <input type="radio" name="flash-mode" id="mode-app">
+              <h4>Cập nhật ứng dụng</h4>
+              <p id="mode-app-description">Dành cho máy đã dùng dpReader 1.4.2 trở lên với NVS 256 KiB. Giữ cài đặt và dữ liệu.</p>
+            </label>
+          </div>
+
+          <div class="form-group" style="margin-bottom:16px;">
+            <label for="release-version">Phiên bản để nạp:</label>
+            <select id="release-version">
+              <option value="" selected>2.0.7-plus-vn — mới nhất</option>
+              <option value="2.0.6-plus-vn">2.0.6-plus-vn — bản chính thức trước</option>
+              <option value="2.0.5-plus-vn">2.0.5-plus-vn</option>
+              <option value="2.0.4-plus-vn">2.0.4-plus-vn</option>
+              <option value="2.0.3-plus-vn">2.0.3-plus-vn</option>
+              <option value="2.0.2-plus-vn">2.0.2-plus-vn</option>
+              <option value="2.0.1-plus-vn">2.0.1-plus-vn</option>
+              <option value="2.0.0-plus-vn">2.0.0-plus-vn</option>
+              <option value="1.9.9-plus-vn">1.9.9-plus-vn</option>
+              <option value="1.9.8-plus-vn">1.9.8-plus-vn</option>
+              <option value="1.9.7-plus-vn">1.9.7-plus-vn</option>
+              <option value="1.9.6-plus-vn">1.9.6-plus-vn</option>
+              <option value="1.9.5-plus-vn">1.9.5-plus-vn</option>
+              <option value="1.9.4-plus-vn">1.9.4-plus-vn</option>
+              <option value="1.9.3-plus-vn">1.9.3-plus-vn</option>
+              <option value="1.9.2-plus-vn">1.9.2-plus-vn</option>
+              <option value="1.9.1-plus-vn">1.9.1-plus-vn</option>
+              <option value="1.9.0-plus-vn">1.9.0-plus-vn</option>
+              <option value="1.8.9-plus-vn">1.8.9-plus-vn</option>
+            </select>
+            <p><a id="release-tf-download" hidden href="./releases/plus/dpReader_metalio47_firmware.bin" download>Tải ứng dụng cập nhật qua thẻ TF</a></p>
+            <p id="legacy-downloads" hidden><a id="release-usb-download" href="./releases/plus/dpReader_metalio47_full.bin" download>Tải bản đầy đủ cho USB</a></p>
+          </div>
+
+          <p id="nvs256-download"><a id="release-installer-download" href="./releases/plus/dpReader-metalio47-2.0.7-plus-vn-USB.zip" download>Tải bộ cài USB cho máy tính</a></p>
+
+          <!-- Khung thông tin bản phát hành mới nhất tự động đồng bộ -->
+          <div id="release-info-banner" class="release-info-clickable" role="button" tabindex="0" aria-haspopup="dialog" aria-controls="changelog-modal">
+            <div class="release-info-top">
+              <div class="release-info-heading">
+                <span>
+                  Phiên bản đã chọn: <span id="latest-version-name">v2.0.7-plus-vn</span>
+                </span>
+                <span id="latest-version-size">Đang tải...</span>
+              </div>
+              <span class="changelog-badge" id="changelog-open-badge">📋 Xem đầy đủ changelog ›</span>
+            </div>
+            <div id="latest-version-notes">
+              Đang kiểm tra thông tin bản phát hành mới nhất từ máy chủ...
+            </div>
+          </div>
+
+          <div class="radio-cards">
+            <label class="radio-card">
+              <input type="radio" name="flash-mode" id="mode-custom">
+              <h4>Nạp từ file .bin trên máy tính</h4>
+              <p>Xóa toàn bộ flash trong máy rồi ghi ảnh cài toàn phần từ 0x0. Thẻ SD giữ nguyên.</p>
+            </label>
+          </div>
+
+          <div id="custom-file-container">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="custom-file">Chọn tệp .bin:</label>
+                <input type="file" id="custom-file" accept=".bin">
+              </div>
+              <div class="form-group">
+                <label for="custom-offset">Địa chỉ Offset (Hex):</label>
+                <input type="text" id="custom-offset" value="0x0" readonly>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="baud-rate">Tốc độ nạp (Baud Rate):</label>
+              <select id="baud-rate">
+                <option value="460800">460,800 baud</option>
+                <option value="921600">921,600 baud (Tốc độ cao)</option>
+                <option value="230400">230,400 baud (Ổn định khi cáp dài)</option>
+                <option value="115200" selected>115,200 baud (Khuyến nghị cho ESP32-S31)</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <!-- BƯỚC 3: TIẾN HÀNH NẠP -->
+        <div class="card card-flash">
+          <div class="card-title">
+            <div><span class="step">3</span> Tiến hành nạp Firmware</div>
+          </div>
+
+          <section class="risk-agreement" aria-labelledby="risk-title">
+            <h3 id="risk-title">Xác nhận trước khi nạp</h3>
+            <p>Nạp firmware có thể làm mất thiết lập hoặc dữ liệu, khiến thiết bị không khởi động nếu chọn sai gói hoặc quá trình bị gián đoạn. Hãy sao lưu cấu hình ra thẻ SD và giữ kết nối USB ổn định.</p>
+            <label class="risk-check"><input type="checkbox" id="risk-accepted"><span>Tôi đã đọc, hiểu và tự chịu trách nhiệm về các rủi ro khi nạp firmware vào thiết bị của mình.</span></label>
+          </section>
+          <p id="flash-readiness" role="status" aria-live="polite">Kết nối thiết bị và tích chấp nhận rủi ro để bắt đầu.</p>
+          <button id="flash-btn" class="btn btn-primary btn-large" disabled>
+            Bắt đầu nạp firmware
+          </button>
+
+          <!-- Progress bar -->
+          <div id="progress-container" class="progress-container">
+            <div class="progress-header">
+              <span>Tiến trình nạp</span>
+              <span id="progress-percent">0%</span>
+            </div>
+            <div class="progress-bar-bg">
+              <div id="progress-bar-fill" class="progress-bar-fill"></div>
+            </div>
+            <div id="progress-status" class="progress-status">Sẵn sàng...</div>
+          </div>
+
+          <!-- Terminal Console -->
+          <div style="margin-top: 20px;">
+            <div class="terminal-header">
+              <span>Nhật ký giao tiếp Serial:</span>
+              <button id="clear-terminal-btn" class="btn btn-secondary" style="padding: 4px 10px; font-size: 12px;">Xóa log</button>
+            </div>
+            <div id="terminal" class="terminal">Sẵn sàng kết nối thiết bị qua Web Serial...</div>
+          </div>
+        </div>
+
+        <!-- HƯỚNG DẪN & KHẮC PHỤC -->
+        <div class="card card-help">
+          <div class="card-title">
+            <div>💡 Hướng dẫn &amp; Khắc phục sự cố</div>
+          </div>
+          <div class="guide-box">
+            <h4>Trường hợp máy tính không nhận cổng USB hoặc nạp báo lỗi:</h4>
+            <ul>
+              <li><strong>Đưa máy vào chế độ BOOT (Download Mode) thủ công:</strong> Giữ phím <strong>AI</strong> bên hông trong khi nhấn giữ phím <strong>Nguồn</strong> khoảng 3-5 giây rồi nhả cả hai ra (hoặc giữ phím AI rồi cắm cáp USB vào máy tính).</li>
+              <li><strong>Kiểm tra cáp USB Type-C:</strong> Đảm bảo sử dụng cáp Type-C có đủ 4 chân dữ liệu (Data cable), tránh dùng cáp chỉ sạc.</li>
+              <li><strong>Quyền truy cập cổng Serial:</strong> Trên Linux, bạn có thể cần thêm người dùng vào nhóm <code>dialout</code> (<code>sudo usermod -a -G dialout $USER</code>). Trên macOS và Windows, trình duyệt sẽ tự động xin quyền truy cập.</li>
+            </ul>
+          </div>
+        </div>
       </div>
     </section>
 
-    <!-- BƯỚC 1: KẾT NỐI -->
-    <div class="card card-connect">
-      <div class="card-title">
-        <div><span class="step">1</span> Kết nối máy đọc sách qua cáp USB Type-C</div>
-      </div>
-      <p style="color: var(--text-secondary); margin-bottom: 16px; font-size: 14px;">
-        Cắm cáp USB Type-C nối máy đọc sách với máy tính, sau đó bấm nút bên dưới và chọn cổng kết nối.
-      </p>
-
-      <button id="connect-btn" class="btn btn-primary btn-large">
-        🔌 Kết Nối Thiết Bị
-      </button>
-
-      <button id="disconnect-btn" class="btn btn-danger btn-large" style="display: none;">
-        ✕ Ngắt Kết Nối
-      </button>
-
+    <!-- COMMUNITY SUPPORT -->
     <aside class="community-card" aria-labelledby="community-title">
       <div class="community-icon" aria-hidden="true">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 10v11H3V10h4Z"/><path d="M7 10l5-7c.5-.7 1.7-.3 1.7.6V8H19a2 2 0 0 1 2 2.4l-1.4 8A3 3 0 0 1 16.7 21H7"/></svg>
@@ -91,230 +592,12 @@
           <span class="community-stars" aria-hidden="true">★★★★★</span>
           <span>Đánh giá 5 sao trên Google <span aria-hidden="true">↗</span></span>
         </a>
-      <a class="community-link" href="https://www.facebook.com/nemmanquy" target="_blank" rel="noopener noreferrer">
-        <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 21v-8.2h2.8l.4-3.2h-3.2v-2c0-.9.3-1.6 1.6-1.6h1.7V3.1a22 22 0 0 0-2.5-.1c-2.5 0-4.1 1.5-4.1 4.3v2.3H7.4v3.2h2.8V21h3.3Z"/></svg>
-        <span>Ghé fanpage Mận Quý <span aria-hidden="true">↗</span></span>
-      </a>
+        <a class="community-link" href="https://www.facebook.com/nemmanquy" target="_blank" rel="noopener noreferrer">
+          <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 21v-8.2h2.8l.4-3.2h-3.2v-2c0-.9.3-1.6 1.6-1.6h1.7V3.1a22 22 0 0 0-2.5-.1c-2.5 0-4.1 1.5-4.1 4.3v2.3H7.4v3.2h2.8V21h3.3Z"/></svg>
+          <span>Ghé fanpage Mận Quý <span aria-hidden="true">↗</span></span>
+        </a>
       </div>
     </aside>
-
-      <div id="device-info" class="device-info-grid" style="display: none;">
-        <div class="info-item">
-          <span class="info-label">Trạng thái</span>
-          <span class="info-val" style="color: var(--success-color);">Đã kết nối ✓</span>
-        </div>
-        <div class="info-item">
-          <span class="info-label">Loại Chip</span>
-          <span id="chip-name" class="info-val">ESP32-S31</span>
-        </div>
-        <div class="info-item">
-          <span class="info-label">Địa chỉ MAC</span>
-          <span id="mac-address" class="info-val">Đang đọc...</span>
-        </div>
-        <div class="info-item">
-          <span class="info-label">Thiết bị</span>
-          <span class="info-val">Metalio Plus 4.7"</span>
-        </div>
-      </div>
-    </div>
-
-    <!-- BƯỚC 2: CHỌN FIRMWARE -->
-    <div class="card card-firmware">
-      <div class="card-title">
-        <div><span class="step">2</span> Lựa chọn Firmware & Chế độ nạp</div>
-      </div>
-
-      <div class="form-group">
-        <label for="firmware-edition">Phiên bản firmware</label>
-        <select id="firmware-edition">
-          <option value="standard">Standard — đầy đủ tính năng đọc sách và thư viện</option>
-          <option value="plus">Plus — thêm âm thanh, Bluetooth tai nghe, đọc sách dpVTTS và Push-to-Talk AI</option>
-        </select>
-      </div>
-      <section id="nvs256-guide" class="risk-agreement">
-        <h3>Cập nhật dpReader qua USB</h3>
-        <p><strong>Đang dùng 1.4.1 trở xuống hoặc firmware khác</strong> · Chọn ô <strong>Nạp toàn phần</strong> để nạp ảnh 16 MB. Trước khi nạp, sao lưu cấu hình ra thẻ SD. Nạp toàn phần xóa dữ liệu trong máy và giữ nguyên thẻ SD. Sau khi nạp, chọn <strong>Khôi phục cấu hình từ thẻ nhớ</strong> trong <strong>Cài đặt → Sao lưu &amp; Khôi phục</strong>.</p>
-        <p><strong>Đang dùng 1.4.2</strong> · Chọn ô <strong>Cập nhật ứng dụng</strong> để cập nhật bằng Web Flash. Bạn cũng có thể dùng bộ cài USB. Khi nhận diện đúng phân vùng NVS 256 KiB, trang chỉ nạp ứng dụng và giữ cài đặt. Từ 1.4.3 có thể cập nhật qua Wi-Fi.</p>
-        <p id="usb-only-guide" hidden>Bản 1.4.2 được chọn trong danh sách luôn cài sạch toàn phần.</p>
-        <p>Chọn Standard hoặc Plus, kết nối Metalio 4.7 S31 ở chế độ BOOT và bấm <strong>Bắt đầu nạp firmware</strong>. Với bộ cài tải về, chạy <code>FLASH_USB.command</code> trên macOS hoặc <code>FLASH_USB.bat</code> trên Windows.</p>
-      </section>
-      <div class="radio-cards" id="flash-modes">
-        <label class="radio-card radio-card-first-install active">
-          <input type="radio" name="flash-mode" id="mode-full" checked>
-          <h4>Nạp toàn phần</h4>
-          <p id="mode-full-description">Ảnh 16 MB dành cho máy đang dùng 1.4.1 trở xuống, firmware khác hoặc cần cứu máy. Xóa dữ liệu trong máy, giữ thẻ SD.</p>
-        </label>
-        <label class="radio-card">
-          <input type="radio" name="flash-mode" id="mode-app">
-          <h4>Cập nhật ứng dụng</h4>
-          <p id="mode-app-description">Dành cho máy đã dùng dpReader 1.4.2 trở lên với NVS 256 KiB. Giữ cài đặt và dữ liệu.</p>
-        </label>
-      </div>
-
-      <div class="form-group" style="margin-bottom:16px;">
-        <label for="release-version">Phiên bản để nạp:</label>
-        <select id="release-version">
-          <option value="" selected>2.0.7-vn — mới nhất</option>
-          <option value="2.0.6-vn">2.0.6-vn — bản chính thức trước</option>
-          <option value="2.0.5-vn">2.0.5-vn</option>
-          <option value="2.0.4-vn">2.0.4-vn</option>
-          <option value="2.0.3-vn">2.0.3-vn</option>
-          <option value="2.0.2">2.0.2-vn</option>
-          <option value="2.0.1-vn">2.0.1-vn</option>
-          <option value="2.0.0-vn">2.0.0-vn</option>
-          <option value="1.9.9-vn">1.9.9-vn</option>
-          <option value="1.9.8-vn">1.9.8-vn</option>
-          <option value="1.9.7-vn">1.9.7-vn</option>
-          <option value="1.9.5-vn">1.9.5-vn — bản chính thức trước</option>
-          <option value="1.9.4-vn">1.9.4-vn</option>
-          <option value="1.9.3-vn">1.9.3-vn</option>
-          <option value="1.9.2-vn">1.9.2-vn</option>
-          <option value="1.9.1-vn">1.9.1-vn</option>
-          <option value="1.9.0-vn">1.9.0-vn</option>
-          <option value="1.8.9-vn">1.8.9-vn</option>
-          <option value="1.8.8-vn">1.8.8-vn</option>
-          <option value="1.8.6-vn">1.8.6-vn</option>
-          <option value="1.8.5-vn">1.8.5-vn</option>
-          <option value="1.8.4-vn">1.8.4-vn</option>
-          <option value="1.8.3-vn">1.8.3-vn</option>
-          <option value="1.8.2-vn">1.8.2-vn</option>
-          <option value="1.8.1-vn">1.8.1-vn</option>
-          <option value="1.8.0-vn">1.8.0-vn</option>
-          <option value="1.7.9-vn">1.7.9-vn</option>
-          <option value="1.7.8-vn">1.7.8-vn</option>
-          <option value="1.7.7-vn">1.7.7-vn</option>
-          <option value="1.7.6-vn">1.7.6-vn</option>
-          <option value="1.7.5-vn">1.7.5-vn</option>
-          <option value="1.7.0-vn">1.7.0-vn</option>
-          <option value="1.6.9-vn">1.6.9-vn</option>
-          <option value="1.6.8-vn">1.6.8-vn</option>
-          <option value="1.6.7-vn">1.6.7-vn</option>
-          <option value="1.6.6-vn">1.6.6-vn</option>
-          <option value="1.5.1-vn">1.5.1-vn</option>
-          <option value="1.5.0-vn">1.5.0-vn</option>
-          <option value="1.4.9-vn">1.4.9-vn</option>
-          <option value="1.4.8-vn">1.4.8-vn</option>
-          <option value="1.4.7-vn">1.4.7-vn</option>
-          <option value="1.4.6-vn">1.4.6-vn</option>
-          <option value="1.4.5-vn">1.4.5-vn</option>
-          <option value="1.4.4-vn">1.4.4-vn</option>
-          <option value="1.4.3-vn">1.4.3-vn</option>
-          <option value="1.4.2-vn">1.4.2-vn</option>
-          <option value="1.4.1-vn">1.4.1-vn</option>
-          <option value="1.3.9-vn">1.3.9-vn</option>
-          <option value="1.3.8-vn">1.3.8-vn</option>
-          <option value="1.3.7-vn">1.3.7-vn</option>
-          <option value="1.3.5-vn">1.3.5-vn</option>
-          <option value="1.3.4-vn">1.3.4-vn</option>
-        </select>
-        <p><a id="release-tf-download" hidden href="./releases/standard/dpReader_metalio47_firmware.bin" download>Tải ứng dụng cập nhật qua thẻ TF</a></p>
-        <p id="legacy-downloads" hidden><a id="release-usb-download" href="./releases/standard/dpReader_metalio47_full.bin" download>Tải bản đầy đủ cho USB</a></p>
-      </div>
-
-      <p id="nvs256-download"><a id="release-installer-download" href="./releases/standard/dpReader-metalio47-2.0.7-vn-USB.zip" download>Tải bộ cài USB cho máy tính</a></p>
-
-      <!-- Khung thông tin bản phát hành mới nhất tự động đồng bộ -->
-      <div id="release-info-banner" class="release-info-clickable" role="button" tabindex="0" aria-haspopup="dialog" aria-controls="changelog-modal">
-        <div class="release-info-top">
-          <div class="release-info-heading">
-            <span>
-              Phiên bản đã chọn: <span id="latest-version-name">v2.0.7-vn</span>
-            </span>
-            <span id="latest-version-size">Đang tải...</span>
-          </div>
-          <span class="changelog-badge" id="changelog-open-badge">📋 Xem đầy đủ changelog ›</span>
-        </div>
-        <div id="latest-version-notes">
-          Đang kiểm tra thông tin bản phát hành mới nhất từ máy chủ...
-        </div>
-      </div>
-
-      <div class="radio-cards">
-        <label class="radio-card">
-          <input type="radio" name="flash-mode" id="mode-custom">
-          <h4>Nạp từ file .bin trên máy tính</h4>
-          <p>Xóa toàn bộ flash trong máy rồi ghi ảnh cài toàn phần từ 0x0. Thẻ SD giữ nguyên.</p>
-        </label>
-      </div>
-
-      <div id="custom-file-container">
-        <div class="form-row">
-          <div class="form-group">
-            <label for="custom-file">Chọn tệp .bin:</label>
-            <input type="file" id="custom-file" accept=".bin">
-          </div>
-          <div class="form-group">
-            <label for="custom-offset">Địa chỉ Offset (Hex):</label>
-            <input type="text" id="custom-offset" value="0x0" readonly>
-          </div>
-        </div>
-      </div>
-
-      <div class="form-row">
-        <div class="form-group">
-          <label for="baud-rate">Tốc độ nạp (Baud Rate):</label>
-          <select id="baud-rate">
-            <option value="460800">460,800 baud</option>
-            <option value="921600">921,600 baud (Tốc độ cao)</option>
-            <option value="230400">230,400 baud (Ổn định khi cáp dài)</option>
-            <option value="115200" selected>115,200 baud (Khuyến nghị cho ESP32-S31)</option>
-          </select>
-        </div>
-      </div>
-    </div>
-
-    <!-- BƯỚC 3: TIẾN HÀNH NẠP -->
-    <div class="card card-flash">
-      <div class="card-title">
-        <div><span class="step">3</span> Tiến hành nạp Firmware</div>
-      </div>
-
-      <section class="risk-agreement" aria-labelledby="risk-title">
-        <h3 id="risk-title">Xác nhận trước khi nạp</h3>
-        <p>Nạp firmware có thể làm mất thiết lập hoặc dữ liệu, khiến thiết bị không khởi động nếu chọn sai gói hoặc quá trình bị gián đoạn. Hãy sao lưu cấu hình ra thẻ SD và giữ kết nối USB ổn định.</p>
-        <label class="risk-check"><input type="checkbox" id="risk-accepted"><span>Tôi đã đọc, hiểu và tự chịu trách nhiệm về các rủi ro khi nạp firmware vào thiết bị của mình.</span></label>
-      </section>
-      <p id="flash-readiness" role="status" aria-live="polite">Kết nối thiết bị và tích chấp nhận rủi ro để bắt đầu.</p>
-      <button id="flash-btn" class="btn btn-primary btn-large" disabled>
-        Bắt đầu nạp firmware
-      </button>
-
-      <!-- Progress bar -->
-      <div id="progress-container" class="progress-container">
-        <div class="progress-header">
-          <span>Tiến trình nạp</span>
-          <span id="progress-percent">0%</span>
-        </div>
-        <div class="progress-bar-bg">
-          <div id="progress-bar-fill" class="progress-bar-fill"></div>
-        </div>
-        <div id="progress-status" class="progress-status">Sẵn sàng...</div>
-      </div>
-
-      <!-- Terminal Console -->
-      <div style="margin-top: 20px;">
-        <div class="terminal-header">
-          <span>Nhật ký giao tiếp Serial:</span>
-          <button id="clear-terminal-btn" class="btn btn-secondary" style="padding: 4px 10px; font-size: 12px;">Xóa log</button>
-        </div>
-        <div id="terminal" class="terminal">Sẵn sàng kết nối thiết bị qua Web Serial...</div>
-      </div>
-    </div>
-
-    <!-- HƯỚNG DẪN & KHẮC PHỤC -->
-    <div class="card card-help">
-      <div class="card-title">
-        <div>💡 Hướng dẫn & Khắc phục sự cố</div>
-      </div>
-      <div class="guide-box">
-        <h4>Trường hợp máy tính không nhận cổng USB hoặc nạp báo lỗi:</h4>
-        <ul>
-          <li><strong>Đưa máy vào chế độ BOOT (Download Mode) thủ công:</strong> Giữ phím <strong>AI</strong> bên hông trong khi nhấn giữ phím <strong>Nguồn</strong> khoảng 3-5 giây rồi nhả cả hai ra (hoặc giữ phím AI rồi cắm cáp USB vào máy tính).</li>
-          <li><strong>Kiểm tra cáp USB Type-C:</strong> Đảm bảo sử dụng cáp Type-C có đủ 4 chân dữ liệu (Data cable), tránh dùng cáp chỉ sạc.</li>
-          <li><strong>Quyền truy cập cổng Serial:</strong> Trên Linux, bạn có thể cần thêm người dùng vào nhóm <code>dialout</code> (<code>sudo usermod -a -G dialout $USER</code>). Trên macOS và Windows, trình duyệt sẽ tự động xin quyền truy cập.</li>
-        </ul>
-      </div>
-    </div>
 
     <!-- GÓP Ý & BÁO LỖI -->
     <div class="card card-feedback" id="feedback">
@@ -358,35 +641,46 @@
       </form>
     </div>
 
-    <div id="changelog-modal" class="changelog-modal" role="dialog" aria-modal="true" aria-labelledby="changelog-modal-title" hidden>
-      <div class="changelog-dialog">
-        <div class="changelog-dialog-header">
-          <div>
-            <div class="changelog-eyebrow">NHẬT KÝ PHÁT HÀNH FIRMWARE</div>
-            <h3 id="changelog-modal-title">Changelog đầy đủ</h3>
-            <p id="changelog-modal-subtitle" class="changelog-subtitle">v2.0.7-vn</p>
-          </div>
-          <button type="button" id="changelog-modal-close" class="changelog-close-btn" aria-label="Đóng">✕</button>
-        </div>
-        <div class="changelog-tabs" role="tablist">
-          <button type="button" id="changelog-tab-selected" class="changelog-tab active" role="tab" aria-selected="true">Phiên bản đang chọn</button>
-          <button type="button" id="changelog-tab-all" class="changelog-tab" role="tab" aria-selected="false">Tất cả phiên bản</button>
-        </div>
-        <div id="changelog-modal-body" class="changelog-dialog-body"></div>
-        <div class="changelog-dialog-footer">
-          <a id="changelog-github-link" href="https://github.com/dephia31/dpReader31/releases" target="_blank" rel="noopener">Mở trên GitHub Releases ↗</a>
-          <button type="button" id="changelog-modal-done" class="btn btn-primary changelog-done-btn">Đóng</button>
-        </div>
-      </div>
-    </div>
-
     <footer>
       Dự án <a href="https://github.com/dephia31/dpReader31" target="_blank">dpReader31</a> · Firmware Metalio 4.7 Plus (ESP32-S31) · Mã nguồn mở Apache-2.0
     </footer>
+  </main>
+
+  <!-- CHANGELOG MODAL -->
+  <div id="changelog-modal" class="changelog-modal" role="dialog" aria-modal="true" aria-labelledby="changelog-modal-title" hidden>
+    <div class="changelog-dialog">
+      <div class="changelog-dialog-header">
+        <div>
+          <div class="changelog-eyebrow">NHẬT KÝ PHÁT HÀNH FIRMWARE</div>
+          <h3 id="changelog-modal-title">Changelog đầy đủ</h3>
+          <p id="changelog-modal-subtitle" class="changelog-subtitle">v2.0.7-plus-vn</p>
+        </div>
+        <button type="button" id="changelog-modal-close" class="changelog-close-btn" aria-label="Đóng">✕</button>
+      </div>
+      <div class="changelog-tabs" role="tablist">
+        <button type="button" id="changelog-tab-selected" class="changelog-tab active" role="tab" aria-selected="true">Phiên bản đang chọn</button>
+        <button type="button" id="changelog-tab-all" class="changelog-tab" role="tab" aria-selected="false">Tất cả phiên bản</button>
+      </div>
+      <div id="changelog-modal-body" class="changelog-dialog-body"></div>
+      <div class="changelog-dialog-footer">
+        <a id="changelog-github-link" href="https://github.com/dephia31/dpReader31/releases" target="_blank" rel="noopener">Mở trên GitHub Releases ↗</a>
+        <button type="button" id="changelog-modal-done" class="btn btn-primary changelog-done-btn">Đóng</button>
+      </div>
+    </div>
   </div>
 
-  <script src="red-studio-language.js?v=23"></script>
-  <script type="module" src="red-studio-app.js?v=48"></script>
+  <!-- IMAGE LIGHTBOX MODAL -->
+  <div id="image-lightbox" class="changelog-modal" role="dialog" aria-modal="true" aria-labelledby="lightbox-caption" hidden>
+    <div class="lightbox-dialog">
+      <button type="button" id="lightbox-close" class="changelog-close-btn lightbox-close" aria-label="Đóng">✕</button>
+      <img id="lightbox-img" src="" alt="">
+      <div id="lightbox-caption" class="lightbox-caption"></div>
+    </div>
+  </div>
+
+  <script src="red-studio-language.js?v=15"></script>
+  <script type="module" src="red-studio-app.js?v=39"></script>
+  <script src="red-studio-ui.js?v=2"></script>
   <script>
   (() => {
     const ENDPOINT = "https://dpreader-feedback.dephia31.workers.dev/v1/report";
