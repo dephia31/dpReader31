@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-10",
+  "updated_at": "2026-12-13",
   "apps": [
     {
       "id": "com.dpreader.lunar",
@@ -22,7 +22,7 @@
       "id": "com.dpreader.readest",
       "name": "Readest Sync",
       "name_en": "Readest Sync",
-      "version": "1.0.7",
+      "version": "1.0.10",
       "summary": "Đăng nhập QR Readest, lọc & sắp xếp tủ sách, xem tiến độ & đồng bộ",
       "summary_en": "QR sign-in to Readest Cloud, filter/sort books, progress & sync",
       "category": "Đồng bộ",
@@ -31,8 +31,8 @@
         "network",
         "books"
       ],
-      "size": 53869,
-      "sha256": "edc28df50bd2d12a9701a79fe9cc3f54d9ff0032c9176fe3b98314ffdd94a501",
+      "size": 57974,
+      "sha256": "1e4194bb9d28a6aa2fc5b13c0a41e510f4f9e048fd5d74ca0b5d314beddd33aa",
       "url": "https://dpreader.pages.dev/store/packages/com.dpreader.readest.dpa"
     }
   ]

@@ -65,6 +65,10 @@
   "Ảnh 16 MB dành cho máy đang dùng 1.4.1 trở xuống, firmware khác hoặc cần cứu máy. Xóa dữ liệu trong máy, giữ thẻ SD.": "16 MB image for 1.4.1 or earlier, other firmware or recovery. Erases internal data and preserves the SD card.",
   "Dành cho máy đã dùng dpReader 1.4.2 trở lên với NVS 256 KiB. Giữ cài đặt và dữ liệu.": "For dpReader 1.4.2 and later with 256 KiB NVS. Keeps settings and data.",
   "Phiên bản để nạp:": "Version to install:",
+  "2.0.8-plus-vn — mới nhất": "2.0.8-plus-vn — latest",
+  "2.0.7-plus-vn — bản chính thức trước": "2.0.7-plus-vn — previous release",
+  "2.0.8-vn — mới nhất": "2.0.8-vn — latest",
+  "2.0.7-vn — bản chính thức trước": "2.0.7-vn — previous release",
   "2.0.7-plus-vn — mới nhất": "2.0.7-plus-vn — latest",
   "2.0.6-plus-vn — bản chính thức trước": "2.0.6-plus-vn — previous release",
   "2.0.7-vn — mới nhất": "2.0.7-vn — latest",
@@ -190,7 +194,7 @@
   const fbVer = document.getElementById("fb-version");
   const fbEmail = document.getElementById("fb-email");
   const fbMsg = document.getElementById("fb-message");
-  if (fbVer) fbVer.placeholder = "e.g. 2.0.7-plus-vn";
+  if (fbVer) fbVer.placeholder = "e.g. 2.0.8-plus-vn";
   if (fbEmail) fbEmail.placeholder = "name@example.com";
   if (fbMsg) fbMsg.placeholder = "Describe the issue or share your suggestion…";
 })();

@@ -14,7 +14,7 @@
 
 <p align="center">
   <a href="https://dpreader.pages.dev/?lang=en"><img src="https://img.shields.io/badge/Web%20Flash-Install%20from%20Browser-D52843?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Open dpReader Web Flash"></a>
-  <a href="https://github.com/dephia31/dpReader31/releases/tag/v2.0.7-vn"><img src="https://img.shields.io/badge/dpReader-2.0.7-14131c?style=for-the-badge&amp;logo=github" alt="dpReader 2.0.7"></a>
+  <a href="https://github.com/dephia31/dpReader31/releases/tag/v2.0.8-vn"><img src="https://img.shields.io/badge/dpReader-2.0.8-14131c?style=for-the-badge&amp;logo=github" alt="dpReader 2.0.8"></a>
   <a href="https://dpreader.pages.dev/voices.html?lang=en"><img src="https://img.shields.io/badge/Voices%20%26%20AI-Setup%20Guide-2b2636?style=for-the-badge" alt="dpVTTS Voices & AI Setup Guide"></a>
 </p>
 
@@ -165,19 +165,18 @@ Download all 4 natural offline Vietnamese & Vietnamese–English `.vtts` voice m
    - **Full install**: 16 MB clean image for devices on `1.4.1` or earlier, other firmware, or recovery. Erases internal storage and preserves the microSD card.
 
 Offline desktop USB bundles & guides:
-- **[Plus USB Bundle (`2.0.7-plus-vn`)](releases/plus/dpReader-metalio47-2.0.7-plus-vn-USB.zip)** · **[Standard USB Bundle (`2.0.7-vn`)](releases/standard/dpReader-metalio47-2.0.7-vn-USB.zip)**
+- **[Plus USB Bundle (`2.0.8-plus-vn`)](releases/plus/dpReader-metalio47-2.0.8-plus-vn-USB.zip)** · **[Standard USB Bundle (`2.0.8-vn`)](releases/standard/dpReader-metalio47-2.0.8-vn-USB.zip)**
 - **[Backup & Restore Guide (VI)](docs/BACKUP_AND_RESTORE.md)** · **[Detailed Installation Guide (VI)](docs/CAI_DAT.md)**
 
 ---
 
-## Latest Release: dpReader 2.0.7
+## Latest Release: dpReader 2.0.8
 
-- **Sharper Quick Settings, balanced Shadow Home & accurate book fonts**: Crisper, slightly larger Quick Settings text; softened bold weight on Shadow Home; fixes variable fonts (such as Merriweather) rendering thinner than expected.
-- **Night Mode & 270° landscape touch fixes**: Fixes Night Mode rendering on the lower half of the screen, Quick Settings touch alignment in 270° landscape, recent-book cover updates, and minute-by-minute Home clock refresh.
-- **Smoother reading, AI Voice & Readest Sync**: Faster auto-generated covers, cleaner special-character handling, more responsive `dpVTTS` on Plus, and multi-page Readest library sync.
-- **Bluetooth stability, battery life & data safety**: More reliable Bluetooth page-turners and Bluetooth audio (Plus), smoother wake-up, better standby battery life, and safer settings/backup/Wi-Fi Transfer/dpStore/OTA handling.
+- **Completed badges & Bookshelf / Readest sync**: Shows **Completed** badges in Bookshelf for books read `>= 99.99%` and keeps Home, Bookshelf, and **Readest Sync 1.0.10** progress consistently synced (fixing alternating 100%/0% display).
+- **English dates on Shadow Home**: Automatically formats dates in English (e.g., `SUN, DEC 13`) on **Shadow** Home when the UI language is set to English.
+- **Faster rendering & longer battery life**: Sharper, faster **Shadow** typography and shadow drawing, snappier page turns, and lower standby/Bluetooth/`dpVTTS` power draw.
 
-See the full release history in **[releases/RELEASE_NOTES.md](releases/RELEASE_NOTES.md)** and **[GitHub Releases (`v2.0.7-vn`)](https://github.com/dephia31/dpReader31/releases/tag/v2.0.7-vn)**.
+See the full release history in **[releases/RELEASE_NOTES.md](releases/RELEASE_NOTES.md)** and **[GitHub Releases (`v2.0.8-vn`)](https://github.com/dephia31/dpReader31/releases/tag/v2.0.8-vn)**.
 
 ---
 
