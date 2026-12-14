@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /releases/
+Disallow: /store/
+
+Sitemap: https://dpreader.pages.dev/sitemap.xml

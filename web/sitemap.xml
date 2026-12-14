@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://dpreader.pages.dev/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dpreader.pages.dev/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dpreader.pages.dev/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dpreader.pages.dev/"/>
+  </url>
+  <url>
+    <loc>https://dpreader.pages.dev/?lang=en</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dpreader.pages.dev/voices.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dpreader.pages.dev/voices.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dpreader.pages.dev/voices.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dpreader.pages.dev/voices.html"/>
+  </url>
+  <url>
+    <loc>https://dpreader.pages.dev/voices.html?lang=en</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+</urlset>
