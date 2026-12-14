@@ -238,10 +238,75 @@ const releaseOptions = new Map();
 function snapshotReleaseOptions() {
   return Array.from(releaseVersionSelect?.options || [], option => ({value: option.value, text: option.textContent}));
 }
-releaseOptions.set(previousEdition, snapshotReleaseOptions());
+releaseOptions.set("standard", [
+  {value: "", text: t("Mới nhất", "Latest")},
+  {value: "2.0.6-vn", text: t("2.0.6-vn — bản chính thức trước", "2.0.6-vn — previous release")},
+  {value: "2.0.5-vn", text: "2.0.5-vn"},
+  {value: "2.0.4-vn", text: "2.0.4-vn"},
+  {value: "2.0.3-vn", text: "2.0.3-vn"},
+  {value: "2.0.2-vn", text: "2.0.2-vn"},
+  {value: "2.0.1-vn", text: "2.0.1-vn"},
+  {value: "2.0.0-vn", text: "2.0.0-vn"},
+  {value: "1.9.9-vn", text: "1.9.9-vn"},
+  {value: "1.9.8-vn", text: "1.9.8-vn"},
+  {value: "1.9.7-vn", text: "1.9.7-vn"},
+  {value: "1.9.6-vn", text: "1.9.6-vn"},
+  {value: "1.9.5-vn", text: "1.9.5-vn"},
+  {value: "1.9.4-vn", text: "1.9.4-vn"},
+  {value: "1.9.3-vn", text: "1.9.3-vn"},
+  {value: "1.9.2-vn", text: "1.9.2-vn"},
+  {value: "1.9.1-vn", text: "1.9.1-vn"},
+  {value: "1.9.0-vn", text: "1.9.0-vn"},
+  {value: "1.8.9-vn", text: "1.8.9-vn"},
+  {value: "1.8.8-vn", text: "1.8.8-vn"},
+  {value: "1.8.6-vn", text: "1.8.6-vn"},
+  {value: "1.8.5-vn", text: "1.8.5-vn"},
+  {value: "1.8.4-vn", text: "1.8.4-vn"},
+  {value: "1.8.3-vn", text: "1.8.3-vn"},
+  {value: "1.8.2-vn", text: "1.8.2-vn"},
+  {value: "1.8.1-vn", text: "1.8.1-vn"},
+  {value: "1.8.0-vn", text: "1.8.0-vn"},
+  {value: "1.7.9-vn", text: "1.7.9-vn"},
+  {value: "1.7.8-vn", text: "1.7.8-vn"},
+  {value: "1.7.7-vn", text: "1.7.7-vn"},
+  {value: "1.7.6-vn", text: "1.7.6-vn"},
+  {value: "1.7.5-vn", text: "1.7.5-vn"},
+  {value: "1.7.0-vn", text: "1.7.0-vn"},
+  {value: "1.6.9-vn", text: "1.6.9-vn"},
+  {value: "1.6.8-vn", text: "1.6.8-vn"},
+  {value: "1.6.7-vn", text: "1.6.7-vn"},
+  {value: "1.6.6-vn", text: "1.6.6-vn"},
+  {value: "1.5.1-vn", text: "1.5.1-vn"},
+  {value: "1.5.0-vn", text: "1.5.0-vn"},
+  {value: "1.4.9-vn", text: "1.4.9-vn"},
+  {value: "1.4.8-vn", text: "1.4.8-vn"},
+  {value: "1.4.7-vn", text: "1.4.7-vn"},
+  {value: "1.4.6-vn", text: "1.4.6-vn"},
+  {value: "1.4.5-vn", text: "1.4.5-vn"},
+  {value: "1.4.4-vn", text: "1.4.4-vn"},
+  {value: "1.4.3-vn", text: "1.4.3-vn"},
+  {value: "1.4.2-vn", text: "1.4.2-vn"},
+  {value: "1.4.1-vn", text: "1.4.1-vn"},
+  {value: "1.3.9-vn", text: "1.3.9-vn"},
+  {value: "1.3.8-vn", text: "1.3.8-vn"},
+  {value: "1.3.7-vn", text: "1.3.7-vn"},
+  {value: "1.3.5-vn", text: "1.3.5-vn"},
+  {value: "1.3.4-vn", text: "1.3.4-vn"},
+]);
 releaseOptions.set("plus", [
   {value: "", text: t("Mới nhất", "Latest")},
-  {value: "1.9.5-plus-vn", text: t("1.9.5-plus-vn — bản chính thức trước", "1.9.5-plus-vn — previous release")},
+  {value: "2.0.6-plus-vn", text: t("2.0.6-plus-vn — bản chính thức trước", "2.0.6-plus-vn — previous release")},
+  {value: "2.0.5-plus-vn", text: "2.0.5-plus-vn"},
+  {value: "2.0.4-plus-vn", text: "2.0.4-plus-vn"},
+  {value: "2.0.3-plus-vn", text: "2.0.3-plus-vn"},
+  {value: "2.0.2-plus-vn", text: "2.0.2-plus-vn"},
+  {value: "2.0.1-plus-vn", text: "2.0.1-plus-vn"},
+  {value: "2.0.0-plus-vn", text: "2.0.0-plus-vn"},
+  {value: "1.9.9-plus-vn", text: "1.9.9-plus-vn"},
+  {value: "1.9.8-plus-vn", text: "1.9.8-plus-vn"},
+  {value: "1.9.7-plus-vn", text: "1.9.7-plus-vn"},
+  {value: "1.9.6-plus-vn", text: "1.9.6-plus-vn"},
+  {value: "1.9.5-plus-vn", text: "1.9.5-plus-vn"},
   {value: "1.9.4-plus-vn", text: "1.9.4-plus-vn"},
   {value: "1.9.3-plus-vn", text: "1.9.3-plus-vn"},
   {value: "1.9.2-plus-vn", text: "1.9.2-plus-vn"},
@@ -262,6 +327,7 @@ releaseOptions.set("love-book", [
   {value: "1.4.3-love-vn", text: "1.4.3-love-vn"},
   {value: "1.4.2-love-vn", text: "1.4.2-love-vn"},
 ]);
+releaseOptions.set(previousEdition, snapshotReleaseOptions());
 function releaseSelectionChanged() {
   syncInstallationGuide();
   resetRiskAgreement();
@@ -1046,7 +1112,7 @@ function closeChangelogModal() {
 
 function openChangelogModal(tab = "selected") {
   if (!changelogModal) return;
-  const selectedVer = currentReleaseInfo?.version || document.getElementById("release-version")?.value || "1.9.0-vn";
+  const selectedVer = currentReleaseInfo?.version || document.getElementById("release-version")?.value || "2.0.7-plus-vn";
   const selectedBase = baseVersionOf(selectedVer);
   const sizeText = currentReleaseInfo?.size ? ` · ${(currentReleaseInfo.size / 1024 / 1024).toFixed(2)} MB` : "";
   if (changelogModalSubtitle) changelogModalSubtitle.textContent = `v${selectedVer.replace(/^v/, "")}${sizeText}`;
