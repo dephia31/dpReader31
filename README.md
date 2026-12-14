@@ -14,7 +14,7 @@
 
 <p align="center">
   <a href="https://dpreader.pages.dev/?lang=en"><img src="https://img.shields.io/badge/Web%20Flash-Install%20from%20Browser-D52843?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Open dpReader Web Flash"></a>
-  <a href="https://github.com/dephia31/dpReader31/releases/tag/v2.0.8-vn"><img src="https://img.shields.io/badge/dpReader-2.0.8-14131c?style=for-the-badge&amp;logo=github" alt="dpReader 2.0.8"></a>
+  <a href="https://github.com/dephia31/dpReader31/releases/tag/v2.0.9-vn"><img src="https://img.shields.io/badge/dpReader-2.0.9-14131c?style=for-the-badge&amp;logo=github" alt="dpReader 2.0.9"></a>
   <a href="https://dpreader.pages.dev/voices.html?lang=en"><img src="https://img.shields.io/badge/Voices%20%26%20AI-Setup%20Guide-2b2636?style=for-the-badge" alt="dpVTTS Voices & AI Setup Guide"></a>
 </p>
 
@@ -165,18 +165,18 @@ Download all 4 natural offline Vietnamese & Vietnamese–English `.vtts` voice m
    - **Full install**: 16 MB clean image for devices on `1.4.1` or earlier, other firmware, or recovery. Erases internal storage and preserves the microSD card.
 
 Offline desktop USB bundles & guides:
-- **[Plus USB Bundle (`2.0.8-plus-vn`)](releases/plus/dpReader-metalio47-2.0.8-plus-vn-USB.zip)** · **[Standard USB Bundle (`2.0.8-vn`)](releases/standard/dpReader-metalio47-2.0.8-vn-USB.zip)**
+- **[Plus USB Bundle (`2.0.9-plus-vn`)](releases/plus/dpReader-metalio47-2.0.9-plus-vn-USB.zip)** · **[Standard USB Bundle (`2.0.9-vn`)](releases/standard/dpReader-metalio47-2.0.9-vn-USB.zip)**
 - **[Backup & Restore Guide (VI)](docs/BACKUP_AND_RESTORE.md)** · **[Detailed Installation Guide (VI)](docs/CAI_DAT.md)**
 
 ---
 
-## Latest Release: dpReader 2.0.8
+## Latest Release: dpReader 2.0.9
 
-- **Completed badges & Bookshelf / Readest sync**: Shows **Completed** badges in Bookshelf for books read `>= 99.99%` and keeps Home, Bookshelf, and **Readest Sync 1.0.10** progress consistently synced (fixing alternating 100%/0% display).
-- **English dates on Shadow Home**: Automatically formats dates in English (e.g., `SUN, DEC 13`) on **Shadow** Home when the UI language is set to English.
-- **Faster rendering & longer battery life**: Sharper, faster **Shadow** typography and shadow drawing, snappier page turns, and lower standby/Bluetooth/`dpVTTS` power draw.
+- **EPUB page turns** — Touch, button and Bluetooth page turns take priority while the reader prepares the next chapter.
+- **Memory card access** — The reader reuses saved chapter data to avoid unnecessary card reads.
+- **Home, Bookshelf and Files** — The reader loads covers in small batches, skips unreadable covers and avoids repeated storage checks while the file list is idle.
 
-See the full release history in **[releases/RELEASE_NOTES.md](releases/RELEASE_NOTES.md)** and **[GitHub Releases (`v2.0.8-vn`)](https://github.com/dephia31/dpReader31/releases/tag/v2.0.8-vn)**.
+See the full release history in **[releases/RELEASE_NOTES.md](releases/RELEASE_NOTES.md)** and **[GitHub Releases (`v2.0.9-vn`)](https://github.com/dephia31/dpReader31/releases/tag/v2.0.9-vn)**.
 
 ---
 

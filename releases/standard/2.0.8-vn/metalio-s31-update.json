@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "edition": "standard",
+  "version": "2.0.8-vn",
+  "project": "Kiikoread_Metalio_S31",
+  "board": "Metalio-EINK4-Plus-S31",
+  "layout": "metalio-s31-dual-5m-v1",
+  "minimum_base_version": "1.4.2",
+  "usb_only": false,
+  "url": "https://dephia31.github.io/dpReader31/releases/standard/dpReader_metalio47_firmware.bin",
+  "notes": "Thêm nhãn Đã hoàn thành trong Tủ sách và đồng bộ 2 chiều với Readest.\nHỗ trợ ngày tháng tiếng Anh trên giao diện Shadow.\nTối ưu tốc độ đọc, chữ Shadow sắc nét và tiết kiệm pin hơn.\nCải thiện ổn định Bluetooth và cập nhật Readest Sync 1.0.10.",
+  "usb_parts": {
+    "bootloader.bin": {
+      "size": 18688,
+      "sha256": "beea8b165666f4929f4b30c4a73e1a1bb7532950ccffb3db5f570e5648f56b68",
+      "md5": "fa1e4a04624a666a66912e9aaed7697f"
+    },
+    "partitions.bin": {
+      "size": 3072,
+      "sha256": "5fb13c31d7bb5501fe7fbe00b34b12adfe1b304be8b3ce87f277efb613281ade",
+      "md5": "94ea2f661d23db44c71445b089ce5279"
+    },
+    "storage-empty.bin": {
+      "size": 5898240,
+      "sha256": "f103a3f681f68171fc03cff1747085f237108ef1c8aeb5107473062d2eedeb18",
+      "md5": "aab0f386dee8239caf576113e6c81841"
+    }
+  },
+  "size": 4603744,
+  "sha256": "b8f8fcca464c6ed4d2901983dc6aad16a3e110477e581da7d78e9c772baf045a",
+  "md5": "6994396e47809d33ac4aacd3e0a928b7",
+  "notes_en": "Added Completed badges in Bookshelf with two-way Readest progress sync.\nLocalized Shadow Home date headers into English.\nFaster rendering, crisper Shadow typography, and better battery life.\nImproved Bluetooth stability and updated Readest Sync to 1.0.10.",
+  "previous_version": "2.0.7-vn",
+  "clean_image": {
+    "sha256": "18789a7e46cf64d8f6bff0f6479b406e48ae6b70f874725397b8838064252825",
+    "md5": "df66224090d46826bc883c4cdec962e8"
+  }
+}
