@@ -57,7 +57,7 @@ function syncInstallationGuide() {
   const automatic = automaticLayoutSelected();
   const ed = canonicalEdition(editionSelect?.value);
   const version = document.getElementById("release-version")?.value ||
-    (ed === "plus" ? "2.0.8-plus-vn" : ed === "love-book" ? "1.8.8-love-vn" : "2.0.8-vn");
+    (ed === "plus" ? "2.0.9-plus-vn" : ed === "love-book" ? "1.8.8-love-vn" : "2.0.9-vn");
   const archivedTransition = /^1\.4\.2(?:-(?:plus|love))?-vn$/.test(version);
   document.getElementById("flash-modes").hidden = archivedTransition;
   document.getElementById("legacy-downloads").hidden = automatic;
@@ -240,7 +240,8 @@ function snapshotReleaseOptions() {
 }
 releaseOptions.set("standard", [
   {value: "", text: t("Mới nhất", "Latest")},
-  {value: "2.0.7-vn", text: t("2.0.7-vn — bản chính thức trước", "2.0.7-vn — previous release")},
+  {value: "2.0.8-vn", text: t("2.0.8-vn — bản chính thức trước", "2.0.8-vn — previous release")},
+  {value: "2.0.7-vn", text: "2.0.7-vn"},
   {value: "2.0.6-vn", text: "2.0.6-vn"},
   {value: "2.0.5-vn", text: "2.0.5-vn"},
   {value: "2.0.4-vn", text: "2.0.4-vn"},
@@ -296,7 +297,8 @@ releaseOptions.set("standard", [
 ]);
 releaseOptions.set("plus", [
   {value: "", text: t("Mới nhất", "Latest")},
-  {value: "2.0.7-plus-vn", text: t("2.0.7-plus-vn — bản chính thức trước", "2.0.7-plus-vn — previous release")},
+  {value: "2.0.8-plus-vn", text: t("2.0.8-plus-vn — bản chính thức trước", "2.0.8-plus-vn — previous release")},
+  {value: "2.0.7-plus-vn", text: "2.0.7-plus-vn"},
   {value: "2.0.6-plus-vn", text: "2.0.6-plus-vn"},
   {value: "2.0.5-plus-vn", text: "2.0.5-plus-vn"},
   {value: "2.0.4-plus-vn", text: "2.0.4-plus-vn"},
@@ -1114,7 +1116,7 @@ function closeChangelogModal() {
 
 function openChangelogModal(tab = "selected") {
   if (!changelogModal) return;
-  const selectedVer = currentReleaseInfo?.version || document.getElementById("release-version")?.value || "2.0.8-plus-vn";
+  const selectedVer = currentReleaseInfo?.version || document.getElementById("release-version")?.value || "2.0.9-plus-vn";
   const selectedBase = baseVersionOf(selectedVer);
   const sizeText = currentReleaseInfo?.size ? ` · ${(currentReleaseInfo.size / 1024 / 1024).toFixed(2)} MB` : "";
   if (changelogModalSubtitle) changelogModalSubtitle.textContent = `v${selectedVer.replace(/^v/, "")}${sizeText}`;

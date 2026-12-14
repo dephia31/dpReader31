@@ -1,3 +1,14 @@
+## dpReader 2.0.9 · Metalio 4.7 (ESP32-S31) · Standard & Plus
+
+- **Lật trang EPUB** — Máy ưu tiên thao tác chạm, phím bấm và nút lật trang Bluetooth khi đang chuẩn bị chương tiếp theo.
+- **Đọc từ thẻ nhớ** — Máy tận dụng dữ liệu chương đã lưu để tránh đọc lại từ thẻ khi không cần thiết.
+- **Trang chủ, Tủ sách và Tập tin** — Máy tải bìa theo từng lượt, bỏ qua bìa bị lỗi và hạn chế kiểm tra lại dung lượng thẻ khi danh sách đứng yên.
+- **EPUB page turns** — Touch, button and Bluetooth page turns take priority while the reader prepares the next chapter.
+- **Memory card access** — The reader reuses saved chapter data to avoid unnecessary card reads.
+- **Home, Bookshelf and Files** — The reader loads covers in small batches, skips unreadable covers and avoids repeated storage checks while the file list is idle.
+
+Firmware source commit `d34ab0a8d80c146cc8444ea6d43f81939cfd1749`.
+
 ## dpReader 2.0.8 · Metalio 4.7 (ESP32-S31) · Standard & Plus
 
 - **Nhãn Đã hoàn thành & đồng bộ Tủ sách / Readest**: Hiển thị nhãn **Đã hoàn thành** trong Tủ sách cho sách đọc từ `99,99%` trở lên, đồng bộ nhất quán giữa Trang chủ, Tủ sách và mini-app **Readest Sync 1.0.10** (sửa lỗi lúc hiện 100%, lúc hiện 0%).

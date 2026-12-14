@@ -1,14 +1,14 @@
 {
   "schema": 1,
   "edition": "plus",
-  "version": "2.0.8-plus-vn",
+  "version": "2.0.9-plus-vn",
   "project": "Kiikoread_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "layout": "metalio-s31-dual-5m-v1",
   "minimum_base_version": "1.4.2",
   "usb_only": false,
   "url": "https://dephia31.github.io/dpReader31/releases/plus/dpReader_metalio47_firmware.bin",
-  "notes": "Thêm nhãn Đã hoàn thành trong Tủ sách và đồng bộ 2 chiều với Readest.\nHỗ trợ ngày tháng tiếng Anh trên giao diện Shadow.\nTối ưu tốc độ đọc, chữ Shadow sắc nét và tiết kiệm pin hơn.\nCải thiện ổn định Bluetooth và cập nhật Readest Sync 1.0.10.",
+  "notes": "Ưu tiên lật trang bằng cảm ứng, phím và Bluetooth khi máy chuẩn bị chương EPUB tiếp theo.\nTận dụng dữ liệu đã lưu để giảm đọc thẻ nhớ.\nTải bìa theo từng lượt và bỏ qua bìa bị lỗi.\nHạn chế kiểm tra dung lượng thẻ khi danh sách tập tin đứng yên.",
   "usb_parts": {
     "bootloader.bin": {
       "size": 18688,
@@ -22,17 +22,17 @@
     },
     "storage-empty.bin": {
       "size": 5898240,
-      "sha256": "84b867b6dff7218c656cfe2f4996fc50a5dc8f43ce5526cc3d31139270d6cd6d",
-      "md5": "4ce5734e865369c6dbc408f51fd95f8b"
+      "sha256": "68a5c8f48028ba730c92f7a56a8e845d02e2ffdf3fd559ba70217622d791ea54",
+      "md5": "5c9d78ca0054d9f5f23875f33c184f50"
     }
   },
-  "size": 4783408,
-  "sha256": "155e668491abe4f1e09f0a181100b9f4e847176d670a03c4af792dc25442c292",
-  "md5": "1c62017bf7518458b6ddb375c29fe568",
-  "notes_en": "Added Completed badges in Bookshelf with two-way Readest progress sync.\nLocalized Shadow Home date headers into English.\nFaster rendering, crisper Shadow typography, and better battery life.\nImproved Bluetooth stability and updated Readest Sync to 1.0.10.",
-  "previous_version": "2.0.7-plus-vn",
+  "size": 4784720,
+  "sha256": "6dc7f1bc0b448cc4a585b8eb0362b9cefd1a5b7edfad66be92d81cb7344ef24e",
+  "md5": "4f221c4e406fb8233527e2030771bfca",
+  "notes_en": "Touch, button and Bluetooth page turns take priority while the next EPUB chapter loads.\nThe reader reuses saved chapter data to reduce card reads.\nBook covers load in small batches and unreadable covers are skipped.\nFiles avoids repeated storage checks while idle.",
+  "previous_version": "2.0.8-plus-vn",
   "clean_image": {
-    "sha256": "d7bfd549b905e2ac3aa7132b17cef45a93a693b217c9ac1d6e7dca9db7ed6696",
-    "md5": "7a815bd4255b1cafdb3f8681a80dd238"
+    "sha256": "7541b4e75d521ae42fea444d3bb5387a95f48463067de3ce48e43a6bfd2bd091",
+    "md5": "99ec69d8fa2caafca981e47910bad044"
   }
 }
