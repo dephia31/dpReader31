@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "edition": "standard",
+  "version": "2.0.7-vn",
+  "project": "Kiikoread_Metalio_S31",
+  "board": "Metalio-EINK4-Plus-S31",
+  "layout": "metalio-s31-dual-5m-v1",
+  "minimum_base_version": "1.4.2",
+  "usb_only": false,
+  "url": "https://dephia31.github.io/dpReader31/releases/standard/dpReader_metalio47_firmware.bin",
+  "notes": "Cài đặt nhanh sắc nét hơn, dịu chữ đậm Shadow và giữ đúng độ đậm font sách.\nSửa hiển thị Chế độ tối và cảm ứng xoay ngang 270 độ.\nBluetooth lật trang ổn định hơn, mở máy mượt và tiết kiệm pin hơn.\nBảo vệ dữ liệu cài đặt và cập nhật OTA ổn định hơn.\nCập nhật Readest Sync 1.0.8.",
+  "usb_parts": {
+    "bootloader.bin": {
+      "size": 18688,
+      "sha256": "39a1ecb672023e6eac9119357656f4c21d89aeb8151dab65eeb05f1351d02044",
+      "md5": "6c2ce8d541d37505c6e931ad4b11b0a2"
+    },
+    "partitions.bin": {
+      "size": 3072,
+      "sha256": "5fb13c31d7bb5501fe7fbe00b34b12adfe1b304be8b3ce87f277efb613281ade",
+      "md5": "94ea2f661d23db44c71445b089ce5279"
+    },
+    "storage-empty.bin": {
+      "size": 5898240,
+      "sha256": "3d56b7f64c737139ceb73b17c0550ff85f6bc3099d3d3433558acc9dd295c4eb",
+      "md5": "3903b6176a60b37860e90159031e420e"
+    }
+  },
+  "size": 4593040,
+  "sha256": "086253f06512f32c887767b3e0b9200fcc432380f7db2948aeeea719030103a2",
+  "md5": "258a036bacbac684e129480dc7f22af5",
+  "notes_en": "Sharper Quick Settings text, balanced Shadow Home bold weight, and accurate book font weights.\nFixed Night Mode display and 270-degree landscape touch.\nMore reliable Bluetooth page-turner, smoother wake-up, and better battery life.\nSafer settings storage and steadier OTA updates.\nUpdated Readest Sync to 1.0.8.",
+  "previous_version": "2.0.6-vn",
+  "clean_image": {
+    "sha256": "190a2a332096e6fb4120815c66bad7cb36d7576f1c7a67b1a0392e4f48f23316",
+    "md5": "66c005f68642dde60bff0e5392b28339"
+  }
+}

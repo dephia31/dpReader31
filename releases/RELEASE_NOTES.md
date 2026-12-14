@@ -1,3 +1,14 @@
+## dpReader 2.0.8 · Metalio 4.7 (ESP32-S31) · Standard & Plus
+
+- **Nhãn Đã hoàn thành & đồng bộ Tủ sách / Readest**: Hiển thị nhãn **Đã hoàn thành** trong Tủ sách cho sách đọc từ `99,99%` trở lên, đồng bộ nhất quán giữa Trang chủ, Tủ sách và mini-app **Readest Sync 1.0.10** (sửa lỗi lúc hiện 100%, lúc hiện 0%).
+- **Ngày tháng tiếng Anh trên giao diện Shadow**: Tự động hiển thị ngày tháng theo định dạng tiếng Anh (ví dụ `SUN, DEC 13`) trên giao diện Trang chủ **Shadow** khi chuyển ngôn ngữ hệ thống sang English.
+- **Tăng tốc hiển thị & tiết kiệm pin hơn**: Tối ưu dựng chữ và đổ bóng sắc nét trên **Shadow**, tăng tốc chuyển trang và giảm hao pin chờ / Bluetooth / đọc giọng AI (`dpVTTS`).
+- **Completed badges & Bookshelf / Readest sync**: Shows **Completed** badges in Bookshelf for books read `>= 99.99%` and keeps Home, Bookshelf, and **Readest Sync 1.0.10** progress consistently synced (fixing alternating 100%/0% display).
+- **English dates on Shadow Home**: Automatically formats dates in English (e.g., `SUN, DEC 13`) on **Shadow** Home when the UI language is set to English.
+- **Faster rendering & longer battery life**: Sharper, faster **Shadow** typography and shadow drawing, snappier page turns, and lower standby/Bluetooth/`dpVTTS` power draw.
+
+Firmware source commit `1eecc3fb3e702d1e82e6768d04d0087c0ca88501`.
+
 ## dpReader 2.0.7 · Metalio 4.7 (ESP32-S31) · Standard & Plus
 
 - **Cải thiện độ nét Cài đặt nhanh, giao diện Shadow & font sách**: Nâng cấp chữ trên bảng **Cài đặt nhanh** sắc nét và to hơn; làm dịu nét chữ đậm trên giao diện Trang chủ **Shadow**; khắc phục lỗi font sách bị mảnh nét (giữ đúng độ đậm chuẩn của các font đa nét như Merriweather).

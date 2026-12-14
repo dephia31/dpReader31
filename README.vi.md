@@ -14,7 +14,7 @@
 
 <p align="center">
   <a href="https://dpreader.pages.dev/"><img src="https://img.shields.io/badge/Web%20Flash-N%E1%BA%A1p%20ngay%20qua%20tr%C3%ACnh%20duy%E1%BB%87t-D52843?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Mở dpReader Web Flash"></a>
-  <a href="https://github.com/dephia31/dpReader31/releases/tag/v2.0.7-vn"><img src="https://img.shields.io/badge/dpReader-2.0.7-14131c?style=for-the-badge&amp;logo=github" alt="dpReader 2.0.7"></a>
+  <a href="https://github.com/dephia31/dpReader31/releases/tag/v2.0.8-vn"><img src="https://img.shields.io/badge/dpReader-2.0.8-14131c?style=for-the-badge&amp;logo=github" alt="dpReader 2.0.8"></a>
   <a href="https://dpreader.pages.dev/voices.html"><img src="https://img.shields.io/badge/Voices%20%26%20AI-H%C6%B0%E1%BB%9Bng%20d%E1%BA%ABn-2b2636?style=for-the-badge" alt="Hướng dẫn Voices & AI"></a>
 </p>
 
@@ -165,19 +165,18 @@ Tải trọn bộ 4 giọng đọc Tiếng Việt & Việt–Anh tự nhiên ch�
    - **Nạp toàn phần**: Ảnh 16 MB dành cho máy từ `1.4.1` trở xuống, firmware khác hoặc cứu máy. Xóa bộ nhớ trong và giữ nguyên thẻ microSD.
 
 Bộ cài USB offline cho máy tính & tài liệu:
-- **[Bộ USB Plus (`2.0.7-plus-vn`)](releases/plus/dpReader-metalio47-2.0.7-plus-vn-USB.zip)** · **[Bộ USB Standard (`2.0.7-vn`)](releases/standard/dpReader-metalio47-2.0.7-vn-USB.zip)**
+- **[Bộ USB Plus (`2.0.8-plus-vn`)](releases/plus/dpReader-metalio47-2.0.8-plus-vn-USB.zip)** · **[Bộ USB Standard (`2.0.8-vn`)](releases/standard/dpReader-metalio47-2.0.8-vn-USB.zip)**
 - **[Hướng dẫn sao lưu](docs/BACKUP_AND_RESTORE.md)** · **[Hướng dẫn cài đặt chi tiết](docs/CAI_DAT.md)**
 
 ---
 
-## Bản phát hành mới nhất: dpReader 2.0.7
+## Bản phát hành mới nhất: dpReader 2.0.8
 
-- **Cải thiện độ nét Cài đặt nhanh, giao diện Shadow & font sách**: Chữ trên Cài đặt nhanh sắc nét và to hơn; làm dịu nét chữ đậm trên Shadow; khắc phục lỗi font đa nét (như Merriweather) bị mảnh.
-- **Sửa Night Mode & cảm ứng xoay ngang 270°**: Sửa hiển thị phần dưới màn hình ở Night Mode, lệch vùng chạm Cài đặt nhanh khi xoay ngang 270°, tự động cập nhật bìa sách gần đây và đồng hồ Trang chủ.
-- **Tối ưu đọc sách, Giọng đọc AI & Readest Sync**: Dựng bìa nhanh hơn, phản hồi `dpVTTS` mượt hơn trên Plus và đồng bộ thư viện Readest nhiều trang.
-- **Ổn định Bluetooth, tiết kiệm pin & bảo vệ dữ liệu**: Nút bấm lật trang Bluetooth và âm thanh Bluetooth ổn định hơn, tiết kiệm pin chờ, tăng cường an toàn lưu cài đặt, Wi-Fi Transfer, `dpStore` và OTA.
+- **Nhãn Đã hoàn thành & đồng bộ Tủ sách / Readest**: Hiển thị nhãn **Đã hoàn thành** trong Tủ sách cho sách đọc từ `99,99%` trở lên, đồng bộ nhất quán giữa Trang chủ, Tủ sách và mini-app **Readest Sync 1.0.10** (sửa lỗi lúc hiện 100%, lúc hiện 0%).
+- **Ngày tháng tiếng Anh trên giao diện Shadow**: Tự động hiển thị ngày tháng theo định dạng tiếng Anh (ví dụ `SUN, DEC 13`) trên giao diện Trang chủ **Shadow** khi chuyển ngôn ngữ hệ thống sang English.
+- **Tăng tốc hiển thị & tiết kiệm pin hơn**: Tối ưu dựng chữ và đổ bóng sắc nét trên **Shadow**, tăng tốc chuyển trang và giảm hao pin chờ / Bluetooth / đọc giọng AI (`dpVTTS`).
 
-Xem toàn bộ lịch sử phiên bản tại **[releases/RELEASE_NOTES.md](releases/RELEASE_NOTES.md)** và **[GitHub Releases (`v2.0.7-vn`)](https://github.com/dephia31/dpReader31/releases/tag/v2.0.7-vn)**.
+Xem toàn bộ lịch sử phiên bản tại **[releases/RELEASE_NOTES.md](releases/RELEASE_NOTES.md)** và **[GitHub Releases (`v2.0.8-vn`)](https://github.com/dephia31/dpReader31/releases/tag/v2.0.8-vn)**.
 
 ---
 
