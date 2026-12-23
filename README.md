@@ -20,7 +20,7 @@
 </p>
 
 <p align="center">
-  <img src="web/assets/og-dpreader.png" width="840" alt="dpReader Firmware & E-Ink Web Studio">
+  <img src="web/assets/og-dpreader-en.png" width="840" alt="dpReader Firmware & E-Ink Web Studio">
 </p>
 
 | Pillar | Highlight |
