@@ -9,27 +9,42 @@
 <h1 align="center">dpReader — Reading reinvented, flashed straight from your browser</h1>
 
 <p align="center">
-  Open-source EPUB &amp; TXT firmware engineered for <strong>Metalio 4.7</strong> (<code>ESP32-S31</code>, 16 MB flash): crisp <strong>dpMetal</strong> text rendering, <strong>Lua 5.4 dpStore</strong> mini-apps, offline <strong>dpVTTS</strong> neural speech, an in-book <strong>AI Assistant</strong>, and multi-tier battery optimization.
+  Open-source e-reader firmware engineered for <strong>Metalio 4.7</strong> (<code>ESP32-S31</code>, 16 MB flash): unified <strong>2.3.9</strong> build supporting <strong>EPUB, TXT, PRC, MOBI, AZW3, XTC &amp; XTCH</strong>, jet-black <strong>dpMetal Core &amp; Core Thin</strong> rendering, <strong>8 Lua 5.4 dpStore</strong> mini-apps, <strong>XiaoZhi AI</strong>, <strong>9 built-in UI languages</strong>, multilingual offline <strong>dpVTTS</strong> speech, and a full browser-based <strong>Web Studio</strong>.
 </p>
 
 <p align="center">
   <a href="https://dpreader.pages.dev/?lang=en"><img src="https://img.shields.io/badge/Web%20Flash-Install%20from%20Browser-D52843?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Open dpReader Web Flash"></a>
-  <a href="https://github.com/dephia31/dpReader31/releases/tag/v2.0.9-vn"><img src="https://img.shields.io/badge/dpReader-2.0.9-14131c?style=for-the-badge&amp;logo=github" alt="dpReader 2.0.9"></a>
-  <a href="https://dpreader.pages.dev/voices.html?lang=en"><img src="https://img.shields.io/badge/Voices%20%26%20AI-Setup%20Guide-2b2636?style=for-the-badge" alt="dpVTTS Voices & AI Setup Guide"></a>
+  <a href="https://dpreader.pages.dev/releases/RELEASE_NOTES.md"><img src="https://img.shields.io/badge/dpReader-2.3.9%20Unified-14131c?style=for-the-badge&amp;logo=github" alt="dpReader 2.3.9"></a>
+  <a href="https://dpreader.pages.dev/epub-tools?lang=en"><img src="https://img.shields.io/badge/Web%20Studio-EPUB%20%26%20Font%20Tools-3a3448?style=for-the-badge" alt="dpReader Web Studio"></a>
+  <a href="https://dpreader.pages.dev/voices?lang=en"><img src="https://img.shields.io/badge/Voices%20%26%20AI-Setup%20Guide-2b2636?style=for-the-badge" alt="dpVTTS Voices & AI Setup Guide"></a>
+</p>
+
+<p align="center">
+  <img src="web/assets/og-dpreader.png" width="840" alt="dpReader Firmware & E-Ink Web Studio">
 </p>
 
 | Pillar | Highlight |
 | :--- | :--- |
-| **dpMetal + PIE SIMD** | Crisp 4-level ink (`dpMetal spBold` default) & smooth water-wave page turns on Core 1 |
-| **Offline dpVTTS & Bluetooth** | 4 Vietnamese & bilingual neural voices (`0.9x`–`1.75x`) & screen-off Pocket Listen mode (Plus) |
-| **dpStore Mini-Apps (Lua 5.4)** | Readest Cloud 2-way sync, offline Vietnamese Lunar Calendar & 0 B RAM release on exit |
-| **Deep Power Optimization** | 40 MHz DFS idle clock, USB PHY suspend on battery, Light Sleep → Deep Sleep → Scheduled Off |
+| **dpMetal + PIE SIMD** | Jet-black blink-free `dpMetal Core` & `Core Thin` text on Core 1 with anti-speck paper & minimal floating reader dock |
+| **8 `dpStore` Mini-Apps** | Lunar Calendar bloc, Google Drive, `dpPet` virtual pet, 5-game Hub, Readest Sync, TTS Reader, Language & Pet Stores |
+| **XiaoZhi & Multi-AI** | 3-step QR pairing with native voice + book-aware answers; Gemini, Groq, OpenRouter, OpenAI & Ollama (`0 RAM` when off) |
+| **9 Languages & Deep Power** | 9 built-in UI languages, 10+ offline TTS reading languages, 40 MHz DFS idle clock & accurate 100% fuel gauge |
 
 ---
 
-## Multiple Home Styles Built for E-Ink
+## One Unified Firmware (`2.3.0+`)
 
-Switch instantly anytime under **Settings → Personalization → Theme** — from the atmospheric **Shadow Home** (default on Standard & Plus) to distraction-free **I Love Book**:
+Starting with **`2.3.0`**, dpReader merges the former *Standard* and *Plus* builds into **one streamlined unified firmware (`-vn`)**. Both older Standard and Plus devices upgrade seamlessly:
+
+- **Smaller, faster core**: Keeps offline essentials built in while heavy extras (multilingual TTS voices, CJK/Thai fonts, and 15+ Kawaii companions) install on demand from **`dpStore`**.
+- **Zero wasted memory**: Uninstalled mini-apps and disabled features use `0 B` RAM and zero background battery.
+- **Built-in 9 UI languages**: Vietnamese, English, German, French, Portuguese (ready offline right away), plus Chinese, Japanese, Korean, and Thai with 1-tap font downloads stored in internal Flash.
+
+---
+
+## 6 E-Ink Home Styles & Interactive Companion
+
+Switch instantly anytime under **Settings → Personalization → Theme** — from the atmospheric **Shadow Home** to expansive dockless layouts and distraction-free **I Love Book**:
 
 | Shadow · Window (Default) | Shadow · Afternoon Sun | Journal |
 | :---: | :---: | :---: |
@@ -39,119 +54,134 @@ Switch instantly anytime under **Settings → Personalization → Theme** — fr
 | Full Dashboard | New Home | I Love Book |
 | :---: | :---: | :---: |
 | <img src="web/assets/home-full.webp" width="210" alt="Full Home Dashboard"> | <img src="web/assets/home-new.webp" width="210" alt="New Home"> | <img src="web/assets/home-love-book.webp" width="210" alt="I Love Book"> |
-| Continue Reading card, daily goal ring, 4 customizable shortcut slots (14 actions + pinned Mini-Apps). | Centered book cover, prominent Continue Reading pill, 7-day streak bar, and swipe-up quick menu. | Classic direct-to-reader layout, lightweight folder browser, no heavy shelf chrome, 2-button dock. |
+| Continue Reading card, daily goal ring, 4 customizable shortcut slots (14 actions + pinned Mini-Apps). | Centered book cover, prominent Continue Reading pill, 7-day streak bar, and dockless swipe navigation. | Classic direct-to-reader layout, lightweight folder browser, and expansive dockless reading focus. |
+
+- **Talking Home Companion (`2.3.9`)**: Download 15+ Kawaii pets from the Pet Store. Your Home companion shows playful time-of-day speech bubbles on tap or when returning from a book (toggleable in *Settings → Home screen*).
+- **Long-Press Shortcut**: Press and hold the companion on Home to jump straight into **`dpPet`** (or its `dpStore` page if not yet installed).
 
 ---
 
-## Complete Firmware Capabilities (7 Pillars)
+## Complete Firmware Capabilities (8 Pillars)
 
-### 01 · Display & Reader Engine (`dpMetal`)
+### 01 · `dpMetal` Display & Redesigned Reader Engine
 
 <p align="center">
-  <img src="web/assets/feature-reader-dpmetal.webp" width="240" alt="dpMetal Reader with Woodcut Border">
+  <img src="web/assets/feature-reader-dpmetal.webp" width="230" alt="dpMetal Reader with Woodcut Border">
+  <img src="web/assets/feature-reader-menu.webp" width="230" alt="Redesigned Reader Menu with Progress Ring and Floating Dock">
 </p>
 
-Dual-core E-Ink pipeline using **Core 1 RISC-V PIE SIMD** acceleration for fast, crisp page turns without constant full-screen flashes on the 4.7" 1216×684 panel, backed by a 4-slot SD layout cache and PSRAM next-chapter pre-layout:
+Dual-core E-Ink pipeline using **Core 1 RISC-V PIE SIMD** acceleration for crisp, fast page turns without harsh flashing on the 4.7" 1216×684 panel, backed by PSRAM font table caching and next-chapter pre-layout:
 
-- **5 Text Rendering Modes**: `dpMetal spBold` (default), `dpMetal Bold`, `dpMetal DarkS`, `dpMetal White` (16-level grayscale AA), and Pure Monochrome (1-bit).
-- **Water-Wave Turns & Night Mode**: Fast Wave, Silk Wave, plus dedicated Night Mode eliminating 6-page white flashes.
-- **27 Page Borders & 4 Reading Guides**: 11 vector + 16 full-bleed woodcut borders, 4 line guides, independent inner margins, and automatic frontlight-adaptive emboldening.
-- **360° Rotation & Smart Headings**: Rotate `0°`/`90°`/`180°`/`270°` (button or two-finger twist), smart centered chapter title split, and instant EPUB/TXT chapter pre-layout.
+- **Jet-Black `dpMetal Core` & `Core Thin`**: Blink-free transitions with cleaner anti-speck paper, reduced ghosting, corner-notch protection, GPOS kerning, plus 16-level grayscale AA and Pure Monochrome (1-bit).
+- **Redesigned Reader Menu (`2.3.8`)**: Compact top header with a circular reading-progress ring, paired with a minimal rounded floating bottom icon dock.
+- **Broad Format Support**: Reads **EPUB, TXT, PRC, MOBI, AZW, AZW3** (DRM-free), and **XTC / XTCH** with covers, TOC, and full search.
+- **Typography & Layout Tools**: **Focus Reading** (bolds leading word halves), **Hyphenation** (*Auto / English / Off* + custom `.dic`), **47 page borders** (vector, woodcut & 8 rounded floral), Whole Book or Current Chapter progress bar, 360° rotation, locked 100% status/footer scaling, and auto-normalized small system fonts.
 
-### 02 · Bookshelf, Notes & Reading Stats
+### 02 · Bookshelf, Highlights & Offline Dictionary
 
 <p align="center">
   <img src="web/assets/feature-library.webp" width="220" alt="dpReader Bookshelf">
+</p>
+
+Bookshelf scans once, caches covers across restarts/updates (6 pages persistent on SD), and switches tabs instantly with zero background drain:
+
+- **4 Shelf Styles & Favorites**: Large Cover, Grid, List, and Compact views; **Favorites** tab, Author/Folder filters (swipe left edge to clear), live Search, Bulk Manage, and automatic **Completed** badges (`>= 99.99%`).
+- **Full-Book Highlights & `My Clippings.txt`**: Unified Highlights & Notes panel with 3 filters (*All / Highlights / Notes*), tap-to-jump navigation, and automatic Kindle-compatible `/sdcard/My Clippings.txt` export/restore.
+- **Offline StarDict & File Image Viewer**: Long-press to look up words offline, open inline footnotes, search full book (Vietnamese accented & accent-insensitive), and browse images directly inside *Images* & *Lockscreen* folders.
+
+### 03 · Book Ticket & Reading Statistics
+
+<p align="center">
+  <img src="web/assets/feature-book-ticket.webp" width="220" alt="dpReader Book Ticket">
   <img src="web/assets/feature-stats.webp" width="220" alt="dpReader Reading Statistics">
+  <img src="web/assets/feature-books-stats.webp" width="220" alt="dpReader Books Stats">
 </p>
 
-Bookshelf scans once and caches covers and progress in PSRAM — zero background battery drain while browsing your library:
+Tap any book in Bookshelf to open its perforated **Book Ticket** with diagonal status stamps and a 5-day bar chart — synced live with **Reading Statistics** and **Books Stats**:
 
-- **4 Shelf Styles & Completed Badges**: Large Cover, Grid, List, and Compact views; books `>= 99.99%` automatically show the **Completed** badge synced with Readest.
-- **Smart Organization**: Filter by Author, Folder, Favorites, live Search, or Bulk Manage (clear progress, remove from shelf, delete files).
-- **Long-Press Notes & Offline Dictionary**: Highlight text, add notes, open inline footnotes, search full book (accented & accent-insensitive Vietnamese), and look up **StarDict** dictionaries offline.
-- **Reading Goals & Streak Matrix**: Daily reading goal (`5–180 min`), monthly streak calendar, and 7-day / 30-day reading time charts.
+- **Perforated Book Ticket**: Cover, progress %, current chapter, total time, today's minutes, 5-day chart, inline Favorites toggle, and **Rename / Clear Progress / Delete File** actions.
+- **Status Stamps**: Automatically stamps **READING**, **COMPLETED**, or **UNREAD**; unopened books display a clean **Open** button.
+- **Reading Statistics & Books Stats**: Clean full-screen view tracking daily goal ring (`5–180 min/day`), monthly total, 7-day chart, and **Reading / Completed** book lists linking straight back to each Book Ticket.
 
-### 03 · `dpStore` Mini-Apps (`Lua 5.4`)
+### 04 · `dpStore` Mini-Apps Ecosystem (`Lua 5.4` · 8 Apps)
 
 <p align="center">
-  <img src="web/assets/feature-dpstore.webp" width="220" alt="dpStore Readest Sync">
-  <img src="web/assets/feature-lunar.webp" width="220" alt="Vietnamese Lunar Calendar Mini-App">
+  <img src="web/assets/feature-lunar-bloc.webp" width="220" alt="Redesigned Hoàng Lịch Lunar Calendar">
+  <img src="web/assets/feature-dppet.webp" width="220" alt="dpPet Virtual Pet Companion">
+  <img src="web/assets/feature-gdrive.webp" width="220" alt="Google Drive Mini-App">
+  <img src="web/assets/feature-games.webp" width="220" alt="Offline Mini Games Hub">
 </p>
 
-Mini-apps run strictly inside a **512 KiB PSRAM sandbox** and release 100% of memory and network resources the moment you exit:
+Every mini-app runs inside an isolated **512 KiB PSRAM Lua 5.4 sandbox** and frees `100%` of RAM on exit:
 
-- **Readest Sync (`v1.0.10`)**: 1-tap QR pairing for Session + CrossPoint KOSync, browse cloud EPUBs, download straight to microSD, and 2-way sync reading progress & **Completed** status.
-- **Vietnamese Lunar Calendar**: 100% offline astronomical calculation (UTC+7) with Can Chi, 24 solar terms, Auspicious Hours, and interactive month grid.
-- **Pin & Online Catalog**: Pin any mini-app directly to Home shortcut slots and install verified SHA-256 updates online.
+- **Smooth `2.3.9` UX**: Tap anywhere on a card to launch, swipe from the left edge to go back, enjoy lightweight floating update pills with zero lag, and rely on automatic microSD save backups for games.
 
-### 04 · Plus Edition · Offline `dpVTTS` & Bluetooth Audio
+| Mini-App | Version | Highlight |
+| :--- | :---: | :--- |
+| **Vietnamese Lunar Calendar** | `v1.0.9` | Redesigned Hoàng Lịch wall bloc Today view + unified month grid, 100% offline UTC+7 |
+| **Google Drive** | `v1.0.3` | Scan QR on your phone to pick & download books directly to microSD (`FW ≥ 2.3.9`) |
+| **dpPet Companion** | `v2.0.2` | Virtual pet with 5 animations, 6 accessories, quests, 8 postcards, 3 mini-games & SD backup (`FW ≥ 2.3.9`) |
+| **Mini Games Hub** | `v1.0.1` | 5 offline E-Ink games: **2048**, **Sudoku**, **Gomoku AI**, **Minesweeper** & **15-Puzzle** |
+| **Readest Sync** | `v1.0.10` | QR sign-in to Readest Cloud, browse & download EPUBs, 2-way progress & Completed sync |
+| **TTS Reader** | `v2.0.1` | Offline audiobook player & multilingual `dpVTTS` voice pack downloader |
+| **Language Fonts** | `v1.1.0` | Switch 5 built-in Latin languages & download CJK/Thai fonts straight to internal Flash |
+| **Pet Store** | `v1.0.1` | Download, preview, apply & manage 15+ Kawaii Home companions on microSD |
 
 <p align="center">
-  <img src="web/assets/feature-tts-pocket.webp" width="240" alt="Offline dpVTTS Reader and Pocket Listen Mode">
+  <img src="web/assets/feature-dpstore.webp" width="220" alt="Readest Sync on dpStore">
 </p>
 
-Quantized int8 VITS speech synthesis running directly in PSRAM with RISC-V PIE acceleration — natural Vietnamese & English reading anywhere with zero internet:
-
-- **4 Neural Voice Packs**: Female Vietnamese & bilingual Vietnamese–English (`M`/`S` sizes), adjustable speed `0.9x`–`1.75x`, sleep timer, and soft volume limiter.
-- **Paragraph Tracking & Docked Player**: Smoothly underlines the spoken paragraph, hides footer clutter, and auto-advances across chapters.
-- **Pocket Listen Mode**: Turns off the frontlight and locks touch wake to only the Unlock button region to eliminate accidental pocket taps.
-- **Speaker or Bluetooth Headphones**: Switch cleanly between built-in speaker and BT headphones with automatic 5-minute idle disconnect.
-
-### 05 · AI Assistant & Push-to-Talk Voice
+### 05 · Multilingual Offline `dpVTTS` & Bluetooth Audio
 
 <p align="center">
-  <img src="web/assets/feature-ai-notes.webp" width="240" alt="AI Assistant and Push-to-Talk">
+  <img src="web/assets/feature-tts-pocket.webp" width="230" alt="Offline dpVTTS Reader and Pocket Listen Mode">
 </p>
 
-Completely **OFF by default** (`0 RAM`, `0 battery`). When enabled, Wi-Fi stays off until needed and closes immediately on exit or lock:
+Install the **TTS Reader** mini-app to run quantized int8 VITS neural speech locally in PSRAM with Core 1 PIE acceleration — zero internet required:
 
-- **5 AI Providers & Presets**: Gemini Native (with optional Google Search Grounding), Groq, OpenRouter, OpenAI, and local Ollama LAN — each keeping its own saved API key.
-- **In-Book Lookup & Vocab Log**: Long-press any passage to Explain, Translate to Vietnamese, Learn Vocabulary (IPA + example), or Summarize, and save to `ai-vocab.txt`.
-- **Spoiler-Free Story Catch-Up**: Builds a multi-chapter snapshot strictly up to your exact current page so AI never spoils upcoming chapters.
-- **Voice Push-to-Talk (Plus Edition)**: Hold the side AI key (`GPIO61`) or tap Speak to ask by voice and hear answers read aloud via `dpVTTS`.
+- **Vietnamese, Bilingual & 10 Foreign Languages**: 5 natural VI / VI–EN / EN voices (`0.9x`–`1.75x`) plus **German, French, Portuguese, Spanish, Indonesian, Hindi, Chinese, Japanese, Korean, and Thai** organized by language tab.
+- **Auto-Repair Voice Downloads**: *Download all* automatically restores missing `lex_en.bin`, `lex_eu.bin`, and `lex_th.bin` lexicons.
+- **Pocket Listen & Bluetooth**: Paragraph underlining, sleep timer, auto-advance chapters, screen-off Pocket Listen mode locking touch wake to the Unlock region, and built-in speaker or Bluetooth headphones (auto-disconnect after 5 min idle).
 
-### 06 · Quick Settings, Controls & Deep Battery
+### 06 · XiaoZhi AI & Multi-Provider Assistant
 
 <p align="center">
-  <img src="web/assets/feature-quick-sync.webp" width="240" alt="Quick Settings and Dual-Tone Frontlight">
+  <img src="web/assets/feature-xiaozhi-ai.webp" width="230" alt="XiaoZhi AI Assistant with Book Context and Voice">
+  <img src="web/assets/feature-ai-notes.webp" width="230" alt="AI Assistant Lookup and Push-to-Talk">
 </p>
 
-- **Quick Settings & Daily Light Schedule**: Swipe down from the top edge for 10 quick toggles, separate Cold/Warm sliders, 3 presets, and automatic daily frontlight schedules.
-- **BLE Remotes & Custom Controls**: Pair Bluetooth page turners with key learning and 3-phase pointer deduplication; customize 7 hardware keys, 5 reading gestures, and AI Action Menu.
-- **6 Cover-Collage Lock Screens**: Display 6 creative collage layouts (including Asymmetric Collage) or Pure Full Cover in 16-level grayscale while locked.
-- **Multi-Tier Power Saving**: Idle drops CPU to 40 MHz DFS, suspends USB PHY on battery, escalates Light Sleep → Deep Sleep → Scheduled Power-Off, and backs up config separately from progress.
+Completely **OFF by default** (`0 RAM`, `0 battery`). Wi-Fi stays off until triggered and closes immediately on exit or lock:
 
-### 07 · Transfer, Sync & Over-the-Air Updates
+- **XiaoZhi AI (Default First Preset, `2.3.2+`)**: Fast **3-step QR / 6-digit code pairing**, supports XiaoZhi Cloud and self-hosted LAN servers, native voice playback with automatic offline `dpVTTS` fallback, book-aware context, and accent-insensitive Vietnamese character lookup.
+- **5 More AI Providers**: Gemini Native (with Google Search Grounding), Groq, OpenRouter, OpenAI, and local Ollama LAN — each preserving its own API key.
+- **In-Book Lookup & Spoiler-Free Recap**: Long-press any passage to Explain, Translate, Learn Vocabulary (saves to `ai-vocab.txt`), or Summarize up to your exact current page; hold the side AI key (`GPIO61`) for Push-to-Talk voice chat.
 
-- **Wi-Fi LAN & Direct Hotspot**: Send books, fonts, or voices wirelessly from phone or laptop via `dpreader.local` or direct QR hotspot.
-- **USB Mass Storage**: Switch directly into USB disk mode on-device to mount the microSD card on macOS, Windows, or Linux.
-- **OPDS & KOSync 2-Way**: Browse Calibre-Web OPDS catalogs directly on the e-reader and sync KOReader progress with conflict protection.
-- **Wi-Fi OTA & Online Fonts**: Check and install official Standard/Plus updates or browse online Vietnamese fonts directly on the device.
+### 07 · 9 Built-In Languages, Quick Settings & Deep Battery
 
----
+<p align="center">
+  <img src="web/assets/feature-quick-sync.webp" width="230" alt="Quick Settings and Dual-Tone Frontlight">
+</p>
 
-## Standard vs Plus
+- **9 UI Languages & 15 Online Fonts**: Instant offline Vietnamese, English, German, French, and Portuguese; 1-tap Flash font downloads for Chinese, Japanese, Korean, and Thai; plus 15 curated free Vietnamese/Chinese/Japanese fonts across 3 paginated screens.
+- **Quick Settings & Controls**: Swipe down for 10 quick toggles, dual-tone Cold/Warm sliders with perceptual night dimming & schedules, 7 customizable hardware keys, BLE page-turner remotes, and 6 cover-collage lock screens.
+- **Deep Battery & Accurate 100% Gauge (`2.3.9`)**: 40 MHz DFS idle clock, USB PHY suspend on battery, Light Sleep → Deep Sleep → Scheduled Power-Off, batched SD/Flash writes, and fixed fuel gauge stalling so charging accurately reports `100%`.
+- **On-Device Changelog**: Browse paginated bilingual release notes right inside *Settings → About Firmware → Changelog*.
 
-Both editions share the exact same **dpMetal** reading engine, **Shadow Home**, **dpStore** mini-apps, text **AI Assistant**, and deep battery optimizations. **Plus** (default on Web Flash) unlocks audio hardware & voice features:
+### 08 · Wi-Fi Manager, Sync & dpReader Web Studio
 
-| Feature | Standard (`-vn`) | Plus (`-plus-vn`) — *Default* |
-| :--- | :---: | :---: |
-| `dpMetal` + Core 1 PIE SIMD text rendering | ✓ | ✓ |
-| All Home styles (Shadow, Journal, Full, New, Love Book) & 4 Shelf styles | ✓ | ✓ |
-| `dpStore` Mini-Apps (Readest Sync, Lunar Calendar) | ✓ | ✓ |
-| Text AI Assistant, StarDict, KOSync, OPDS, BLE Remotes | ✓ | ✓ |
-| Offline `dpVTTS` neural reading (4 VI & VI-EN voices) + Pocket Listen | — | ✓ |
-| Bluetooth headphone audio + Push-to-Talk Voice AI (`GPIO61`) | — | ✓ |
+- **Upgraded Wi-Fi Manager (`2.3.8`)**: **Saved Wi-Fi** list (view, edit password, forget individual networks), signal bars, keeps active connection open while browsing, wrong-password alert with quick **Change password**, and strongest-signal fallback switching.
+- **Flexible Transfer & Sync**: Wi-Fi LAN (`dpreader.local`), QR Hotspot, USB Mass Storage, OPDS catalogs, **TLS 1.3 KOSync** (compatible with CrossPoint Sync, Readest, Techy-Notes & BookLore/Grimmory), Wi-Fi OTA, and branded **Update from SD Card** UI.
 
----
+#### Companion Tools — [dpReader Web Studio](https://dpreader.pages.dev/?lang=en)
 
-## Offline Voices Pack & AI Setup Guide
-
-Download all 4 natural offline Vietnamese & Vietnamese–English `.vtts` voice models (or individual files + `lex_en.bin`) and follow the step-by-step guide to install voices or configure your AI API key:
-
-- **[Open Voices Pack & AI Setup Guide →](https://dpreader.pages.dev/voices.html?lang=en)**
-- **[Download Full Voices Pack (`dpReader-voices-vtts.zip` · 7.5 MB)](https://dpreader.pages.dev/voices/dpReader-voices-vtts.zip)**
+| Web Tool | Purpose |
+| :--- | :--- |
+| **[Web Flash](https://dpreader.pages.dev/?lang=en)** | Flash or update Metalio 4.7 directly from Chrome, Edge, Opera, or Brave via USB-C |
+| **[EPUB Tools](https://dpreader.pages.dev/epub-tools?lang=en)** | Optimize EPUBs, compress images, fix typography, and clean chapters before copying |
+| **[Lockscreen Studio](https://dpreader.pages.dev/lockscreen?lang=en)** | Crop and dither custom 16-level grayscale E-Ink lock screens |
+| **[Font Mixer](https://dpreader.pages.dev/font-mixer?lang=en)** | Merge 4 font weights/styles into a single reader-ready font family |
+| **[Voices & AI Guide](https://dpreader.pages.dev/voices?lang=en)** | Download offline `.vtts` voice packs and follow API / XiaoZhi setup guides |
+| **[Google Drive Pairing](https://dpreader.pages.dev/gdrive)** | Pair your phone with the `Google Drive` mini-app to send books straight to microSD |
 
 ---
 
@@ -159,29 +189,30 @@ Download all 4 natural offline Vietnamese & Vietnamese–English `.vtts` voice m
 
 1. **Back up settings to microSD** (`Settings → Backup & Restore`) if you are performing a clean install.
 2. **Open [dpReader Web Flash](https://dpreader.pages.dev/?lang=en)** in Chrome, Edge, Opera, or Brave, connect your Metalio 4.7 via a USB-C data cable, and click **Connect Device** (if needed, hold **AI + Power** for 3–5s to enter BOOT mode).
-3. **Choose Edition & Mode**:
-   - **Plus** is selected by default (or choose **Standard**).
+3. **Choose Mode**:
    - **Application update**: For devices already running dpReader `1.4.2` or later (`256 KiB NVS`). Keeps your settings and data.
    - **Full install**: 16 MB clean image for devices on `1.4.1` or earlier, other firmware, or recovery. Erases internal storage and preserves the microSD card.
 
-Offline desktop USB bundles & guides:
-- **[Plus USB Bundle (`2.0.9-plus-vn`)](releases/plus/dpReader-metalio47-2.0.9-plus-vn-USB.zip)** · **[Standard USB Bundle (`2.0.9-vn`)](releases/standard/dpReader-metalio47-2.0.9-vn-USB.zip)**
+Offline desktop USB bundle & guides:
+- **[dpReader Unified USB Bundle (`2.3.9-vn`)](https://dpreader.pages.dev/releases/standard/dpReader-metalio47-2.3.9-vn-USB.zip)**
 - **[Backup & Restore Guide (VI)](docs/BACKUP_AND_RESTORE.md)** · **[Detailed Installation Guide (VI)](docs/CAI_DAT.md)**
 
 ---
 
-## Latest Release: dpReader 2.0.9
+## Latest Release: dpReader 2.3.9
 
-- **EPUB page turns** — Touch, button and Bluetooth page turns take priority while the reader prepares the next chapter.
-- **Memory card access** — The reader reuses saved chapter data to avoid unnecessary card reads.
-- **Home, Bookshelf and Files** — The reader loads covers in small batches, skips unreadable covers and avoids repeated storage checks while the file list is idle.
+- **Interactive Home companion speech & quick `dpPet` shortcut** — Your Home screen companion now shows playful time-of-day speech bubbles on tap or when returning from a book (toggleable in *Settings → Home screen*); long-press the companion to jump straight into **dpPet**.
+- **Redesigned Lunar Calendar** — Refreshed **Today** view styled like a classic wall bloc calendar paired with a unified full-frame month calendar, now opening straight to today's card on launch.
+- **New Mini-Apps: Google Drive, Games Hub & Virtual Pet (`dpPet`)** — Download books from Google Drive to the microSD card via QR pairing, unwind with classic mini-games, or raise a virtual pet with outfits, animations, and decor; game progress backs up and restores automatically on the microSD card.
+- **Smoother, smarter Mini-App experience** — Tap anywhere on a mini-app card to launch it, swipe from the left edge to go back, and get a lightweight floating pill whenever a mini-app update is available without slowing down the app.
+- **Fixed battery percentage stalling at 90–94% when charging** — Resolved a fuel gauge reporting stall near full charge so the battery indicator reaches 100% accurately and reliably.
 
-See the full release history in **[releases/RELEASE_NOTES.md](releases/RELEASE_NOTES.md)** and **[GitHub Releases (`v2.0.9-vn`)](https://github.com/dephia31/dpReader31/releases/tag/v2.0.9-vn)**.
+See the full release history in **[RELEASE_NOTES.md](https://dpreader.pages.dev/releases/RELEASE_NOTES.md)**.
 
 ---
 
 ## Support & Feedback
 
-- Enjoying dpReader? Support **Mận Quý** with a **[5-star Google Review ↗](https://search.google.com/local/writereview?placeid=ChIJnxRLntTRcDERSv9tI4pc_EQ)** or visit the **[Mận Quý Facebook Page ↗](https://www.facebook.com/nemmanquy)**.
+- Enjoying dpReader? Buy me a coffee on **[Ko-fi ↗](https://ko-fi.com/dpreader)** or **[PayPal ↗](https://paypal.me/dephia31)**.
 - Found a bug or have a suggestion? **[Send Feedback & Attach Device Logs →](https://dpreader.pages.dev/?lang=en#feedback)**
 - **[License (Apache-2.0)](LICENSE)** · **[Third-Party Notices](THIRD_PARTY_NOTICES.md)**
