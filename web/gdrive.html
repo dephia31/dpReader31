@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>dpReader · Google Drive Picker</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <style>
+    :root {
+      --bg: #f5f5f7;
+      --card: #ffffff;
+      --ink: #111111;
+      --muted: #62666f;
+      --border: #e2e4e8;
+      --accent: #111111;
+      --accent-ink: #ffffff;
+      --ok-bg: #eef7f1;
+      --ok-ink: #166534;
+      --warn-bg: #fef7e6;
+      --warn-ink: #92400e;
+      --err-bg: #fef2f2;
+      --err-ink: #991b1b;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 20px 16px 40px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.45;
+    }
+    .wrap {
+      max-width: 520px;
+      margin: 0 auto;
+    }
+    .top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 16px;
+    }
+    .brand {
+      font-weight: 700;
+      font-size: 18px;
+      letter-spacing: -0.02em;
+    }
+    .lang-btn {
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--ink);
+      border-radius: 999px;
+      padding: 6px 12px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 20px;
+      margin-bottom: 14px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 22px;
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+    }
+    p {
+      margin: 0 0 12px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+    .code-row {
+      display: flex;
+      gap: 10px;
+      margin-top: 8px;
+    }
+    .code-input {
+      flex: 1;
+      height: 48px;
+      border: 1.5px solid var(--border);
+      border-radius: 12px;
+      padding: 0 14px;
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      text-align: center;
+      outline: none;
+    }
+    .code-input:focus {
+      border-color: var(--ink);
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      min-height: 48px;
+      border: 1.5px solid var(--ink);
+      border-radius: 12px;
+      background: var(--card);
+      color: var(--ink);
+      font-size: 15px;
+      font-weight: 600;
+      cursor: pointer;
+      padding: 10px 16px;
+      margin-top: 10px;
+      text-decoration: none;
+    }
+    .btn-primary {
+      background: var(--accent);
+      color: var(--accent-ink);
+    }
+    .btn-inline {
+      width: auto;
+      margin-top: 0;
+      min-width: 104px;
+    }
+    .btn:disabled {
+      opacity: 0.5;
+      cursor: not-allowed;
+    }
+    .banner {
+      border-radius: 12px;
+      padding: 12px 14px;
+      font-size: 14px;
+      margin-top: 12px;
+      display: none;
+    }
+    .banner.show { display: block; }
+    .banner.ok { background: var(--ok-bg); color: var(--ok-ink); }
+    .banner.warn { background: var(--warn-bg); color: var(--warn-ink); }
+    .banner.err { background: var(--err-bg); color: var(--err-ink); }
+    .file-list {
+      list-style: none;
+      margin: 12px 0 0;
+      padding: 0;
+      border-top: 1px solid var(--border);
+    }
+    .file-list li {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      padding: 10px 0;
+      border-bottom: 1px solid var(--border);
+      font-size: 14px;
+    }
+    .file-name {
+      word-break: break-word;
+      font-weight: 500;
+    }
+    .file-size {
+      white-space: nowrap;
+      color: var(--muted);
+      font-size: 12px;
+    }
+    .foot {
+      text-align: center;
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 20px;
+    }
+    .foot a {
+      color: var(--ink);
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="top">
+      <div class="brand">dpReader · Google Drive</div>
+      <button id="langToggle" class="lang-btn" type="button">EN</button>
+    </div>
+
+    <div class="card">
+      <h1 data-i18n="title">Chọn sách từ Google Drive</h1>
+      <p data-i18n="subtitle">Chọn các tệp sách (.epub, .mobi, .azw3, .txt, .prc, .xtc) trên Google Drive để gửi sang máy đọc sách dpReader. Token truy cập chỉ dùng tạm thời để máy tải tệp về thẻ nhớ.</p>
+
+      <label for="pairCode" style="font-size:13px;font-weight:600;" data-i18n="codeLabel">Mã ghép nối trên máy đọc sách</label>
+      <div class="code-row">
+        <input id="pairCode" class="code-input" maxlength="6" autocomplete="off" autocapitalize="characters" placeholder="ABC123">
+        <button id="checkBtn" class="btn btn-inline" type="button" data-i18n="checkBtn">Kiểm tra</button>
+      </div>
+
+      <div id="statusBanner" class="banner"></div>
+
+      <button id="pickBtn" class="btn btn-primary" type="button" disabled data-i18n="pickBtn">Đăng nhập Google &amp; Chọn sách</button>
+      <button id="sendBtn" class="btn btn-primary" type="button" style="display:none;" data-i18n="sendBtn">Gửi sách sang dpReader</button>
+
+      <div id="skippedBanner" class="banner warn"></div>
+      <ul id="fileList" class="file-list" style="display:none;"></ul>
+    </div>
+
+    <div class="foot">
+      <span data-i18n="privacyNote">Quyền truy cập: chỉ đọc các tệp bạn chọn (drive.file).</span><br>
+      <a href="/privacy.html" data-i18n="privacyLink">Chính sách bảo mật</a> ·
+      <a href="/">dpReader Web Flash</a>
+    </div>
+  </div>
+
+  <script src="https://accounts.google.com/gsi/client" async defer></script>
+  <script src="https://apis.google.com/js/api.js" async defer></script>
+  <script src="/gdrive.js?v=1"></script>
+  <script defer src="/assets/dp-analytics.js?v=1"></script>
+</body>
+</html>

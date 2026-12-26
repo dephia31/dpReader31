@@ -1,19 +1,20 @@
 {
   "schema": 1,
   "edition": "plus",
-  "version": "2.0.9-plus-vn",
+  "version": "2.3.0-plus-vn",
   "project": "Kiikoread_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "layout": "metalio-s31-dual-5m-v1",
   "minimum_base_version": "1.4.2",
   "usb_only": false,
   "url": "https://dephia31.github.io/dpReader31/releases/plus/dpReader_metalio47_firmware.bin",
-  "notes": "Ưu tiên lật trang bằng cảm ứng, phím và Bluetooth khi máy chuẩn bị chương EPUB tiếp theo.\nTận dụng dữ liệu đã lưu để giảm đọc thẻ nhớ.\nTải bìa theo từng lượt và bỏ qua bìa bị lỗi.\nHạn chế kiểm tra dung lượng thẻ khi danh sách tập tin đứng yên.",
+  "notes": "Hợp nhất một bản firmware duy nhất và tách Đọc Sách TTS đa ngôn ngữ thành Mini-App.\nRa mắt Mini-App Gói Ngôn Ngữ tải thêm 7 ngôn ngữ giao diện cùng 10 ngôn ngữ giọng đọc mới.\nThêm tùy chọn thanh tiến độ theo Toàn sách hoặc Chương, tối ưu bộ nhớ, phông OTF và hiển thị chữ Trung.",
+  "notes_en": "Unified into one streamlined firmware with multilingual TTS Reader as an on-demand mini-app.\nAdds Language Packs mini-app for 7 new UI languages plus 10 new foreign reading voices.\nAdds Whole book or Chapter progress bar option, frees flash space, and fixes OTF and Chinese display.",
   "usb_parts": {
     "bootloader.bin": {
-      "size": 18688,
-      "sha256": "7a415364d2f264f022a737b8a112ab5d5ec1ce4db768abb140af46440637ea4f",
-      "md5": "1a6041f3166e4c07f9b3bd7c414cc51d"
+      "size": 18176,
+      "sha256": "667cc14b132c3dd288ffe00344ac08934fecc6d7f0954b5e91d405841864663f",
+      "md5": "5c275c2d8c9ed68331255a116c3d7edd"
     },
     "partitions.bin": {
       "size": 3072,
@@ -22,17 +23,16 @@
     },
     "storage-empty.bin": {
       "size": 5898240,
-      "sha256": "68a5c8f48028ba730c92f7a56a8e845d02e2ffdf3fd559ba70217622d791ea54",
-      "md5": "5c9d78ca0054d9f5f23875f33c184f50"
+      "sha256": "2301348406f9cfd649aafa2499de8694774569bbd37447b6c871a340f82f67e9",
+      "md5": "689e27c3f0c92691f30f87990dccce79"
     }
   },
-  "size": 4784720,
-  "sha256": "6dc7f1bc0b448cc4a585b8eb0362b9cefd1a5b7edfad66be92d81cb7344ef24e",
-  "md5": "4f221c4e406fb8233527e2030771bfca",
-  "notes_en": "Touch, button and Bluetooth page turns take priority while the next EPUB chapter loads.\nThe reader reuses saved chapter data to reduce card reads.\nBook covers load in small batches and unreadable covers are skipped.\nFiles avoids repeated storage checks while idle.",
-  "previous_version": "2.0.8-plus-vn",
+  "size": 4526352,
+  "sha256": "b49e3a90789c57fafd9b4ebc225836ffaae3097f4026ea5d7f7502a780b43600",
+  "md5": "f46ad34463c5ad34c10db5112e032e60",
+  "previous_version": "2.2.0-plus-vn",
   "clean_image": {
-    "sha256": "7541b4e75d521ae42fea444d3bb5387a95f48463067de3ce48e43a6bfd2bd091",
-    "md5": "99ec69d8fa2caafca981e47910bad044"
+    "sha256": "c3663fad35d0d8aafdd9e73e8c733a6dd11e1a386e33a831398e735e0b7d9d8b",
+    "md5": "02ebe480bdba551d3d281168137da7c9"
   }
 }

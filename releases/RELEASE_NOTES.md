@@ -1,3 +1,57 @@
+## dpReader 2.4.3 · Metalio 4.7 (ESP32-S31) · Unified (Standard & Plus)
+
+- **Kiểu nét chữ mặc định mới `dpMetal Core Crystal`** — Chuyển mặc định sang **`dpMetal Core Crystal`** (tự chuyển một lần cho máy nâng cấp từ bản cũ, vẫn đổi lại tùy ý sau đó) cho nền trắng trong, chữ đen sắc nét và ít bóng mờ hơn. Mô tả của cả 5 kiểu nét chữ cũng được viết lại gần gũi, dễ hiểu hơn.
+- **Tùy chỉnh *Độ đen mực* 4 mức & gọn bảng *Độ đậm chữ*** — Thêm lựa chọn độ đen lõi chữ **Gốc / Nhẹ / Vừa / Sâu** trong *Độ đậm chữ* cho nhóm `dpMetal Core` mà không làm nới hay lem nét. Gỡ bỏ công tắc *Tự tăng đậm mức 2 khi đèn sáng cao* để cài đặt gọn hơn (bản sao lưu cũ vẫn tương thích).
+- **Hạ trần đèn nền mặc định về 10% & Tự đo VCOM chuẩn hơn** — Mở rộng trần đèn nền thành 4 mức (`10% / 20% / 30% / 40%`), mặc định **Mức 0 (10% · Chuẩn)** giúp giảm xám nền và tiết kiệm khoảng một nửa dòng đèn. Nâng cấp **Tự đo VCOM** bằng phép đo hai phía hội tụ chính xác theo từng màn hình.
+- **Ưu tiên hiển thị tên sách theo metadata** — Tủ sách, Trang Chính, Màn hình khóa, Phiếu sách và thanh tiêu đề đọc sách nay ưu tiên lấy tên sách từ metadata (EPUB/MOBI/AZW3/XTC); giữ nguyên tên bạn tự sửa và tự lùi về tên tệp (bỏ đuôi) nếu không có metadata. Hỗ trợ đầy đủ tên sách và tác giả tiếng Việt dài không bị mất chữ.
+- **Tiết kiệm pin hơn khi đọc & quét Tủ sách nhanh hơn** — Tối ưu nhịp nghỉ cảm ứng, vào chế độ ngủ nhẹ sớm hơn sau mỗi lần lật trang, gom tác vụ lưu nền để giảm số lần đánh thức máy và bỏ ghi tệp cache rời thừa khi quét Tủ sách.
+- **New default `dpMetal Core Crystal` text style** — Switched the default style to **`dpMetal Core Crystal`** (one-time migration for existing installs; freely changeable afterward) for a brighter white background, crisp dark text, and less ghosting, alongside friendlier descriptions across all 5 styles.
+- **4-level *Ink darkness* & cleaner *Weight* settings** — Added **Original / Light / Medium / Deep** core ink darkness for the `dpMetal Core` group without widening font strokes, and safely removed the *Auto Tier-2 bold boost* toggle while preserving older backup compatibility.
+- **10% default frontlight ceiling & smarter Auto VCOM** — Expanded frontlight ceiling to 4 levels (`10% / 20% / 30% / 40%`), defaulting to **Level 0 (10%)** to cut background graying and frontlight power use roughly in half. Upgraded **Auto VCOM** with two-sided bracketing tuned to each panel.
+- **Metadata-first book titles** — Bookshelf, Home, Lock screen, Book ticket, and Reader now prioritize embedded metadata titles (EPUB/MOBI/AZW3/XTC), keeping custom renames and falling back to clean filenames with safe UTF-8 truncation for long Vietnamese titles and authors.
+- **Better reading battery life & faster Bookshelf scan** — Tuned touch idle polling, entered light sleep sooner after each page turn, coalesced background saves, and avoided redundant cache writes during Bookshelf refresh.
+
+Firmware source commit `9d52d8184ba17926b1b6269678f11aadefea86e3`.
+
+## dpReader 2.4.2 · Metalio 4.7 (ESP32-S31) · Unified (Standard & Plus)
+
+- **Kiểu chữ mới `dpMetal Core Fast` (mặc định khi cài mới)** — Cân bằng giữa lật trang êm mắt, chữ đen rõ nét và ít lưu bóng mờ hơn. Menu *Kiểu nét chữ* cũng được thu gọn còn 4 lựa chọn dễ dùng (`dpMetal Core`, `dpMetal Core Fast`, `dpMetal`, `dpMetal spBold`); máy đang dùng kiểu cũ đã bỏ sẽ tự chuyển về `dpMetal Core`.
+- **Giảm bóng mờ & chuyển về Trang chủ dịu mắt hơn** — `dpMetal Core` xóa chữ cũ sạch hơn sau mỗi lần lật trang. Khi thoát từ trình đọc về giao diện *Shadow Home*, màn hình chuyển mượt và bớt nháy hơn hẳn.
+- **Thanh trên và dưới trình đọc `Nhỏ gọn`, hết nháy** — Chữ, biểu tượng và thanh tiến độ được thu gọn, sắc nét để bạn tập trung đọc hơn mà không đổi số trang. Có thể chuyển lại giữa *Nhỏ gọn* và *Đầy đủ* trong *Thanh trạng thái & Chân trang*, đồng thời khắc phục tình trạng thanh dưới nháy nhẹ khi lật trang.
+- **Hiệu chuẩn màn hình dễ dàng và ổn định hơn** — Khi mở mục *Hiệu chuẩn màn hình*, máy tự kiểm tra mức gốc xuất xưởng (trên các máy có hỗ trợ) để làm mốc tham chiếu. Tính năng *Tự đo* cũng lấy nhiều lần đo và lọc bớt sai lệch để gợi ý ổn định hơn.
+- **New `dpMetal Core Fast` text style (default for new installs)** — Balances gentle page turns, crisp dark text, and reduced ghosting. The *Text Style* menu is now streamlined to 4 clear options (`dpMetal Core`, `dpMetal Core Fast`, `dpMetal`, `dpMetal spBold`), and older removed selections automatically switch to `dpMetal Core`.
+- **Cleaner pages & calmer return to *Shadow Home*** — `dpMetal Core` clears previous text more thoroughly on each turn, and leaving a book for *Shadow Home* now refreshes more smoothly with noticeably less flashing.
+- **Compact, flicker-free reader bars** — The header, footer, and progress line are slimmer and crisper so you can stay focused without changing pagination. You can switch between *Compact* and *Full* in *Status & Footer*, and stray footer flashes during page turns are fixed.
+- **Easier, steadier screen calibration** — Opening *Screen Calibration* automatically checks the factory reference value (on supported units), and *Auto measure* averages multiple readings to filter out spikes for steadier suggestions.
+
+## dpReader 2.4.1 · Metalio 4.7 (ESP32-S31) · Unified (Standard & Plus)
+
+Firmware source commit `f4ae6148c2fc5d959435f5822fe828fffdae4f65`.
+
+- **Hiển thị `dpMetal Core` mịn, đều nét và giảm bóng mờ toàn hệ thống** — Tối ưu cách dựng chữ `dpMetal Core` (tắt làm phồng thân chữ nhân tạo, căn lưới nét dọc sắc gọn, khắc phục lỗi chữ `i` bị mập trên Merriweather) và đồng bộ lõi đen `16B` cho cả giao diện lẫn `dpMetal Core`, giúp nền trắng trong hơn, giảm hạt mực li ti và bóng mờ cũ.
+- **Khôi phục VCOM mặc định `1650 mV` & cải thiện Tự đo VCOM** — Đưa mức VCOM mặc định trên Metalio 4.7 về `1650 mV`, cộng bù quang học cho tính năng **Tự đo VCOM** và bổ sung hướng dẫn tinh chỉnh `±50 mV` trực tiếp ở tab **Bóng mờ**.
+- **Mini-App WebDAV mới, phân loại tab `dpStore` & hỗ trợ OPDS lớn** — Bổ sung ứng dụng **WebDAV** trên **dpStore** (hỗ trợ nhiều máy chủ HTTP/HTTPS, duyệt thư mục lớn và tải trực tiếp sách về thẻ nhớ), chia tab danh mục (`Đọc sách` / `Trò chơi`) trong **dpStore**, và mở rộng trình duyệt OPDS đọc tới `512` mục không bị cắt trang.
+- **Bàn phím lớn dễ bấm (Telex/EN), Highlight kiểu Kobo & firmware nhẹ hơn** — Mở rộng kích thước phím kèm nút chuyển nhanh **Telex / EN** khi gõ tiếng Việt, đổi tô sáng sang dải băng kiểu Kobo kết hợp gạch chân rõ nét, và tối ưu bảng tra ngôn ngữ theo ID giúp giải phóng thêm hơn `70 KB` bộ nhớ.
+- **Refined `dpMetal Core` rendering & cleaner UI/reader ink balance** — Removed artificial stem bloating and enabled vertical-stem grid snapping (fixes bloated `i` on Merriweather), unified the `16B` black core across UI and `dpMetal Core` with cliff-free 14-level anti-aliasing for cleaner whites and less ghosting and background grain.
+- **Restored `1650 mV` default VCOM & calibrated auto-measure** — Restored the Metalio 4.7 default VCOM to `1650 mV`, added optical compensation to TPS65185 auto-measure, and updated the Calibration screen with clearer `±50 mV` Ghosting tab guidance.
+- **New WebDAV mini-app, `dpStore` category tabs & large OPDS feeds** — Added the **WebDAV** mini-app in **dpStore** (multi-server HTTP/HTTPS, large folder browsing, direct downloads to microSD), added category tabs (`Reading` / `Game`) in **dpStore**, and expanded OPDS feed parsing up to `512` entries without truncation.
+- **Larger Telex/EN keyboard, Kobo-style highlights & slimmer firmware** — Enlarged on-screen keys with a quick **Telex / EN** toggle for Vietnamese input, upgraded highlights to a Kobo-style ribbon with an underline, and switched UI lookups to indexed IDs saving over `70 KB` of flash.
+
+## dpReader 2.4.0 · Metalio 4.7 (ESP32-S31) · Unified (Standard & Plus)
+
+- **Chế độ chữ mới `dpMetal` & `dpMetal Solid`, vẫn giữ mặc định `dpMetal Core`** — Bổ sung 2 kiểu nét chữ mới với thuật toán xóa bóng mờ không nháy trắng màn hình, giữ nguyên tốc độ lật trang, độ đậm nét và hiệu ứng đóng menu êm ái; vẫn giữ mặc định **`dpMetal Core`** ở vị trí đầu để bạn tự do lựa chọn.
+- **Chống bạc màu chữ Tủ sách & mượt mà khi mở mục lục** — Cải thiện độ đậm chữ và bìa sách khi duyệt nhiều trang **Tủ sách**; tối ưu tốc độ mở mục lục (TOC) phản hồi nhanh hơn.
+- **Màn hình cập nhật OTA "Trà Nóng & Trang Sách"** — Làm mới giao diện cập nhật OTA và thẻ nhớ toàn màn hình (ẩn thanh trạng thái và thanh dock), cân đối lại logo `dpReader`, minh họa tách trà trên chồng sách, thanh tiến độ và nút hủy.
+- **Tăng kích thước nút Làm mới trong `dpStore`** — Mở rộng kích thước hiển thị và vùng chạm góc trên phải của nút **Làm mới** trong Kho tiện ích để bấm dễ dàng và chính xác hơn.
+- **Ổn định hệ thống & hoàn thiện 7 gói ngôn ngữ** — Khắc phục lỗi khôi phục sao lưu cũ sai mặc định nét chữ, xử lý nút nguồn/Back khi tải OTA, tối ưu độ mượt lật trang Tủ sách và quét mục lục, đồng thời bổ sung đầy đủ 64 chuỗi dịch còn thiếu cho cả 7 ngôn ngữ.
+- **New `dpMetal` & `dpMetal Solid` text modes (`dpMetal Core` stays default)** — Adds two flash-free anti-ghosting text modes that keep the same page-turn speed, stroke weight, and smooth menu close while keeping **`dpMetal Core`** as the default at the top of Font Settings.
+- **Prevents Bookshelf text fading & faster TOC opening** — Keeps text and covers crisp across Bookshelf pages and noticeably speeds up opening the Table of Contents.
+- **"Tea & Books" full-screen OTA update screen** — Redesigns online OTA and SD card update screens without the status bar or bottom dock, featuring a balanced `dpReader` logo, teacup-on-books artwork, progress card, and cancel button.
+- **Larger Refresh button & touch target in `dpStore`** — Enlarges both the visual pill and top-right touch hitbox of the **Refresh** button in the Mini-App Store for easier tapping.
+- **Stability fixes & complete 7-language translations** — Fixes legacy backup text-mode fallback, OTA hardware Back handling, shelf page-turn responsiveness, and adds 64 missing translations across all 7 bundled language packs.
+
+Firmware source commit `82f4f3647f08d37c4c630def268fd813f39a12f6`.
+
 ## dpReader 2.0.9 · Metalio 4.7 (ESP32-S31) · Standard & Plus
 
 - **Lật trang EPUB** — Máy ưu tiên thao tác chạm, phím bấm và nút lật trang Bluetooth khi đang chuẩn bị chương tiếp theo.

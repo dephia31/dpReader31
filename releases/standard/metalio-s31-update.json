@@ -1,19 +1,20 @@
 {
   "schema": 1,
   "edition": "standard",
-  "version": "2.0.9-vn",
+  "version": "2.4.3-vn",
   "project": "Kiikoread_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "layout": "metalio-s31-dual-5m-v1",
   "minimum_base_version": "1.4.2",
   "usb_only": false,
   "url": "https://dephia31.github.io/dpReader31/releases/standard/dpReader_metalio47_firmware.bin",
-  "notes": "Ưu tiên lật trang bằng cảm ứng, phím và Bluetooth khi máy chuẩn bị chương EPUB tiếp theo.\nTận dụng dữ liệu đã lưu để giảm đọc thẻ nhớ.\nTải bìa theo từng lượt và bỏ qua bìa bị lỗi.\nHạn chế kiểm tra dung lượng thẻ khi danh sách tập tin đứng yên.",
+  "notes": "Mặc định dpMetal Core Crystal cho nền trắng trong, chữ nét và ít bóng mờ hơn.\nThêm độ đen mực 4 mức, bỏ tăng đậm đèn mức 2 và hạ trần đèn mặc định về 10%.\nCải thiện Tự đo VCOM và ưu tiên tên sách theo metadata.\nTối ưu ngủ nhẹ, cảm ứng và quét Tủ sách giúp tiết kiệm pin.",
+  "notes_en": "Made dpMetal Core Crystal the default style for cleaner whites, crisp text, and less ghosting.\nAdded 4-level ink darkness, removed auto tier-2 bold boost, and set default frontlight ceiling to 10%.\nImproved Auto VCOM accuracy and prioritized book metadata titles.\nOptimized sleep, touch idle, and Bookshelf scanning for better battery life.",
   "usb_parts": {
     "bootloader.bin": {
-      "size": 18688,
-      "sha256": "beea8b165666f4929f4b30c4a73e1a1bb7532950ccffb3db5f570e5648f56b68",
-      "md5": "fa1e4a04624a666a66912e9aaed7697f"
+      "size": 18176,
+      "sha256": "d55be4ad14cfe86d3cac92b310516c1353db145e98030c55d5c05d30f9c475d9",
+      "md5": "8dd1152190f0f77e84a5c5122008d35a"
     },
     "partitions.bin": {
       "size": 3072,
@@ -22,17 +23,16 @@
     },
     "storage-empty.bin": {
       "size": 5898240,
-      "sha256": "1b01fbc44ee0d04c9d52e1e19d7d4af18f72b78433933e2f3ecb02eb6dad77da",
-      "md5": "b212bd8bde6c00741197b42ea8a4af54"
+      "sha256": "248c5f0b92d963b4becd2fcca45134e1c5a0c1d510df3d1a1f579c5b89024c45",
+      "md5": "6a2bce14aa47aa88abeeedb1224d4c45"
     }
   },
-  "size": 4605120,
-  "sha256": "8abf942e59eaadd593bf9a1c857f45856563cbc495611cbe635e49e215127f87",
-  "md5": "9e84c595f271ac6baac9355c7b082640",
-  "notes_en": "Touch, button and Bluetooth page turns take priority while the next EPUB chapter loads.\nThe reader reuses saved chapter data to reduce card reads.\nBook covers load in small batches and unreadable covers are skipped.\nFiles avoids repeated storage checks while idle.",
-  "previous_version": "2.0.8-vn",
+  "size": 4953872,
+  "sha256": "ee460853ff23859212dd985dcdc73fbd13d4c3b6024cceef48f0795d994afe48",
+  "md5": "67b02314efcf82c85f8cb03039c9f670",
+  "previous_version": "2.4.2-vn",
   "clean_image": {
-    "sha256": "766c37121391a8979f4c99c9ccfaddceaf7376b51f62bade4f05528e7369a690",
-    "md5": "ddd02a062a706cf4216fe12e7f98ea58"
+    "sha256": "d5f40199f2010d568e53e0c28b3d80b1f4cab5f23b137ee7348ded96e0d84ec5",
+    "md5": "194f1ba98fa807d361fcc777e0df4fc1"
   }
 }

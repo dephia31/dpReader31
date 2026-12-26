@@ -1,0 +1,173 @@
+{
+  "schema": 1,
+  "thumbs_url": "https://dpreader.pages.dev/companions/thumbs.dpt",
+  "thumbs_size": 47381,
+  "thumbs_sha256": "2cee1dbdd00dcb21b529dd107b944e3bcb81d39b59579b9cc893ca31a9d01d75",
+  "companions": [
+    {
+      "id": "cat",
+      "name": "Mèo con",
+      "name_en": "Little Cat",
+      "summary": "Mèo con đáng yêu · 7 biểu cảm",
+      "summary_en": "Cute little cat · 7 expressions",
+      "poses": 7,
+      "size": 61297,
+      "sha256": "1b47088fc7eded2d0336b7e0a2b5ad290ccda955c9d262f2e2fe72022f7fb4ce",
+      "url": "https://dpreader.pages.dev/companions/packages/cat.dpc"
+    },
+    {
+      "id": "corgi",
+      "name": "Cún Corgi",
+      "name_en": "Corgi Puppy",
+      "summary": "Cún chân ngắn vui vẻ · 7 biểu cảm",
+      "summary_en": "Cheerful corgi puppy · 7 expressions",
+      "poses": 7,
+      "size": 58592,
+      "sha256": "077e4d717674422665f2053827f9880aebeeb1f80c4ed89c209ae355dc7919b6",
+      "url": "https://dpreader.pages.dev/companions/packages/corgi.dpc"
+    },
+    {
+      "id": "bunny",
+      "name": "Thỏ Bông",
+      "name_en": "Fluffy Bunny",
+      "summary": "Thỏ tai dài dễ thương · 7 biểu cảm",
+      "summary_en": "Fluffy long-eared bunny · 7 expressions",
+      "poses": 7,
+      "size": 48819,
+      "sha256": "8af539175334d33bbbe9194ed999210afcd089b377f8068f7c8270a85f993dfd",
+      "url": "https://dpreader.pages.dev/companions/packages/bunny.dpc"
+    },
+    {
+      "id": "panda",
+      "name": "Gấu Trúc",
+      "name_en": "Baby Panda",
+      "summary": "Gấu trúc mũm mĩm · 7 biểu cảm",
+      "summary_en": "Chubby baby panda · 7 expressions",
+      "poses": 7,
+      "size": 63044,
+      "sha256": "4ec85f3cce9c0360cde2e50db469cd33488c7bb1baed9d50f03c430b1cea67e9",
+      "url": "https://dpreader.pages.dev/companions/packages/panda.dpc"
+    },
+    {
+      "id": "shiba",
+      "name": "Chó Shiba",
+      "name_en": "Shiba Inu",
+      "summary": "Cún Shiba tinh nghịch · 7 biểu cảm",
+      "summary_en": "Playful Shiba Inu · 7 expressions",
+      "poses": 7,
+      "size": 66505,
+      "sha256": "bca298f31f102072a1b93f6c7f6369df3636e4a53be26819711daa56a3075d67",
+      "url": "https://dpreader.pages.dev/companions/packages/shiba.dpc"
+    },
+    {
+      "id": "owl",
+      "name": "Cú Mèo",
+      "name_en": "Wise Owl",
+      "summary": "Cú mèo thông thái · 7 biểu cảm",
+      "summary_en": "Wise little owl · 7 expressions",
+      "poses": 7,
+      "size": 66148,
+      "sha256": "c1bf218994e44f19620e27c6eb2835c19b0488e2c042c8ae5e5cb8b802bf7a9f",
+      "url": "https://dpreader.pages.dev/companions/packages/owl.dpc"
+    },
+    {
+      "id": "fox",
+      "name": "Cáo Nhỏ",
+      "name_en": "Little Fox",
+      "summary": "Cáo nhỏ đuôi xù · 7 biểu cảm",
+      "summary_en": "Fluffy-tailed little fox · 7 expressions",
+      "poses": 7,
+      "size": 62261,
+      "sha256": "ca17a63bd15b6dcf1b8274a4f0021cb01f9b84859614b0d280a5cb77a656588c",
+      "url": "https://dpreader.pages.dev/companions/packages/fox.dpc"
+    },
+    {
+      "id": "hamster",
+      "name": "Chuột Hamster",
+      "name_en": "Chubby Hamster",
+      "summary": "Hamster má phính · 7 biểu cảm",
+      "summary_en": "Chubby-cheeked hamster · 7 expressions",
+      "poses": 7,
+      "size": 51814,
+      "sha256": "9736b8bd55244a9e9baa085ee6a962819b4b8110543ba31676123217129c860e",
+      "url": "https://dpreader.pages.dev/companions/packages/hamster.dpc"
+    },
+    {
+      "id": "penguin",
+      "name": "Chim Cánh Cụt",
+      "name_en": "Baby Penguin",
+      "summary": "Cánh cụt lạch bạch · 7 biểu cảm",
+      "summary_en": "Waddling baby penguin · 7 expressions",
+      "poses": 7,
+      "size": 48937,
+      "sha256": "b2ea8f67a13e9b6b9d274fe9a087391965b9f680c5298f818ceee08f137d70cc",
+      "url": "https://dpreader.pages.dev/companions/packages/penguin.dpc"
+    },
+    {
+      "id": "capybara",
+      "name": "Capybara",
+      "name_en": "Chill Capybara",
+      "summary": "Capybara đội quýt thư giãn · 7 biểu cảm",
+      "summary_en": "Chill capybara with tangerine · 7 expressions",
+      "poses": 7,
+      "size": 51504,
+      "sha256": "b6b9ab539e77592879c16057861a453662a247a4d6c49d519cf49bfe04d81274",
+      "url": "https://dpreader.pages.dev/companions/packages/capybara.dpc"
+    },
+    {
+      "id": "bear",
+      "name": "Gấu Nâu",
+      "name_en": "Teddy Bear",
+      "summary": "Gấu bông ấm áp · 7 biểu cảm",
+      "summary_en": "Warm teddy bear · 7 expressions",
+      "poses": 7,
+      "size": 55868,
+      "sha256": "6c9e6daaf97429535c47463412da533921978cbf054b95d7ec440ba005e60f46",
+      "url": "https://dpreader.pages.dev/companions/packages/bear.dpc"
+    },
+    {
+      "id": "cactus",
+      "name": "Xương Rồng",
+      "name_en": "Kawaii Cactus",
+      "summary": "Chậu xương rồng nở hoa · 7 biểu cảm",
+      "summary_en": "Blooming kawaii cactus · 7 expressions",
+      "poses": 7,
+      "size": 49986,
+      "sha256": "96f5ad3c82e57a719bfe779cab9a0e86ccdf67e0541e58f9f5b0e70013c3ad2d",
+      "url": "https://dpreader.pages.dev/companions/packages/cactus.dpc"
+    },
+    {
+      "id": "frog",
+      "name": "Ếch Xanh",
+      "name_en": "Happy Frog",
+      "summary": "Ếch con vui tính · 7 biểu cảm",
+      "summary_en": "Happy little frog · 7 expressions",
+      "poses": 7,
+      "size": 56667,
+      "sha256": "76b654c9b2bf5a133c899400d207530ae1facb9e39d83a084b69e64030ee115f",
+      "url": "https://dpreader.pages.dev/companions/packages/frog.dpc"
+    },
+    {
+      "id": "duck",
+      "name": "Vịt Con",
+      "name_en": "Little Duckling",
+      "summary": "Vịt con đáng yêu · 7 biểu cảm",
+      "summary_en": "Adorable little duckling · 7 expressions",
+      "poses": 7,
+      "size": 49902,
+      "sha256": "b94fe7c3ac97f2e073e77043b3b5bd21f243cfdc5d8c7428215cb12c0ca98749",
+      "url": "https://dpreader.pages.dev/companions/packages/duck.dpc"
+    },
+    {
+      "id": "koala",
+      "name": "Gấu Túi",
+      "name_en": "Baby Koala",
+      "summary": "Gấu túi ôm lá bạch đàn · 7 biểu cảm",
+      "summary_en": "Sleepy eucalyptus baby koala · 7 expressions",
+      "poses": 7,
+      "size": 67957,
+      "sha256": "0e1c2e030c649a27353aa57f25787194ce73cb99c83e5ab29920dd8c8b025740",
+      "url": "https://dpreader.pages.dev/companions/packages/koala.dpc"
+    }
+  ]
+}

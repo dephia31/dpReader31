@@ -12,6 +12,22 @@
 
   if (!english) return;
   document.documentElement.lang = "en";
+  const enTitle = "dpReader Web Flasher — Custom Firmware for Metalio Plus";
+  const enDesc = "Flash dpReader custom firmware over USB right in your browser for Metalio Plus (ESP32-S31): crisp dpMetal E-Ink text, 5 offline dpVTTS voices, EPUB optimizer & Font Mixer.";
+  const enUrl = "https://dpreader.pages.dev/?lang=en";
+  document.title = enTitle;
+  const setMeta = (selector, attr, val) => {
+    const el = document.querySelector(selector);
+    if (el) el.setAttribute(attr, val);
+  };
+  setMeta('link[rel="canonical"]', "href", enUrl);
+  setMeta('meta[name="description"]', "content", enDesc);
+  setMeta('meta[property="og:url"]', "content", enUrl);
+  setMeta('meta[property="og:locale"]', "content", "en_US");
+  setMeta('meta[property="og:title"]', "content", enTitle);
+  setMeta('meta[property="og:description"]', "content", enDesc);
+  setMeta('meta[name="twitter:title"]', "content", enTitle);
+  setMeta('meta[name="twitter:description"]', "content", enDesc);
   document.querySelectorAll("[data-en]").forEach((el) => {
     el.textContent = el.dataset.en;
   });
@@ -25,10 +41,11 @@
     el.dataset.caption = el.dataset.enCaption;
   });
   const copy = new Map(Object.entries({
-  "dpReader Metalio Plus Flasher - Trình Nạp Firmware Web": "dpReader Metalio Plus Web Flasher",
+  "dpReader Web Flash — Nạp Firmware Máy Đọc Sách Metalio Plus": "dpReader Web Flasher — Custom Firmware for Metalio Plus",
+  "dpReader — Firmware & Công Cụ Máy Đọc Sách Metalio Plus": "dpReader — Firmware & E-Ink Tools for Metalio Plus",
   "MỘT KẾT NỐI. MỘT KHỞI ĐẦU MỚI.": "USB FIRMWARE INSTALLER",
   "Sẵn sàng cho chương tiếp theo.": "Install or update dpReader",
-  "Trình nạp & Nâng cấp Firmware trực tiếp qua cổng USB cho máy đọc sách Metalio 4.7 (ESP32-S31)": "Flash firmware over USB on the Metalio 4.7 e-reader (ESP32-S31)",
+  "Trình nạp & Nâng cấp Firmware trực tiếp qua cổng USB cho máy đọc sách Metalio Plus (ESP32-S31)": "Flash firmware over USB on the Metalio Plus e-reader (ESP32-S31)",
   "⚠️ Trình duyệt của bạn chưa hỗ trợ Web Serial. Vui lòng mở trang này trên Google Chrome, Microsoft Edge, Opera hoặc Brave.": "⚠️ This browser does not support Web Serial. Open this page in Chrome, Edge, Opera or Brave.",
   "✓ Trình duyệt hỗ trợ nạp Web Serial trực tiếp": "✓ Web Serial is available",
   "Kết nối máy đọc sách qua cáp USB Type-C": "Connect the e-reader over USB-C",
@@ -41,30 +58,71 @@
   "Địa chỉ MAC": "MAC address",
   "Đang đọc...": "Reading…",
   "Thiết bị": "Device",
-  "Lựa chọn Firmware & Chế độ nạp": "Select firmware and installation mode",
-  "Phiên bản firmware": "Firmware edition",
-  "Standard — đầy đủ tính năng đọc sách và thư viện": "Standard — full reading experience and library",
-  "Plus — thêm âm thanh, Bluetooth tai nghe, đọc sách dpVTTS và Push-to-Talk AI": "Plus — adds audio, Bluetooth headphones, dpVTTS reading, and Push-to-Talk AI",
-  "Cập nhật dpReader qua USB": "Update dpReader over USB",
-  "Đang dùng 1.4.1 trở xuống hoặc firmware khác": "Running 1.4.1 or earlier, or other firmware",
-  "· Chọn ô": "· Select",
-  "Nạp toàn phần": "Full install",
-  "để nạp ảnh 16 MB. Trước khi nạp, sao lưu cấu hình ra thẻ SD. Nạp toàn phần xóa dữ liệu trong máy và giữ nguyên thẻ SD. Sau khi nạp, chọn": "to flash a 16 MB image. Back up settings to the SD card first. A full install erases internal data and preserves the SD card. After flashing, select",
-  "Khôi phục cấu hình từ thẻ nhớ": "Restore settings from SD",
-  "Cài đặt → Sao lưu & Khôi phục": "Settings → Backup & Restore",
-  "Đang dùng 1.4.2": "Running 1.4.2",
-  "Cập nhật ứng dụng": "Application update",
-  "để cập nhật bằng Web Flash. Bạn cũng có thể dùng bộ cài USB. Khi nhận diện đúng phân vùng NVS 256 KiB, trang chỉ nạp ứng dụng và giữ cài đặt. Từ 1.4.3 có thể cập nhật qua Wi-Fi.": "to update in this browser. The USB installer also works. With a compatible 256 KiB NVS layout, only the application is written and settings are kept. Wi-Fi updates are available from 1.4.3.",
-  "Bản 1.4.2 được chọn trong danh sách luôn cài sạch toàn phần.": "Selecting the archived 1.4.2 build always performs a full install.",
-  "Chọn Standard hoặc Plus, kết nối Metalio 4.7 S31 ở chế độ BOOT và bấm": "Choose Standard or Plus, connect the Metalio 4.7 S31 in BOOT mode and click",
-  "Bắt đầu nạp firmware": "Start flashing",
-  ". Với bộ cài tải về, chạy": ". For the downloadable installer, run",
-  "trên macOS hoặc": "on macOS or",
-  "trong": "under",
-  "trên Windows.": "on Windows.",
-  "Ảnh 16 MB dành cho máy đang dùng 1.4.1 trở xuống, firmware khác hoặc cần cứu máy. Xóa dữ liệu trong máy, giữ thẻ SD.": "16 MB image for 1.4.1 or earlier, other firmware or recovery. Erases internal data and preserves the SD card.",
-  "Dành cho máy đã dùng dpReader 1.4.2 trở lên với NVS 256 KiB. Giữ cài đặt và dữ liệu.": "For dpReader 1.4.2 and later with 256 KiB NVS. Keeps settings and data.",
+  "Lựa chọn phiên bản Firmware": "Select Firmware Version",
+  "Plus (Khuyến nghị)": "Plus (Recommended)",
+  "Đầy đủ tính năng đọc sách, tủ sách, giao diện và đồng bộ; bổ sung thêm âm thanh, tai nghe Bluetooth, đọc sách AI offline (": "Full reading, library, theme, and sync experience; adds audio, Bluetooth headphones, offline AI voice reading (",
+  ") và Trợ lý AI giọng nói (": ") and voice AI Assistant (",
+  ").": ").",
+  "Standard": "Standard",
+  "Gọn nhẹ, tập trung trọn vẹn vào trải nghiệm đọc sách, tủ sách, giao diện, truyền sách Wi-Fi, đồng bộ KOSync / OPDS và lật trang Bluetooth; không bao gồm âm thanh,": "Lightweight and focused on reading, bookshelf, themes, Wi-Fi transfer, KOSync / OPDS sync, and Bluetooth page turners; excludes audio,",
+  "và": "and",
   "Phiên bản để nạp:": "Version to install:",
+  "2.4.3-vn — mới nhất": "2.4.3-vn — latest",
+  "2.4.2-vn — bản chính thức trước": "2.4.2-vn — previous official release",
+  "1.0.5-vn — mới nhất": "1.0.5-vn — latest",
+  "1.0.4-vn — bản chính thức trước": "1.0.4-vn — previous release",
+  "1.0.2-vn — mới nhất": "1.0.2-vn — latest",
+  "1.0.1-vn — bản chính thức trước": "1.0.1-vn — previous release",
+  "1.0.1-vn — mới nhất": "1.0.1-vn — latest",
+  "1.0.0-vn — bản chính thức trước": "1.0.0-vn — previous release",
+  "1.0.0-vn — mới nhất": "1.0.0-vn — latest",
+  "2.4.1-vn — bản chính thức trước": "2.4.1-vn — previous release",
+  "2.4.1-vn — mới nhất": "2.4.1-vn — latest",
+  "2.4.0-vn — bản chính thức trước": "2.4.0-vn — previous release",
+  "2.4.0-vn — mới nhất": "2.4.0-vn — latest",
+  "2.3.7-vn — bản chính thức trước": "2.3.7-vn — previous release",
+  "2.3.7-vn — mới nhất": "2.3.7-vn — latest",
+  "2.3.6-vn — bản chính thức trước": "2.3.6-vn — previous release",
+  "2.3.6-vn — mới nhất": "2.3.6-vn — latest",
+  "2.3.5-vn — bản chính thức trước": "2.3.5-vn — previous release",
+  "2.3.5-vn — mới nhất": "2.3.5-vn — latest",
+  "2.3.4-vn — bản chính thức trước": "2.3.4-vn — previous release",
+  "2.3.4-vn — mới nhất": "2.3.4-vn — latest",
+  "2.3.2-vn — bản chính thức trước": "2.3.2-vn — previous release",
+  "2.3.2-vn — mới nhất": "2.3.2-vn — latest",
+  "2.3.1-vn — bản chính thức trước": "2.3.1-vn — previous release",
+  "2.3.1-vn — mới nhất": "2.3.1-vn — latest",
+  "2.3.0-vn — bản chính thức trước": "2.3.0-vn — previous release",
+  "2.3.0-plus-vn — mới nhất": "2.3.0-plus-vn — latest",
+  "2.3.0-vn — mới nhất": "2.3.0-vn — latest",
+  "2.1.9-plus-vn — bản chính thức trước": "2.1.9-plus-vn — previous release",
+  "2.1.9-vn — bản chính thức trước": "2.1.9-vn — previous release",
+  "2.1.9-plus-vn — mới nhất": "2.1.9-plus-vn — latest",
+  "2.1.9-vn — mới nhất": "2.1.9-vn — latest",
+  "2.1.5-plus-vn — bản chính thức trước": "2.1.5-plus-vn — previous release",
+  "2.1.5-vn — bản chính thức trước": "2.1.5-vn — previous release",
+  "2.1.5-plus-vn — mới nhất": "2.1.5-plus-vn — latest",
+  "2.1.5-vn — mới nhất": "2.1.5-vn — latest",
+  "2.1.4-plus-vn — bản chính thức trước": "2.1.4-plus-vn — previous release",
+  "2.1.4-vn — bản chính thức trước": "2.1.4-vn — previous release",
+  "2.1.4-plus-vn — mới nhất": "2.1.4-plus-vn — latest",
+  "2.1.4-vn — mới nhất": "2.1.4-vn — latest",
+  "2.1.3-plus-vn — bản chính thức trước": "2.1.3-plus-vn — previous release",
+  "2.1.3-vn — bản chính thức trước": "2.1.3-vn — previous release",
+  "2.1.3-plus-vn — mới nhất": "2.1.3-plus-vn — latest",
+  "2.1.3-vn — mới nhất": "2.1.3-vn — latest",
+  "2.1.2-plus-vn — mới nhất": "2.1.2-plus-vn — latest",
+  "2.1.1-plus-vn — bản chính thức trước": "2.1.1-plus-vn — previous release",
+  "2.1.2-vn — mới nhất": "2.1.2-vn — latest",
+  "2.1.1-vn — bản chính thức trước": "2.1.1-vn — previous release",
+  "2.1.1-plus-vn — mới nhất": "2.1.1-plus-vn — latest",
+  "2.1.0-plus-vn — bản chính thức trước": "2.1.0-plus-vn — previous release",
+  "2.1.1-vn — mới nhất": "2.1.1-vn — latest",
+  "2.1.0-vn — bản chính thức trước": "2.1.0-vn — previous release",
+  "2.1.0-plus-vn — mới nhất": "2.1.0-plus-vn — latest",
+  "2.0.9-plus-vn — bản chính thức trước": "2.0.9-plus-vn — previous release",
+  "2.1.0-vn — mới nhất": "2.1.0-vn — latest",
+  "2.0.9-vn — bản chính thức trước": "2.0.9-vn — previous release",
   "2.0.9-plus-vn — mới nhất": "2.0.9-plus-vn — latest",
   "2.0.8-plus-vn — bản chính thức trước": "2.0.8-plus-vn — previous release",
   "2.0.9-vn — mới nhất": "2.0.9-vn — latest",
@@ -119,6 +177,7 @@
   "230,400 baud (Ổn định khi cáp dài)": "230,400 baud (more stable with long cables)",
   "115,200 baud (Khuyến nghị cho ESP32-S31)": "115,200 baud (recommended for ESP32-S31)",
   "Tiến hành nạp Firmware": "Flash firmware",
+  "Bắt đầu nạp firmware": "Start flashing firmware",
   "Xác nhận trước khi nạp": "Before flashing",
   "Nạp firmware có thể làm mất thiết lập hoặc dữ liệu, khiến thiết bị không khởi động nếu chọn sai gói hoặc quá trình bị gián đoạn. Hãy sao lưu cấu hình ra thẻ SD và giữ kết nối USB ổn định.": "Flashing can erase settings or data. An incompatible image or an interruption can leave the device unable to boot. Back up settings to the SD card and keep USB connected.",
   "Tôi đã đọc, hiểu và tự chịu trách nhiệm về các rủi ro khi nạp firmware vào thiết bị của mình.": "I understand and accept the risks of flashing this device.",
@@ -140,13 +199,12 @@
   "Quyền truy cập cổng Serial:": "Serial port permissions:",
   "Trên Linux, bạn có thể cần thêm người dùng vào nhóm": "On Linux, you may need to add your user to the",
   "). Trên macOS và Windows, trình duyệt sẽ tự động xin quyền truy cập.": "). On macOS and Windows, the browser prompts for access.",
-  "MỘT CHÚT ỦNG HỘ, MỘT NIỀM VUI LỚN": "SUPPORT",
-  "Yêu thích dpReader? Ủng hộ Mận Quý nhé!": "Enjoy dpReader? Support Mận Quý",
-  "Nếu yêu thích firmware dpReader, bạn có thể ủng hộ cửa hàng Mận Quý của mình bằng một lượt đánh giá 5 sao trên Google hoặc Thích / Theo dõi fanpage. Cảm ơn bạn rất nhiều!": "You can support Mận Quý by leaving a Google review or following our Facebook page. Thank you!",
-  "Đánh giá 5 sao trên Google": "Review on Google",
-  "Ghé fanpage Mận Quý": "Visit Mận Quý on Facebook",
+  "ỦNG HỘ PHÁT TRIỂN": "SUPPORT THE PROJECT",
+  "Yêu thích dpReader? Mời tác giả ly cà phê ☕": "Enjoying dpReader? Buy me a coffee!",
+  "dpReader hoàn toàn miễn phí. Một chút ủng hộ của bạn giúp duy trì trang web và ra mắt đều đặn các bản cập nhật mới.": "dpReader is completely free. Optional tips help keep the website running and bring regular updates your way.",
+  "Ko-fi": "Support on Ko-fi",
   "Dự án": "Project",
-  "· Firmware Metalio 4.7 Plus (ESP32-S31) · Mã nguồn mở Apache-2.0": "· Firmware for Metalio 4.7 Plus (ESP32-S31) · Apache-2.0",
+  "· Firmware Metalio Plus (ESP32-S31) · Mã nguồn mở Apache-2.0": "· Firmware for Metalio Plus (ESP32-S31) · Apache-2.0",
   "Giao diện Home": "Home layouts",
   "Shadow · Khung cửa sổ": "Shadow · Window",
   "Shadow · Nắng chiều": "Shadow · Afternoon Sun",
@@ -173,15 +231,17 @@
   "Gửi góp ý / báo lỗi": "Send feedback / report",
   "DPVTTS OFFLINE & TRỢ LÝ AI": "DPVTTS OFFLINE & AI ASSISTANT",
   "🔊 Tải bộ giọng đọc Voices & Hướng dẫn cài đặt AI": "🔊 Download Voices Pack & AI Setup Guide",
-  "Tải trọn bộ 4 giọng đọc Tiếng Việt & Việt–Anh tự nhiên chạy offline trên máy, kèm hướng dẫn chép/tự tạo Voices (.vtts) và lấy API Key cho Trợ lý AI.": "Download 4 natural offline Vietnamese & Vietnamese–English voices, plus step-by-step guides to install or create custom .vtts voices and set up AI API keys.",
-  "⬇ Tải trọn bộ Voices (.zip · 7.5 MB)": "⬇ Download Full Voices Pack (.zip · 7.5 MB)",
+  "Tải trọn bộ 5 giọng đọc Tiếng Việt & Việt–Anh cùng 8 ngôn ngữ TTS quốc tế chạy offline trên máy, danh sách 7 gói ngôn ngữ giao diện và hướng dẫn cài API Key cho Trợ lý AI.": "Download 5 Vietnamese & VI–EN voices plus 8 foreign offline TTS languages, 7 UI language packs, and step-by-step AI Assistant API key guides.",
+  "⬇ Tải trọn bộ Voices (.zip · 13.22 MB)": "⬇ Download Full Voices Pack (.zip · 13.22 MB)",
   "📖 Hướng dẫn làm Voices & Cài API AI →": "📖 Voices & AI API Guide →",
   "Tải lẻ nhanh:": "Quick single files:",
-  "Nữ Việt–Anh M (2.5 MB)": "Female VI–EN M (2.5 MB)",
-  "Nữ Việt–Anh S (1.1 MB)": "Female VI–EN S (1.1 MB)",
-  "Nữ Tiếng Việt M (2.5 MB)": "Female VI M (2.5 MB)",
-  "Nữ Tiếng Việt S (1.1 MB)": "Female VI S (1.1 MB)",
-  "Từ điển Anh lex_en.bin (1.8 MB)": "English Lexicon lex_en.bin (1.8 MB)"
+  "Ngọc Hà — Việt–Anh (2.5 MB)": "Ngoc Ha — VI–EN (2.5 MB)",
+  "Minh Anh — Việt–Anh (2.5 MB)": "Minh Anh — VI–EN (2.5 MB)",
+  "Quốc Bảo — Việt–Anh (2.5 MB)": "Quoc Bao — VI–EN (2.5 MB)",
+  "Emma — Tiếng Anh (2.5 MB)": "Emma — English (2.5 MB)",
+  "dpVoice — Việt–Anh (2.5 MB)": "dpVoice — VI–EN (2.5 MB)",
+  "Từ điển Anh lex_en.bin (1.8 MB)": "English Lexicon lex_en.bin (1.8 MB)",
+  "Giọng nước ngoài (8 ngôn ngữ) →": "Foreign voices (8 languages) →"
 }));
   // Translate text nodes without replacing controls or changing firmware URLs.
   const nodes = document.createTreeWalker(document.documentElement, NodeFilter.SHOW_TEXT);
@@ -192,13 +252,32 @@
     const translation = copy.get(value);
     if (translation !== undefined) node.nodeValue = node.nodeValue.replace(value, translation);
   }
+  document.querySelectorAll("[data-vi-only]").forEach((el) => { el.hidden = true; });
   document.getElementById("language-switch").setAttribute("aria-label", "Page language");
   const voicesGuideLink = document.getElementById("voices-guide-link");
   if (voicesGuideLink) voicesGuideLink.href = "./voices.html?lang=en";
+  const voicesForeignPill = document.getElementById("voices-foreign-pill");
+  if (voicesForeignPill) voicesForeignPill.href = "./voices.html?lang=en#foreign-voices";
+  const langsGuideLink = document.getElementById("langs-guide-link");
+  if (langsGuideLink) langsGuideLink.href = "./voices.html?lang=en#ui-languages";
+  const ttsIntlGuideLink = document.getElementById("tts-intl-guide-link");
+  if (ttsIntlGuideLink) ttsIntlGuideLink.href = "./voices.html?lang=en#foreign-voices";
+  for (const [id, dest] of [
+    ["nav-voices", "./voices.html?lang=en"],
+    ["nav-epub-tools", "./epub-tools.html?lang=en"],
+    ["nav-lockscreen", "./lockscreen.html?lang=en"],
+    ["nav-font-mixer", "./font-mixer.html?lang=en"],
+    ["tool-epub-link", "./epub-tools.html?lang=en"],
+    ["tool-lockscreen-link", "./lockscreen.html?lang=en"],
+    ["tool-font-mixer-link", "./font-mixer.html?lang=en"],
+  ]) {
+    const el = document.getElementById(id);
+    if (el) el.href = dest;
+  }
   const fbVer = document.getElementById("fb-version");
   const fbEmail = document.getElementById("fb-email");
   const fbMsg = document.getElementById("fb-message");
-  if (fbVer) fbVer.placeholder = "e.g. 2.0.9-plus-vn";
+  if (fbVer) fbVer.placeholder = "e.g. 2.4.3-vn";
   if (fbEmail) fbEmail.placeholder = "name@example.com";
   if (fbMsg) fbMsg.placeholder = "Describe the issue or share your suggestion…";
 })();

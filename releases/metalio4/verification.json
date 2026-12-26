@@ -1,0 +1,76 @@
+{
+  "edition": "unified",
+  "board": "metalio4",
+  "target": "esp32s3",
+  "chip_id": 9,
+  "project": "dpReaderS3",
+  "version": "1.0.5-vn",
+  "size": 4441216,
+  "sha256": "c1988180c33f24cb7b9dd9113129bc3d7a4371af879ab54df394b232ff85617b",
+  "partitions": {
+    "otadata": [
+      1,
+      0,
+      53248,
+      8192
+    ],
+    "phy_init": [
+      1,
+      1,
+      61440,
+      4096
+    ],
+    "ota_0": [
+      0,
+      16,
+      65536,
+      5242880
+    ],
+    "ota_1": [
+      0,
+      17,
+      5308416,
+      5242880
+    ],
+    "storage": [
+      1,
+      129,
+      10551296,
+      5898240
+    ],
+    "nvs": [
+      1,
+      2,
+      16449536,
+      262144
+    ],
+    "coredump": [
+      1,
+      3,
+      16711680,
+      65536
+    ]
+  },
+  "bootloader_offset": 0,
+  "esptool_stub": false,
+  "free_app_bytes": 801664,
+  "firmware_bin": "dpReader_metalio4_firmware.bin",
+  "experimental_pie_pixels": false,
+  "experimental_text_ripple": false,
+  "dpmetal_white": false,
+  "dpplus_frontlight": false,
+  "experimental_reader_panel37": false,
+  "experimental_shelf37": false,
+  "experimental_fast_reader_panels": false,
+  "experimental_network_probe": false,
+  "experimental_sleep_p14": false,
+  "local_transfer_start_test": false,
+  "automatic_backup": false,
+  "automatic_restore": false,
+  "runtime_memory_validation": "not_performed_by_build",
+  "built": true,
+  "device_flashed": false,
+  "published": false,
+  "storage_layout": "nvs256-clean",
+  "usb_clean_install_required_from_legacy": true
+}

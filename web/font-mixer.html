@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ghép Bộ Font Chữ Cho Máy Đọc Sách E-Ink (4 Kiểu TTF/OTF) | dpReader</title>
+  <meta name="description" content="Ghép 2–4 tệp font .ttf/.otf thành 1 bộ Font Family (Thường, Đậm, Nghiêng, Đậm nghiêng) cho máy đọc sách Metalio Plus, tự đổi tên nội bộ chuẩn dpReader và xem trước trực tiếp.">
+  <meta name="keywords" content="ghép font máy đọc sách, gộp font TTF OTF E-Ink, Font Family Mixer, đổi tên font nội bộ, font đọc sách Metalio Plus, font tiếng Việt máy đọc sách, dpReader">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="application-name" content="dpReader">
+  <meta name="theme-color" content="#0b0b10">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" type="image/png" sizes="96x96" href="/assets/favicon-96x96.png">
+  <link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48x48.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="canonical" href="https://dpreader.pages.dev/font-mixer">
+  <link rel="alternate" hreflang="vi" href="https://dpreader.pages.dev/font-mixer">
+  <link rel="alternate" hreflang="en" href="https://dpreader.pages.dev/font-mixer?lang=en">
+  <link rel="alternate" hreflang="x-default" href="https://dpreader.pages.dev/font-mixer">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="dpReader">
+  <meta property="og:locale" content="vi_VN">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:url" content="https://dpreader.pages.dev/font-mixer">
+  <meta property="og:title" content="Ghép Bộ Font Chữ Cho Máy Đọc Sách E-Ink (4 Kiểu TTF/OTF) | dpReader">
+  <meta property="og:description" content="Ghép 2–4 tệp font .ttf/.otf thành 1 bộ Font Family (Thường, Đậm, Nghiêng, Đậm nghiêng) cho máy đọc sách Metalio Plus, tự đổi tên nội bộ chuẩn dpReader và xem trước trực tiếp.">
+  <meta property="og:image" content="https://dpreader.pages.dev/assets/og-dpreader.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Công cụ ghép bộ Font Family 4 kiểu chữ cho máy đọc sách Metalio Plus">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Ghép Bộ Font Chữ Cho Máy Đọc Sách E-Ink (4 Kiểu TTF/OTF) | dpReader">
+  <meta name="twitter:description" content="Ghép 2–4 tệp font .ttf/.otf thành 1 bộ Font Family (Thường, Đậm, Nghiêng, Đậm nghiêng) cho máy đọc sách Metalio Plus, tự đổi tên nội bộ chuẩn dpReader và xem trước trực tiếp.">
+  <meta name="twitter:image" content="https://dpreader.pages.dev/assets/og-dpreader.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://dpreader.pages.dev/font-mixer",
+        "url": "https://dpreader.pages.dev/font-mixer",
+        "name": "Ghép Bộ Font Chữ Cho Máy Đọc Sách E-Ink (4 Kiểu TTF/OTF) | dpReader",
+        "isPartOf": { "@id": "https://dpreader.pages.dev/#website" }
+      },
+      {
+        "@type": "WebApplication",
+        "name": "dpReader E-Ink Font Family Mixer",
+        "url": "https://dpreader.pages.dev/font-mixer",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Any (Web Browser)",
+        "browserRequirements": "Requires JavaScript. Runs 100% locally in the browser.",
+        "featureList": [
+          "Kết hợp 1–4 tệp TTF/OTF khác nhau thành 1 bộ Font Family (Regular, Bold, Italic, Bold Italic)",
+          "Tự động đổi tên tệp và bảng metadata name bên trong font",
+          "Xem trước trực tiếp trên mô phỏng màn hình E-Ink Metalio Plus (684×1216)"
+        ],
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "VND" }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "dpReader", "item": "https://dpreader.pages.dev/" },
+          { "@type": "ListItem", "position": 2, "name": "Ghép Font", "item": "https://dpreader.pages.dev/font-mixer" }
+        ]
+      }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="red-studio.css?v=221">
+  <style>
+    .tool-shell { max-width: 1180px; margin: 0 auto; display: grid; gap: 20px; }
+    .mixer-grid { display: grid; grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr); gap: 20px; align-items: start; }
+    .drop-zone {
+      border: 2px dashed var(--border-strong); border-radius: var(--radius);
+      background: linear-gradient(145deg, #161620, #111118);
+      padding: 20px 16px; text-align: center; cursor: pointer;
+      transition: border-color .15s, background .15s;
+    }
+    .drop-zone:hover, .drop-zone.dragover { border-color: var(--accent-color); background: #21151d; }
+    .drop-zone h3 { font-size: 16px; font-weight: 600; margin-bottom: 4px; }
+    .drop-zone p { color: var(--text-secondary); font-size: 13px; }
+    .slot-list { display: grid; gap: 10px; margin-top: 14px; }
+    .slot-card {
+      background: #15151e; border: 1px solid var(--border-color); border-radius: 11px;
+      padding: 12px 14px; display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+    }
+    .slot-card.filled { border-color: #4f2c38; background: #1c151b; }
+    .slot-info { min-width: 0; flex: 1; }
+    .slot-head { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .slot-head strong { font-size: 14px; }
+    .slot-tag { font: 600 10.5px ui-monospace, monospace; padding: 2px 7px; border-radius: 999px; background: var(--accent-soft); color: #ffb2bc; }
+    .slot-tag.opt { background: var(--surface-2); color: var(--text-muted); }
+    .slot-file { font-size: 12.5px; color: var(--text-secondary); margin-top: 4px; overflow-wrap: anywhere; }
+    .slot-out { font: 600 12px ui-monospace, monospace; color: var(--success-color); margin-top: 3px; overflow-wrap: anywhere; }
+    .slot-actions { display: flex; gap: 6px; flex-shrink: 0; }
+    .slot-actions .btn { min-height: 34px; padding: 5px 11px; font-size: 12.5px; }
+    .warn-inline { font-size: 12px; color: var(--warning-color); margin-top: 4px; }
+    .check-list { display: grid; gap: 8px; margin: 12px 0; }
+    .check-item { display: flex; align-items: flex-start; gap: 8px; font-size: 13px; color: var(--text-secondary); cursor: pointer; }
+    .check-item input { margin-top: 3px; width: 16px; height: 16px; accent-color: var(--accent-color); flex-shrink: 0; }
+
+    /* Right column: Metalio Plus E-Ink Preview */
+    .bezel-stage {
+      display: flex; flex-direction: column; align-items: center; gap: 14px;
+      background: radial-gradient(circle at 50% 42%, rgba(255, 60, 80, 0.14), rgba(18, 18, 26, 0.9) 70%);
+      border: 1px solid var(--border-color); border-radius: var(--radius-lg); padding: 20px 16px;
+    }
+    .metalio-bezel {
+      width: min(332px, 100%);
+      background: linear-gradient(155deg, #e5e5e9, #cfd0d6);
+      border-radius: 26px; padding: 14px 14px 36px; position: relative;
+      box-shadow: 0 24px 48px rgba(0, 0, 0, 0.72), inset 0 1px 0 rgba(255, 255, 255, 0.75);
+      border: 1px solid #b5b6bd;
+    }
+    .eink-page {
+      aspect-ratio: 684 / 1216; width: 100%; border-radius: 8px;
+      background: #f1f0ea; color: #161616; padding: 0; position: relative;
+      box-shadow: inset 0 0 0 1px rgba(0,0,0,0.22); overflow: hidden;
+    }
+    .eink-virtual {
+      width: 684px; height: 1216px; transform-origin: top left;
+      display: flex; flex-direction: column; justify-content: space-between;
+      background: #f1f0ea; color: #161616;
+    }
+    .eink-virtual.grid-paper {
+      background-color: #f1f0ea;
+      background-image:
+        linear-gradient(to right, rgba(0,0,0,0.065) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(0,0,0,0.065) 1px, transparent 1px);
+      background-size: 34px 34px;
+    }
+    .eink-hdr, .eink-ftr {
+      display: flex; justify-content: space-between; font: 600 20px/1.2 sans-serif; color: #3a3a38;
+      border-bottom: 1px solid rgba(0,0,0,0.14); padding: 20px 28px 12px;
+    }
+    .eink-ftr { border-bottom: none; border-top: 1px solid rgba(0,0,0,0.14); padding: 12px 28px 20px; }
+    .eink-body {
+      flex: 1; overflow-y: auto; scrollbar-width: none; -ms-overflow-style: none;
+      padding: 18px 24px; text-align: justify;
+      font-family: "dpMixSlot0", Georgia, serif; font-size: 42.19px; line-height: 59.40px; color: #141414;
+    }
+    .eink-body::-webkit-scrollbar { display: none; width: 0; height: 0; }
+    .eink-body p { margin-bottom: 0.45em; text-indent: 1em; }
+    .fw-px-pills { display: flex; gap: 6px; flex-wrap: wrap; }
+    .fw-px-pills .btn { min-height: 30px; padding: 4px 10px; font-size: 12px; }
+    .fw-px-pills .btn.active { border-color: var(--accent-color); background: var(--accent-soft); color: #fff; font-weight: 600; }
+    .eink-body .s-bold { font-family: "dpMixSlot1", "dpMixSlot0", Georgia, serif; font-weight: 700; }
+    .eink-body .s-italic { font-family: "dpMixSlot2", "dpMixSlot0", Georgia, serif; font-style: italic; }
+    .eink-body .s-bi { font-family: "dpMixSlot3", "dpMixSlot2", "dpMixSlot0", Georgia, serif; font-weight: 700; font-style: italic; }
+    .eink-body.has-slot-1 .s-bold { font-weight: 400; }
+    .eink-body.has-slot-2 .s-italic { font-style: normal; }
+    .eink-body.has-slot-3 .s-bi { font-weight: 400; font-style: normal; }
+    .bezel-hw-row {
+      position: absolute; left: 18px; right: 18px; bottom: 10px;
+      display: flex; align-items: center; justify-content: space-between; pointer-events: none;
+    }
+    .hw-dot { width: 14px; height: 14px; border-radius: 50%; background: #e85020; }
+    .hw-pills { display: flex; gap: 8px; }
+    .hw-pill { width: 34px; height: 11px; border-radius: 999px; background: #b4b6be; }
+    .preview-ctrls { width: 100%; display: grid; gap: 10px; }
+    .slider-row { display: flex; align-items: center; gap: 10px; }
+    .slider-row input[type="range"] { flex: 1; accent-color: var(--accent-color); }
+    .slider-val { min-width: 44px; text-align: right; font: 600 12px ui-monospace, monospace; color: #ffd0d7; }
+    @media (max-width: 920px) { .mixer-grid { grid-template-columns: minmax(0, 1fr); } }
+  </style>
+</head>
+<body>
+  <div class="topbar-wrap">
+    <div class="topbar">
+      <a id="nav-brand" class="topbar-brand" href="./index.html">
+        <img class="topbar-logo" src="assets/dpreader-logo-red-studio.png" width="512" height="176" alt="dpReader">
+        <span class="topbar-tag">FONT MIXER</span>
+      </a>
+      <nav class="topbar-nav" aria-label="Điều hướng chính">
+        <a id="nav-home" href="./index.html" data-en="Home">Trang chủ</a>
+        <a id="nav-epub-link" href="./epub-tools.html" data-en="EPUB Tools">Tối ưu EPUB</a>
+        <a id="nav-lockscreen-link" href="./lockscreen.html" data-en="Lockscreen">Cắt ảnh khóa</a>
+        <a id="nav-font-mixer" href="./font-mixer.html" aria-current="page" data-en="Font Mixer">Ghép Font</a>
+        <a id="nav-voices-link" href="./voices.html" data-en="Voices &amp; AI">Voices &amp; AI</a>
+      </nav>
+      <div class="topbar-actions">
+        <a id="nav-cta" class="topbar-cta" href="./index.html#flasher" data-en="Flash via USB">Nạp USB ngay</a>
+        <nav id="language-switch" class="language-switch" aria-label="Ngôn ngữ trang">
+          <a id="language-vi" href="?lang=vi" lang="vi">Tiếng Việt</a>
+          <a id="language-en" href="?lang=en" lang="en">English</a>
+        </nav>
+      </div>
+    </div>
+  </div>
+
+  <div class="tool-shell">
+    <header class="card" style="margin-bottom:0">
+      <div class="hero-eyebrow" data-en="1 FONT FAMILY · 4 DISTINCT TYPEFACES · AUTO RENAME">1 FONT FAMILY · 4 KIỂU CHỮ KHÁC NHAU · TỰ ĐỘNG ĐỔI TÊN</div>
+      <h1 style="font-size:clamp(24px,3.2vw,34px);line-height:1.2;margin:8px 0 10px" data-en="Font Family Mixer for dpReader">Ghép bộ Font Family (Thường · Đậm · Nghiêng · Đậm Nghiêng)</h1>
+      <p style="color:var(--text-secondary);max-width:820px" data-en="Combine up to 4 completely different .ttf or .otf fonts into a single dpReader font family (for example: Serif body + Handwritten italic + Custom bold). Automatically renames filenames and internal font metadata, previews live on Metalio Plus, and copies straight to /sdcard/fonts/.">Kết hợp tối đa 4 tệp <code>.ttf</code> / <code>.otf</code> khác nhau (ví dụ: chữ thường dùng Serif, chữ in nghiêng dùng font viết tay, chữ in đậm dùng font khác) thành <strong>1 bộ Font Family duy nhất</strong> trên dpReader. Tự động đổi tên tệp lẫn metadata bên trong font, xem trước trực tiếp và chép thẳng vào <code>/sdcard/fonts/</code>.</p>
+    </header>
+
+    <div class="mixer-grid">
+      <!-- CỘT TRÁI: CHỌN FONT & ĐỔI TÊN & XUẤT -->
+      <section class="card">
+        <div class="card-title"><span class="step">1</span> <span data-en="Pick Fonts &amp; Assign Styles">Chọn font cho từng kiểu chữ</span></div>
+
+        <div id="font-drop-zone" class="drop-zone" tabindex="0" role="button" aria-label="Chọn nhiều tệp font">
+          <h3 data-en="Drop 1–4 .ttf / .otf fonts here or click to auto-assign">Kéo thả 1–4 tệp .ttf / .otf vào đây (tự phân loại)</h3>
+          <p data-en="Or pick each slot individually below">Hoặc bấm chọn riêng từng ô bên dưới</p>
+        </div>
+        <input id="font-bulk-input" type="file" accept=".ttf,.otf" multiple hidden>
+        <input id="font-slot-input" type="file" accept=".ttf,.otf" hidden>
+
+        <div id="slot-list" class="slot-list"></div>
+
+        <div class="card-title" style="margin-top:20px"><span class="step">2</span> <span data-en="Auto-Rename &amp; Package Settings">Đặt tên bộ Font &amp; Tự động đổi tên</span></div>
+
+        <div class="form-group">
+          <label for="inp-family-name" data-en="Font Family Name (displayed in dpReader)">Tên bộ Font Family (hiển thị trong máy đọc sách)</label>
+          <input id="inp-family-name" type="text" maxlength="36" value="MyMixFont" placeholder="Ví dụ: HarryMix">
+          <div id="family-warn" class="warn-inline" hidden></div>
+        </div>
+
+        <div class="check-list">
+          <label class="check-item">
+            <input id="chk-rewrite-internal" type="checkbox" checked>
+            <span><strong data-en="Auto-rename internal font metadata (TTF/OTF name table)">Tự động đổi tên nội bộ bên trong tệp font (bảng name TTF/OTF)</strong> — <span data-en="Syncs internal family/subfamily names cleanly alongside filenames.">Đồng bộ tên bộ font và kiểu Regular/Bold/Italic/BoldItalic ngay trong ruột file.</span></span>
+          </label>
+          <label class="check-item">
+            <input id="chk-subfolder" type="checkbox" checked>
+            <span><strong data-en="Group inside subfolder /fonts/<Family>/ when exporting">Đặt gọn vào thư mục riêng theo tên bộ font khi xuất</strong></span>
+          </label>
+        </div>
+
+        <div id="sd-transfer-mount" class="sd-mount"></div>
+
+        <div style="display:flex;gap:10px;flex-wrap:wrap">
+          <button id="btn-send-fonts-sd" type="button" class="btn btn-primary" hidden data-en="📤 Copy Font Pack to SD">📤 Chép bộ font vào thẻ nhớ</button>
+          <button id="btn-download-zip" type="button" class="btn btn-primary" style="flex:1" disabled data-en="📦 Download Font Family (.zip)">📦 Tải bộ Font (.zip)</button>
+          <button id="btn-clear-fonts" type="button" class="btn" disabled data-en="Clear">Xóa hết</button>
+        </div>
+
+        <div class="note-box">
+          <strong data-en="Note for EPUB vs TXT:">Lưu ý khi dùng trên máy:</strong>
+          <span data-en="Custom Italic &amp; Bold faces activate automatically inside EPUB books whenever the book uses &lt;i&gt;/&lt;em&gt; or &lt;b&gt;/&lt;strong&gt;. Copy files to /sdcard/fonts/ (or /sdcard/fonts/<Family>/) and select your family name in Reader Settings → Font.">Kiểu chữ in nghiêng &amp; in đậm riêng sẽ hiển thị trong sách <strong>EPUB</strong> (khi sách có thẻ nghiêng/đậm). Chép vào <code>/sdcard/fonts/</code> rồi chọn tên bộ font trong <em>Cài đặt đọc sách → Phông chữ</em>.</span>
+        </div>
+      </section>
+
+      <!-- CỘT PHẢI: XEM TRƯỚC TRÊN METALIO PLUS -->
+      <section class="bezel-stage" aria-label="Xem trước bộ font trên Metalio Plus">
+        <div class="metalio-bezel">
+          <div id="eink-page" class="eink-page">
+            <div id="eink-virtual" class="eink-virtual grid-paper">
+              <div class="eink-hdr">
+                <span>8 CHUYẾN BAY CỦA BÀ BÉO</span>
+                <span>99% 🔋</span>
+              </div>
+              <div id="eink-body" class="eink-body">
+                <p>"<span class="s-bold">Nhưng chúng ta</span> phải biết rằng: <span class="s-italic">chúng ta là một đội xịn nhất trường!</span>"</p>
+                <p>Anh nắm chặt tay, giọng đầy <span class="s-bi">quyết tâm</span>: "Chúng ta có ba <span class="s-italic">siêu</span> Truy thủ và hai <span class="s-italic">bất khả bại</span> Tấn thủ."</p>
+                <p>Wood chỉ vào <span class="s-bold">Alicia Spinnet</span>, <span class="s-bold">Angelina Johnson</span> và <span class="s-bold">Katie Bell</span>.</p>
+                <p>Fred và George giả bộ đỏ mặt, cùng thốt lên: "Thôi đi, anh Wood, anh làm tụi em mắc cỡ quá nè."</p>
+              </div>
+              <div class="eink-ftr">
+                <span>Harry Potter và Tên Tù Nhân Ngục Azkaban</span>
+                <span>33%</span>
+              </div>
+            </div>
+          </div>
+          <div class="bezel-hw-row" aria-hidden="true">
+            <span class="hw-dot"></span>
+            <span class="hw-pills"><span class="hw-pill"></span><span class="hw-pill"></span></span>
+          </div>
+        </div>
+
+        <div class="preview-ctrls">
+          <div class="form-row">
+            <div class="form-group" style="margin-bottom:0">
+              <label for="opt-paper-style" data-en="Paper Background">Kiểu nền giấy</label>
+              <select id="opt-paper-style">
+                <option value="grid" selected data-en="Grid Paper (E-Ink)">Giấy kẻ ô ly (như ảnh mẫu)</option>
+                <option value="plain" data-en="Clean Paper (E-Ink)">Giấy trắng E-Ink</option>
+              </select>
+            </div>
+            <div class="form-group" style="margin-bottom:0">
+              <label for="rng-font-size" data-en="Firmware Font Size (684×1216)">Cỡ chữ firmware (40–90 px)</label>
+              <div class="slider-row">
+                <input id="rng-font-size" type="range" min="40" max="90" step="2" value="54">
+                <span id="val-font-size" class="slider-val">54 px</span>
+              </div>
+            </div>
+          </div>
+          <div class="fw-px-pills" role="group" aria-label="Cỡ chữ nhanh">
+            <button type="button" class="btn" data-fw-px="44">44 px</button>
+            <button type="button" class="btn active" data-fw-px="54">54 px</button>
+            <button type="button" class="btn" data-fw-px="64">64 px</button>
+            <button type="button" class="btn" data-fw-px="74">74 px</button>
+          </div>
+          <div class="form-group" style="margin-bottom:0">
+            <label for="rng-line-height" data-en="Firmware Line Spacing (-70%..+30%)">Giãn dòng firmware (-70% .. +30%)</label>
+            <div class="slider-row">
+              <input id="rng-line-height" type="range" min="-70" max="30" step="10" value="-20">
+              <span id="val-line-height" class="slider-val">-20%</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <footer>
+      <span data-en="Project">Dự án</span> <a href="https://github.com/dephia31/dpReader31" target="_blank" rel="noopener">dpReader31</a> · Firmware Metalio Plus (ESP32-S31) · <span data-en="Open Source Apache-2.0">Mã nguồn mở Apache-2.0</span>
+    </footer>
+  </div>
+
+  <script type="module" src="font-mixer.js?v=5"></script>
+  <script defer src="assets/dp-analytics.js?v=1"></script>
+</body>
+</html>

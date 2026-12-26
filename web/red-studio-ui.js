@@ -2,25 +2,25 @@
 (() => {
   const SHOWCASE_DATA = {
     "shadow-window": {
-      img: "assets/home-shadow-window.webp",
+      img: "assets/home-shadow-window.webp?v=2",
       titleVi: "Shadow Home · Khung cửa sổ (Mặc định)",
       titleEn: "Shadow Home · Window Light (Default)",
-      descVi: "Giao diện mặc định trên bản Đầy đủ và Plus: nền tĩnh lưu cache PSRAM cho tốc độ quay về Home tức thì, ánh sáng khung cửa sổ dịu mắt, hiển thị ngày giờ song ngữ và dãy sách đọc gần đây.",
-      descEn: "Default Home layout on Standard and Plus: PSRAM-cached static background for instant transitions, soft window-frame lighting, bilingual date header, and recent books strip.",
-      chipsVi: ["Nền tĩnh PSRAM", "Ánh sáng cửa sổ", "Sách đọc gần đây", "Dock 4 tab"],
-      chipsEn: ["PSRAM Static Cache", "Window Light", "Recent Books", "4-Tab Dock"]
+      descVi: "Giao diện mặc định tinh tế và nhẹ nhàng: mở màn hình chính tức thì, ánh sáng khung cửa sổ dịu mắt, hiển thị ngày giờ song ngữ, số sách đã đọc xong và dãy sách đọc gần đây.",
+      descEn: "Default Home layout with a calm, effortless feel: opens instantly with soft window-frame lighting, bilingual date header, finished book counter, and your recent reads.",
+      chipsVi: ["Mở Home tức thì", "Ánh sáng cửa sổ", "Sách đọc gần đây", "Dock 4 tab gọn đẹp"],
+      chipsEn: ["Instant Home", "Window Light", "Recent Reads", "Clean 4-Tab Dock"]
     },
     "shadow-sunset": {
-      img: "assets/home-shadow-sunset.webp",
+      img: "assets/home-shadow-sunset.webp?v=2",
       titleVi: "Shadow Home · Nắng chiều",
       titleEn: "Shadow Home · Afternoon Sun",
-      descVi: "Biến thể Shadow tập trung vào tiến độ cỡ lớn, tổng số sách đã đọc xong (>= 99,99%) và khối trích dẫn chữ ký cá nhân theo phong cách tối giản.",
-      descEn: "Shadow variant highlighting large reading percentage, finished book counter (>= 99.99%), and your personal status quote block.",
+      descVi: "Biến thể Shadow nổi bật với tiến độ cỡ lớn, số sách đã đọc xong và dòng trích dẫn yêu thích của riêng bạn theo phong cách tối giản.",
+      descEn: "Shadow variant highlighting your reading percentage, finished book count, and personal favorite quote in a minimal layout.",
       chipsVi: ["Đếm sách hoàn thành", "Chữ ký trích dẫn", "Tiến độ cỡ lớn", "Bóng đổ mềm"],
       chipsEn: ["Completed Counter", "Status Quote", "Large Progress", "Soft Shadow"]
     },
     journal: {
-      img: "assets/home-journal.webp",
+      img: "assets/home-journal.webp?v=2",
       titleVi: "Giao diện Nhật Ký (Journal)",
       titleEn: "Journal Home",
       descVi: "Thiết kế kiểu sổ nhật ký đọc sách với lịch ngày trên đầu trang, thẻ Đọc tiếp nền đen tương phản cao, 4 ô tiện ích nhanh và thanh dock pill đen nổi.",
@@ -41,10 +41,19 @@
       img: "assets/home-new.webp",
       titleVi: "New Home (Tối giản tập trung)",
       titleEn: "New Home (Focused Minimal)",
-      descVi: "Đưa cuốn sách đang đọc ra chính giữa màn hình cùng nút Đọc tiếp nổi bật và dải chấm tiến độ 7 ngày trong tuần. Vuốt lên mở menu nhanh Mở sách / Truyền file / OPDS.",
-      descEn: "Centers your current book with a prominent Continue Reading pill and a 7-day reading streak bar. Swipe up for quick Library, Transfer, and OPDS actions.",
+      descVi: "Đưa cuốn sách đang đọc ra chính giữa màn hình cùng nút Đọc tiếp nổi bật và dải chấm tiến độ 7 ngày trong tuần. Vuốt lên mở menu nhanh Mở sách / Truyền file / Kho sách online.",
+      descEn: "Centers your current book with a prominent Continue Reading pill and a 7-day reading bar. Swipe up for quick Library, Transfer, and online catalog actions.",
       chipsVi: ["Bìa sách trung tâm", "Chuỗi đọc 7 ngày", "Tùy biến hiển thị", "Vuốt mở menu nhanh"],
       chipsEn: ["Centered Cover", "7-Day Streak", "Customizable View", "Swipe Quick Menu"]
+    },
+    cover: {
+      img: "assets/home-cover.webp",
+      titleVi: "Cover Home (Bìa sách toàn màn hình)",
+      titleEn: "Cover Home (Full-Screen Cover)",
+      descVi: "Biến ảnh bìa cuốn sách đang đọc thành hình nền chính tràn màn hình, đi kèm giờ, ngày, phần trăm pin, tên sách và thanh tiến độ gọn gàng phía dưới.",
+      descEn: "Turns your current book cover into a striking full-screen Home layout, paired with clock, date, battery, book title, and a clean reading progress bar.",
+      chipsVi: ["Bìa sách tràn màn", "Giờ & ngày gọn đẹp", "Thanh tiến độ đọc", "Nút đọc tiếp nhanh"],
+      chipsEn: ["Full-Screen Cover", "Clean Clock & Date", "Reading Progress Bar", "Quick Resume Button"]
     },
     love: {
       img: "assets/home-love-book.webp",
@@ -55,14 +64,23 @@
       chipsVi: ["Vào đọc tức thì", "Duyệt thư mục gọn", "Dock 2 nút", "Chống phân tâm"],
       chipsEn: ["Direct-to-Reader", "Simple Folder Picker", "2-Button Dock", "Distraction-Free"]
     },
+    "book-ticket": {
+      img: "assets/feature-book-ticket.webp?v=2",
+      titleVi: "Thẻ Sách (Book Ticket) & Biểu đồ đọc 5 ngày",
+      titleEn: "Book Ticket & 5-Day Reading Chart",
+      descVi: "Chạm vào sách trong Tủ sách để mở thẻ vé cắt răng cưa: hiển thị tiến độ %, chương hiện tại, con dấu trạng thái (Chưa đọc / Đang đọc / Đã hoàn thành), nút Yêu thích và biểu đồ thời gian đọc 5 ngày gần đây.",
+      descEn: "Tap any book in your library to open its perforated ticket card: progress percentage, current chapter, diagonal status stamp (Unread / Reading / Completed), inline Favorites toggle, and 5-day reading bar chart.",
+      chipsVi: ["Vé cắt răng cưa", "Con dấu trạng thái", "Biểu đồ đọc 5 ngày", "Thống kê sách"],
+      chipsEn: ["Perforated Ticket", "Status Stamp", "5-Day Chart", "Books Stats"]
+    },
     library: {
       img: "assets/feature-library.webp",
       titleVi: "Tủ sách & Thống kê đọc chi tiết",
       titleEn: "Bookshelf & Reading Statistics",
-      descVi: "Quét 1 lần lưu cache bền vững vào bộ nhớ máy & thẻ nhớ, hỗ trợ 4 kiểu kệ, nhãn Đã hoàn thành đồng bộ với Readest, lọc theo Tác giả/Thư mục và biểu đồ thời gian đọc 30 ngày.",
-      descEn: "Scan once with persistent shelf cache, 4 layout styles, Completed badges synced with Readest, Author/Folder filters, and 30-day reading time charts.",
-      chipsVi: ["4 kiểu Tủ sách", "Nhãn Đã hoàn thành", "Quản lý hàng loạt", "Biểu đồ Streak 30 ngày"],
-      chipsEn: ["4 Shelf Styles", "Completed Badge", "Bulk Management", "30-Day Streak Chart"]
+      descVi: "Tủ sách mở tức thì và luôn gọn gàng, hỗ trợ 4 kiểu kệ đẹp mắt, nhãn Đã hoàn thành đồng bộ với Readest, lọc theo Tác giả / Thư mục / Yêu thích và biểu đồ thời gian đọc 30 ngày.",
+      descEn: "An instant, neatly organized bookshelf with 4 layout styles, Completed badges synced with Readest, Author / Folder / Favorites filters, and 30-day reading charts.",
+      chipsVi: ["4 kiểu Tủ sách", "Nhãn Đã hoàn thành", "Quản lý hàng loạt", "Biểu đồ đọc 30 ngày"],
+      chipsEn: ["4 Shelf Styles", "Completed Badge", "Bulk Tidy-Up", "30-Day Chart"]
     }
   };
 
@@ -174,6 +192,44 @@
       if (flasherSection) {
         flasherSection.scrollIntoView({ behavior: "smooth", block: "start" });
       }
+    });
+  });
+
+  /* 5. VietQR toggle & Copy bank account number */
+  document.querySelectorAll("[data-toggle-qr]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const target = document.getElementById(btn.dataset.toggleQr);
+      if (!target) return;
+      const open = target.hidden;
+      target.hidden = !open;
+      btn.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+  });
+
+  document.querySelectorAll("[data-copy-text]").forEach((btn) => {
+    btn.addEventListener("click", async () => {
+      const text = btn.dataset.copyText || "";
+      try {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          await navigator.clipboard.writeText(text);
+        } else {
+          const ta = document.createElement("textarea");
+          ta.value = text;
+          ta.style.position = "fixed";
+          ta.style.opacity = "0";
+          document.body.appendChild(ta);
+          ta.select();
+          document.execCommand("copy");
+          document.body.removeChild(ta);
+        }
+        const orig = btn.textContent;
+        btn.textContent = "Đã chép ✓";
+        btn.classList.add("copied");
+        setTimeout(() => {
+          btn.textContent = orig;
+          btn.classList.remove("copied");
+        }, 1800);
+      } catch (_) {}
     });
   });
 })();

@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "edition": "standard",
+  "version": "1.0.5-vn",
+  "project": "dpReaderS3",
+  "board": "Metalio-EINK4-S3",
+  "layout": "metalio-s3-dual-5m-v1",
+  "chip_id": 9,
+  "bootloader_offset": 0,
+  "firmware_bin": "dpReader_metalio4_firmware.bin",
+  "minimum_base_version": "1.0.0",
+  "usb_only": false,
+  "url": "https://dpreader.pages.dev/releases/metalio4/dpReader_metalio4_firmware.bin",
+  "notes": "Khắc phục triệt để hiện tượng màn hình xám dần khi để yên, khóa máy hay đổi kiểu nét chữ.\nNâng cấp kiểu chữ B/W sắc nét dày đều hơn, đường cong tròn mượt và rõ dấu tiếng Việt.\nGiảm nháy đen khi mở sách, vào menu đọc sách và đóng Cài đặt nhanh.",
+  "notes_en": "Fixed gradual screen graying when idle, locked, or switching text styles.\nUpgraded Sharp B/W text with fuller, more even strokes, smoother curves, and crisp Vietnamese accents.\nReduced black flashing when opening books, using reader menus, and closing Quick Settings.",
+  "usb_parts": {
+    "bootloader.bin": {
+      "size": 21568,
+      "sha256": "679a02eb818c2a76dd43dc46fbb75ad4310fec7883b47b98de818e90054be4ff",
+      "md5": "1d00780a7737b69b6d3266c0bfd1df54"
+    },
+    "partitions.bin": {
+      "size": 3072,
+      "sha256": "5fb13c31d7bb5501fe7fbe00b34b12adfe1b304be8b3ce87f277efb613281ade",
+      "md5": "94ea2f661d23db44c71445b089ce5279"
+    },
+    "storage-empty.bin": {
+      "size": 5898240,
+      "sha256": "27cb96d9ce029dee284bb9da41a9dcfff580cd673e3fb9dfac35971c9e84e435",
+      "md5": "e664807995d97523e7b4ea263922af85"
+    }
+  },
+  "size": 4441216,
+  "sha256": "c1988180c33f24cb7b9dd9113129bc3d7a4371af879ab54df394b232ff85617b",
+  "md5": "a67dbb93b77011e5ca4cfa68f982ddc0",
+  "clean_image": {
+    "sha256": "6f4025492504cd37c1d63e982df96134da72ef09970c6c64117f0402b0829233",
+    "md5": "f31a0f5dd354946c45d68d99f864ac31"
+  },
+  "previous_version": "1.0.4-vn"
+}

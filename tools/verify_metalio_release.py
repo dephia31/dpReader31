@@ -148,7 +148,13 @@ def verify_all():
         plus_folder=ROOT/'releases/plus'
         assert (plus_folder/'metalio-s31-update.json').exists(), '1.8.9+ requires releases/plus/'
         plus=verify(plus_folder,'plus')
-        assert plus['version'].removesuffix('-plus-vn')==standard['version'].removesuffix('-vn')
+        plus_base = tuple(int(x) for x in plus['version'].removesuffix('-plus-vn').split('.'))
+        plus_info = json.loads((plus_folder/'verification.json').read_text())
+        if base >= (2, 3, 0):
+            assert (2, 3, 0) <= plus_base <= base, '2.3.0+ releases/plus must remain at a >=2.3.0 unified migration bridge'
+            assert plus_info.get('edition') == 'unified', '2.3.0+ releases/plus bridge must be built as unified'
+        else:
+            assert plus_base == base
         bridge_std = json.loads((ROOT/'releases/metalio-s31-update.json').read_text())
         bridge_std_ver = bridge_std['version']
         assert bridge_std_ver.endswith('-vn')

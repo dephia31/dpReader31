@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tối Ưu EPUB &amp; Chuyển TXT, DOCX, CBZ Sang EPUB Cho Máy Đọc Sách E-Ink | dpReader</title>
+  <meta name="description" content="Tối ưu EPUB cho Metalio Plus và chuyển TXT, MD, HTML, DOCX, CBZ sang EPUB chuẩn E-Ink ngay trên trình duyệt: xóa font nhúng nặng, sạch CSS, chuẩn Unicode NFC Tiếng Việt, nén ảnh 684×1216.">
+  <meta name="keywords" content="tối ưu EPUB, chuyển TXT sang EPUB, chuyển DOCX sang EPUB, chuyển CBZ sang EPUB, sửa lỗi font tiếng Việt EPUB, chuẩn hóa NFC EPUB, EPUB cho Metalio Plus, máy đọc sách E-Ink, dpReader">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="application-name" content="dpReader">
+  <meta name="theme-color" content="#0b0b10">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" type="image/png" sizes="96x96" href="/assets/favicon-96x96.png">
+  <link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48x48.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="canonical" href="https://dpreader.pages.dev/epub-tools">
+  <link rel="alternate" hreflang="vi" href="https://dpreader.pages.dev/epub-tools">
+  <link rel="alternate" hreflang="en" href="https://dpreader.pages.dev/epub-tools?lang=en">
+  <link rel="alternate" hreflang="x-default" href="https://dpreader.pages.dev/epub-tools">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="dpReader">
+  <meta property="og:locale" content="vi_VN">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:url" content="https://dpreader.pages.dev/epub-tools">
+  <meta property="og:title" content="Tối Ưu EPUB &amp; Chuyển TXT, DOCX, CBZ Sang EPUB Cho Máy Đọc Sách E-Ink | dpReader">
+  <meta property="og:description" content="Tối ưu EPUB cho Metalio Plus và chuyển TXT, MD, HTML, DOCX, CBZ sang EPUB chuẩn E-Ink ngay trên trình duyệt: xóa font nhúng nặng, sạch CSS, chuẩn Unicode NFC Tiếng Việt, nén ảnh 684×1216.">
+  <meta property="og:image" content="https://dpreader.pages.dev/assets/og-dpreader.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Công cụ tối ưu EPUB và chuyển đổi sách E-Ink trên dpReader">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Tối Ưu EPUB &amp; Chuyển TXT, DOCX, CBZ Sang EPUB Cho Máy Đọc Sách E-Ink | dpReader">
+  <meta name="twitter:description" content="Tối ưu EPUB cho Metalio Plus và chuyển TXT, MD, HTML, DOCX, CBZ sang EPUB chuẩn E-Ink ngay trên trình duyệt: xóa font nhúng nặng, sạch CSS, chuẩn Unicode NFC Tiếng Việt, nén ảnh 684×1216.">
+  <meta name="twitter:image" content="https://dpreader.pages.dev/assets/og-dpreader.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://dpreader.pages.dev/epub-tools",
+        "url": "https://dpreader.pages.dev/epub-tools",
+        "name": "Tối Ưu EPUB & Chuyển TXT, DOCX, CBZ Sang EPUB Cho Máy Đọc Sách E-Ink | dpReader",
+        "isPartOf": { "@id": "https://dpreader.pages.dev/#website" }
+      },
+      {
+        "@type": "WebApplication",
+        "name": "dpReader EPUB Optimizer & E-Ink Converter",
+        "url": "https://dpreader.pages.dev/epub-tools",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Any (Web Browser)",
+        "browserRequirements": "Requires JavaScript. Runs 100% locally in the browser.",
+        "featureList": [
+          "Xóa font chữ nhúng nặng và làm sạch CSS ép màu/cỡ chữ",
+          "Chuẩn hóa Unicode Tiếng Việt (NFC) sửa lỗi dấu tách rời",
+          "Nén ảnh sang Baseline JPEG 684×1216 (16 mức xám / 4 mức xám dpMetal / Atkinson)",
+          "Chuyển đổi TXT, Markdown, HTML, DOCX và truyện tranh CBZ sang EPUB"
+        ],
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "VND" }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "dpReader", "item": "https://dpreader.pages.dev/" },
+          { "@type": "ListItem", "position": 2, "name": "Tối ưu EPUB", "item": "https://dpreader.pages.dev/epub-tools" }
+        ]
+      }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="red-studio.css?v=221">
+  <style>
+    .tool-shell { max-width: 1120px; margin: 0 auto; display: grid; gap: 20px; }
+    .tool-subnav { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+    .tool-subnav a {
+      display: inline-flex; align-items: center; gap: 6px; padding: 7px 12px;
+      border-radius: 8px; background: var(--surface-1); border: 1px solid var(--border-color);
+      color: var(--text-secondary); text-decoration: none; font-size: 13px;
+    }
+    .tool-subnav a:hover, .tool-subnav a[aria-current="page"] { border-color: var(--accent-color); color: var(--text-primary); }
+    .privacy-pill {
+      display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px;
+      border-radius: 999px; background: #16241d; border: 1px solid #264133;
+      color: var(--success-color); font-size: 12.5px; margin-top: 10px;
+    }
+    .drop-zone {
+      border: 2px dashed var(--border-strong); border-radius: var(--radius);
+      background: linear-gradient(145deg, #161620, #111118);
+      padding: 28px 20px; text-align: center; cursor: pointer;
+      transition: border-color .15s, background .15s;
+    }
+    .drop-zone:hover, .drop-zone.dragover { border-color: var(--accent-color); background: #21151d; }
+    .drop-zone h3 { font-size: 17px; font-weight: 600; margin-bottom: 6px; }
+    .drop-zone p { color: var(--text-secondary); font-size: 13.5px; }
+    .preset-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; margin-top: 14px; }
+    .preset-card {
+      text-align: left; padding: 12px 14px; border-radius: 11px;
+      background: #161620; border: 1px solid var(--border-color); color: var(--text-primary);
+      cursor: pointer; transition: border-color .15s, background .15s;
+    }
+    .preset-card:hover { border-color: #55556e; }
+    .preset-card.active { border-color: var(--accent-color); background: #23151e; }
+    .preset-card strong { display: block; font-size: 13.5px; margin-bottom: 4px; }
+    .preset-card span { display: block; font-size: 12px; color: var(--text-secondary); line-height: 1.45; }
+    .opts-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+    .check-list { display: grid; gap: 9px; }
+    .check-item {
+      display: flex; align-items: flex-start; gap: 9px; font-size: 13.5px;
+      color: var(--text-secondary); cursor: pointer;
+    }
+    .check-item input { margin-top: 3px; width: 17px; height: 17px; accent-color: var(--accent-color); flex-shrink: 0; }
+    .check-item strong { color: var(--text-primary); font-weight: 500; }
+    .queue-header { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-bottom: 12px; }
+    .queue-actions { display: flex; gap: 10px; flex-wrap: wrap; }
+    .queue-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    .queue-table th, .queue-table td { padding: 10px 10px; border-bottom: 1px solid var(--border-color); text-align: left; vertical-align: middle; }
+    .queue-table th { font-size: 11px; text-transform: uppercase; letter-spacing: .7px; color: var(--text-muted); }
+    .stat-pill {
+      display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 11.5px;
+      background: #16241d; color: var(--success-color); border: 1px solid #264133;
+    }
+    .stat-pill.err { background: #301b24; color: var(--danger-color); border-color: #592d3e; }
+    .stat-pill.wait { background: #1e1e29; color: var(--text-secondary); border-color: var(--border-strong); }
+    .range-row { display: flex; align-items: center; gap: 10px; }
+    .range-row input[type="range"] { flex: 1; accent-color: var(--accent-color); }
+    .range-val { min-width: 44px; text-align: right; font: 600 12.5px ui-monospace, monospace; color: #ffd0d7; }
+    .q-meta-row { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr); gap: 6px; margin-top: 6px; }
+    .q-meta-input {
+      width: 100%; min-width: 0; padding: 4px 8px; border-radius: 6px;
+      border: 1px solid var(--border-color); background: #14141c; color: var(--text-primary); font-size: 12px;
+    }
+    .q-meta-input:focus { border-color: var(--accent-color); outline: none; }
+    .btn-row-del { min-height: 34px; padding: 5px 10px; font-weight: 600; }
+    @media (max-width: 900px) { .preset-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 720px) { .preset-grid, .opts-grid, .q-meta-row { grid-template-columns: minmax(0, 1fr); } }
+  </style>
+</head>
+<body>
+  <div class="topbar-wrap">
+    <div class="topbar">
+      <a id="nav-brand" class="topbar-brand" href="./index.html">
+        <img class="topbar-logo" src="assets/dpreader-logo-red-studio.png" width="512" height="176" alt="dpReader">
+        <span class="topbar-tag">EPUB TOOLS</span>
+      </a>
+      <nav class="topbar-nav" aria-label="Điều hướng chính">
+        <a id="nav-home" href="./index.html" data-en="Home">Trang chủ</a>
+        <a id="nav-epub-self" href="./epub-tools.html" aria-current="page" data-en="EPUB Tools">Tối ưu EPUB</a>
+        <a id="nav-lockscreen-link" href="./lockscreen.html" data-en="Lockscreen">Cắt ảnh khóa</a>
+        <a id="nav-font-mixer" href="./font-mixer.html" data-en="Font Mixer">Ghép Font</a>
+        <a id="nav-voices-link" href="./voices.html" data-en="Voices &amp; AI">Voices &amp; AI</a>
+      </nav>
+      <div class="topbar-actions">
+        <a id="nav-cta" class="topbar-cta" href="./index.html#flasher" data-en="Flash via USB">Nạp USB ngay</a>
+        <nav id="language-switch" class="language-switch" aria-label="Ngôn ngữ trang">
+          <a id="language-vi" href="?lang=vi" lang="vi">Tiếng Việt</a>
+          <a id="language-en" href="?lang=en" lang="en">English</a>
+        </nav>
+      </div>
+    </div>
+  </div>
+
+  <div class="tool-shell">
+
+    <header class="card" style="margin-bottom:0">
+      <div class="hero-eyebrow" data-en="E-INK OPTIMIZATION · MULTI-FORMAT CONVERTER · 100% CLIENT-SIDE">TỐI ƯU E-INK · CHUYỂN ĐỔI ĐA ĐỊNH DẠNG · XỬ LÝ 100% TRÊN TRÌNH DUYỆT</div>
+      <h1 style="font-size:clamp(24px,3.2vw,34px);line-height:1.2;margin:8px 0 10px" data-en="E-Ink EPUB Optimizer &amp; Book Converter">Tối ưu EPUB &amp; Chuyển đổi Sách cho Máy đọc sách E-Ink</h1>
+      <p style="color:var(--text-secondary);max-width:780px" data-en="Clean bloated EPUB CSS/fonts, normalize Vietnamese Unicode (NFC), compress images to Baseline JPEG (684×1216 for Metalio Plus), or convert TXT, Markdown, HTML, DOCX, and CBZ manga directly in your browser.">Làm gọn EPUB nặng (xóa font nhúng, bỏ CSS ép màu/cỡ chữ), chuẩn hóa Unicode Tiếng Việt (NFC), nén ảnh đúng kích thước Metalio Plus (<code>684×1216</code>) chuẩn Baseline JPEG hoặc chuyển đổi trực tiếp <code>.txt</code>, <code>.md</code>, <code>.html</code>, <code>.docx</code>, <code>.cbz</code> sang EPUB.</p>
+      <div class="privacy-pill" data-en="✓ Offline-first in browser — your books are never uploaded to any server">✓ 100% xử lý cục bộ trên trình duyệt — sách không bao giờ được gửi lên máy chủ</div>
+    </header>
+
+    <!-- 1. CHỌN TỆP -->
+    <section class="card">
+      <div class="card-title"><span class="step">1</span> <span data-en="Drop or select books (.epub, .txt, .md, .html, .docx, .cbz)">Chọn hoặc kéo thả sách cần tối ưu / chuyển đổi</span></div>
+      <div id="epub-drop-zone" class="drop-zone" tabindex="0" role="button" aria-label="Chọn tệp sách">
+        <h3 data-en="Drop book files here or click to browse">Kéo thả 1 hoặc nhiều tệp sách vào đây, hoặc bấm để chọn</h3>
+        <p data-en="Supports .epub, .txt (UTF-8/UTF-16), .md, .html/.htm, .docx, and .cbz comic archives">Hỗ trợ <code>.epub</code>, <code>.txt</code> (UTF-8/UTF-16), <code>.md</code>, <code>.html</code>, <code>.docx</code>, và truyện tranh <code>.cbz</code></p>
+      </div>
+      <input id="epub-file-input" type="file" accept=".epub,.txt,.md,.markdown,.html,.htm,.docx,.cbz" multiple hidden>
+
+      <div class="preset-grid" role="group" aria-label="Cấu hình nhanh">
+        <button type="button" class="preset-card active" data-preset="metalio">
+          <strong data-en="dpReader Metalio Plus">dpReader Metalio Plus</strong>
+          <span data-en="684×1216 · 16-gray smooth · Baseline Q82 · strip fonts/CSS · VI NFC">684×1216 · 16 mức xám mượt · JPEG Q82 · xóa font/CSS · NFC</span>
+        </button>
+        <button type="button" class="preset-card" data-preset="ultralight">
+          <strong data-en="Ultra-Light · 4-Gray">Siêu Nhẹ · 4 mức xám</strong>
+          <span data-en="684×1216 · 4-gray Floyd-Steinberg (dpMetal) · JPEG Q78 · smallest file">684×1216 · 4 mức xám Floyd-Steinberg · JPEG Q78 · nhẹ nhất</span>
+        </button>
+        <button type="button" class="preset-card" data-preset="manga">
+          <strong data-en="Manga / Light Novel">Manga / Light Novel</strong>
+          <span data-en="684×1216 · Atkinson crisp lineart · auto-rotate wide 90° · auto-contrast">684×1216 · Atkinson nét sắc · tự xoay ảnh ngang 90° · tăng tương phản</span>
+        </button>
+        <button type="button" class="preset-card" data-preset="color">
+          <strong data-en="Keep Color (Clean Only)">Giữ màu (Chỉ chuẩn hóa)</strong>
+          <span data-en="900×1600 · Baseline JPEG Q85 (fixes WebP) · strip fonts · VI NFC">900×1600 · Baseline JPEG Q85 (sửa WebP) · xóa font · NFC</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- 2. TÙY CHỈNH CHI TIẾT -->
+    <section class="card">
+      <div class="card-title"><span class="step">2</span> <span data-en="E-Ink Optimization &amp; Conversion Options">Tùy chọn tối ưu E-Ink &amp; chuyển đổi</span></div>
+      <div class="opts-grid">
+        <div>
+          <div class="form-group">
+            <label for="opt-resolution" data-en="Target Screen Resolution">Độ phân giải mục tiêu</label>
+            <select id="opt-resolution">
+              <option value="684x1216" selected data-en="Metalio Plus Native (684 × 1216)">Metalio Plus Gốc (684 × 1216)</option>
+              <option value="800x1422" data-en="Medium E-Ink (800 × 1422)">Màn hình cỡ vừa (800 × 1422)</option>
+              <option value="900x1600" data-en="Color / Large (900 × 1600)">Ảnh màu / Màn lớn (900 × 1600)</option>
+              <option value="1080x1920" data-en="Large E-Ink (1080 × 1920)">Màn hình cỡ lớn (1080 × 1920)</option>
+              <option value="orig" data-en="Keep Original Image Dimensions">Giữ nguyên kích thước ảnh gốc</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="opt-dither" data-en="Image Grayscale &amp; Dithering">Chế độ xử lý ảnh &amp; Dithering</label>
+            <select id="opt-dither">
+              <option value="gray16" selected data-en="16-Level Smooth Grayscale (dpReader)">16 mức xám mượt (dpReader)</option>
+              <option value="gray4-fs" data-en="4-Level Floyd-Steinberg (dpMetal)">4 mức xám Floyd-Steinberg (dpMetal)</option>
+              <option value="atkinson" data-en="Atkinson Dithering (Manga / Lineart)">Atkinson (Manga / Truyện tranh)</option>
+              <option value="mono1-fs" data-en="1-Bit Pure Black &amp; White">1-bit Đen trắng thuần</option>
+              <option value="keep-color" data-en="Keep Color (Baseline JPEG only)">Giữ màu gốc (chỉ chuẩn hóa Baseline JPEG)</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="opt-quality" data-en="Baseline JPEG Quality">Chất lượng nén Baseline JPEG</label>
+            <div class="range-row">
+              <input id="opt-quality" type="range" min="55" max="95" value="82">
+              <span id="opt-quality-val" class="range-val">82%</span>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="opt-title" data-en="Book Title Override (optional)">Đổi tên sách (tùy chọn)</label>
+              <input id="opt-title" type="text" placeholder="Để trống = giữ nguyên / tên file">
+            </div>
+            <div class="form-group">
+              <label for="opt-author" data-en="Author Override (optional)">Tác giả (tùy chọn)</label>
+              <input id="opt-author" type="text" placeholder="Để trống = giữ nguyên / dpReader">
+            </div>
+          </div>
+          <div class="form-group" style="margin-bottom:0">
+            <label for="opt-cover-file" data-en="Custom Cover Image (optional, for TXT/MD/DOCX)">Ảnh bìa tùy chọn (cho TXT/MD/HTML/DOCX)</label>
+            <input id="opt-cover-file" type="file" accept="image/*">
+          </div>
+        </div>
+
+        <div class="check-list">
+          <label class="check-item">
+            <input id="opt-strip-fonts" type="checkbox" checked>
+            <span><strong data-en="Strip embedded fonts (.ttf/.otf/.woff)">Xóa font chữ nhúng (.ttf/.otf/.woff)</strong> — <span data-en="Reduces EPUB size by 1–10 MB so dpReader uses your crisp system E-Ink font.">Giảm 1–10 MB dung lượng và dùng font hệ thống sắc nét trên máy đọc sách.</span></span>
+          </label>
+          <label class="check-item">
+            <input id="opt-clean-css" type="checkbox" checked>
+            <span><strong data-en="Clean CSS (@font-face, font-family, forced colors)">Làm sạch CSS ép font &amp; màu chữ</strong> — <span data-en="Removes @font-face, hardcoded text/background colors, and fixed font-size overrides.">Gỡ @font-face, màu nền/chữ tối, và cỡ chữ cố định để Night Mode &amp; chỉnh cỡ chữ hoạt động chuẩn.</span></span>
+          </label>
+          <label class="check-item">
+            <input id="opt-inline-styles" type="checkbox" checked>
+            <span><strong data-en="Strip inline HTML color/font styles">Gỡ style màu/font nội tuyến trong HTML</strong> — <span data-en="Cleans span/p inline color &amp; font-family attributes.">Dọn thuộc tính style ép màu/font trên từng đoạn văn bản.</span></span>
+          </label>
+          <label class="check-item">
+            <input id="opt-nfc" type="checkbox" checked>
+            <span><strong data-en="Normalize Vietnamese Unicode (NFC)">Chuẩn hóa Unicode Tiếng Việt (NFC)</strong> — <span data-en="Fixes broken NFD combining accents on E-Ink renderers.">Sửa triệt để lỗi dấu Tiếng Việt bị tách rời (NFD) từ văn bản cũ.</span></span>
+          </label>
+          <label class="check-item">
+            <input id="opt-baseline-jpeg" type="checkbox" checked>
+            <span><strong data-en="Convert WebP/PNG/Progressive → Baseline JPEG">Chuyển WebP/PNG/Progressive → Baseline JPEG</strong> — <span data-en="Guarantees 100% instant hardware/ESP32 decoding.">Đảm bảo 100% ảnh giải mã được tức thì trên ESP32-S31.</span></span>
+          </label>
+          <label class="check-item">
+            <input id="opt-rotate-wide" type="checkbox">
+            <span><strong data-en="Auto-rotate wide images 90° (Light Novel / Manga)">Tự xoay ảnh ngang 90°</strong> — <span data-en="Rotates landscape illustrations/double-spreads to fill portrait 684×1216.">Xoay các trang đôi/tranh ngang để hiển thị to rõ toàn màn hình dọc.</span></span>
+          </label>
+          <label class="check-item">
+            <input id="opt-autocontrast" type="checkbox">
+            <span><strong data-en="Auto-contrast image stretch">Tự động tăng tương phản ảnh</strong> — <span data-en="Darkens blacks and cleans grey paper background.">Làm sâu nét đen và sáng nền giấy cho scan/manga cũ.</span></span>
+          </label>
+          <label class="check-item">
+            <input id="opt-auto-cover" type="checkbox" checked>
+            <span><strong data-en="Auto-generate minimalist E-Ink cover if missing">Tự tạo bìa tối giản khi thiếu</strong> — <span data-en="Draws a clean monochrome cover for TXT/MD/DOCX conversions.">Tạo sẵn ảnh bìa E-Ink thanh lịch khi chuyển đổi từ TXT/MD/DOCX.</span></span>
+          </label>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. HÀNG ĐỢI & KẾT QUẢ -->
+    <section class="card">
+      <div class="queue-header">
+        <div class="card-title" style="margin-bottom:0"><span class="step">3</span> <span data-en="Processing Queue &amp; Results">Hàng đợi &amp; Kết quả</span></div>
+        <div class="queue-actions">
+          <button id="btn-process-all" type="button" class="btn btn-primary" disabled data-en="⚡ Start Optimize / Convert">⚡ Bắt đầu xử lý</button>
+          <button id="btn-send-all-sd" type="button" class="btn" hidden data-en="📤 Copy All to SD">📤 Chép tất cả vào thẻ</button>
+          <button id="btn-download-zip" type="button" class="btn" hidden data-en="📦 Download All (.zip)">📦 Tải tất cả (.zip)</button>
+          <button id="btn-clear-queue" type="button" class="btn" disabled data-en="Clear list">Xóa danh sách</button>
+        </div>
+      </div>
+
+      <div id="sd-transfer-mount" class="sd-mount"></div>
+
+      <div id="epub-progress-wrap" class="progress-container" style="display:none;margin:10px 0 16px">
+        <div class="progress-header">
+          <span id="epub-progress-label">Đang xử lý...</span>
+          <span id="epub-progress-pct">0%</span>
+        </div>
+        <div class="progress-bar-bg"><div id="epub-progress-bar" class="progress-bar-fill"></div></div>
+      </div>
+
+      <div class="voice-table-wrap">
+        <table class="queue-table">
+          <thead>
+            <tr>
+              <th data-en="Book File">Tệp sách</th>
+              <th data-en="Original → Optimized">Dung lượng</th>
+              <th data-en="Details">Chi tiết xử lý</th>
+              <th data-en="Status">Trạng thái</th>
+              <th data-en="Actions">Thao tác</th>
+            </tr>
+          </thead>
+          <tbody id="epub-queue-body">
+            <tr>
+              <td colspan="5" style="color:var(--text-muted);text-align:center;padding:22px" data-en="No files queued yet. Drop or select books above.">Chưa có tệp nào. Hãy kéo thả hoặc chọn sách ở Bước 1.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="note-box">
+        <strong data-en="How to copy to dpReader:">Cách chép vào máy đọc sách dpReader:</strong>
+        <span data-en="Copy the output .epub files into /sdcard/books/ via USB Mass Storage or Wi-Fi Transfer (http://dpreader.local).">Chép tệp <code>.epub</code> sau khi tải về vào thư mục <code>/sdcard/books/</code> trên thẻ nhớ qua cáp USB Mass Storage hoặc Truyền sách Wi-Fi (<code>dpreader.local</code>).</span>
+      </div>
+    </section>
+
+    <footer>
+      <span data-en="Project">Dự án</span> <a href="https://github.com/dephia31/dpReader31" target="_blank" rel="noopener">dpReader31</a> · Firmware Metalio Plus (ESP32-S31) · <span data-en="Open Source Apache-2.0">Mã nguồn mở Apache-2.0</span>
+    </footer>
+  </div>
+
+  <script type="module" src="epub-tools.js?v=10"></script>
+  <script defer src="assets/dp-analytics.js?v=1"></script>
+</body>
+</html>

@@ -3,65 +3,143 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
-  <meta http-equiv="Pragma" content="no-cache">
-  <meta http-equiv="Expires" content="0">
-  <title>dpReader Voices &amp; Hướng dẫn cài đặt AI — dpVTTS &amp; API Key</title>
-  <meta name="description" content="Tải bộ giọng đọc offline Tiếng Việt &amp; song ngữ Việt–Anh (dpVTTS) cho dpReader Plus trên Metalio 4.7, hướng dẫn tự tạo file .vtts và cài đặt API Key Trợ lý AI.">
-  <meta name="robots" content="index, follow">
-  <link rel="canonical" href="https://dpreader.pages.dev/voices.html">
-  <link rel="alternate" hreflang="vi" href="https://dpreader.pages.dev/voices.html">
-  <link rel="alternate" hreflang="en" href="https://dpreader.pages.dev/voices.html?lang=en">
-  <link rel="alternate" hreflang="x-default" href="https://dpreader.pages.dev/voices.html">
+  <title>Giọng Đọc TTS Đa Ngôn Ngữ, Gói Ngôn Ngữ &amp; Cài API AI | dpReader Metalio Plus</title>
+  <meta name="description" content="Tải bộ giọng đọc offline dpVTTS (Tiếng Việt, Anh và 8 ngôn ngữ quốc tế), 7 gói ngôn ngữ giao diện cho dpReader trên Metalio Plus, hướng dẫn tự tạo file .vtts và cài API Trợ lý AI.">
+  <meta name="keywords" content="đọc sách giọng Việt offline, TTS đa ngôn ngữ offline, dpVTTS, tải giọng đọc Metalio Plus, gói ngôn ngữ dpReader, file vtts, cài API Gemini Groq OpenAI máy đọc sách, Trợ lý AI dpReader, Metalio E-Ink 4 Plus">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="application-name" content="dpReader">
+  <meta name="theme-color" content="#0b0b10">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" type="image/png" sizes="96x96" href="/assets/favicon-96x96.png">
+  <link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48x48.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="canonical" href="https://dpreader.pages.dev/voices">
+  <link rel="alternate" hreflang="vi" href="https://dpreader.pages.dev/voices">
+  <link rel="alternate" hreflang="en" href="https://dpreader.pages.dev/voices?lang=en">
+  <link rel="alternate" hreflang="x-default" href="https://dpreader.pages.dev/voices">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="dpReader">
-  <meta property="og:url" content="https://dpreader.pages.dev/voices.html">
-  <meta property="og:title" content="dpReader Voices &amp; Hướng dẫn cài đặt AI — dpVTTS &amp; API Key">
-  <meta property="og:description" content="Tải bộ giọng đọc offline Tiếng Việt &amp; song ngữ Việt–Anh (dpVTTS) cho dpReader Plus trên Metalio 4.7 và hướng dẫn cài đặt API Key Trợ lý AI.">
-  <meta property="og:image" content="https://dpreader.pages.dev/assets/feature-tts-pocket.webp">
-  <link rel="stylesheet" href="red-studio.css?v=10">
+  <meta property="og:locale" content="vi_VN">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:url" content="https://dpreader.pages.dev/voices">
+  <meta property="og:title" content="Giọng Đọc TTS Đa Ngôn Ngữ, Gói Ngôn Ngữ &amp; Cài API AI | dpReader Metalio Plus">
+  <meta property="og:description" content="Tải bộ giọng đọc offline dpVTTS (Tiếng Việt, Anh và 8 ngôn ngữ quốc tế), 7 gói ngôn ngữ giao diện cho dpReader trên Metalio Plus, hướng dẫn tự tạo file .vtts và cài API Trợ lý AI.">
+  <meta property="og:image" content="https://dpreader.pages.dev/assets/og-dpreader.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Bộ giọng đọc Tiếng Việt offline dpVTTS và hướng dẫn cài API AI cho dpReader">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Giọng Đọc TTS Đa Ngôn Ngữ, Gói Ngôn Ngữ &amp; Cài API AI | dpReader Metalio Plus">
+  <meta name="twitter:description" content="Tải bộ giọng đọc offline dpVTTS (Tiếng Việt, Anh và 8 ngôn ngữ quốc tế), 7 gói ngôn ngữ giao diện cho dpReader trên Metalio Plus, hướng dẫn tự tạo file .vtts và cài API Trợ lý AI.">
+  <meta name="twitter:image" content="https://dpreader.pages.dev/assets/og-dpreader.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://dpreader.pages.dev/voices",
+        "url": "https://dpreader.pages.dev/voices",
+        "name": "Giọng Đọc TTS Đa Ngôn Ngữ, Gói Ngôn Ngữ & Cài API AI | dpReader Metalio Plus",
+        "isPartOf": { "@id": "https://dpreader.pages.dev/#website" }
+      },
+      {
+        "@type": "HowTo",
+        "name": "Cách cài bộ giọng đọc Tiếng Việt offline dpVTTS và cấu hình Trợ lý AI trên dpReader",
+        "description": "Hướng dẫn tải và chép các tệp giọng đọc .vtts cùng lex_en.bin vào thẻ nhớ microSD và thiết lập API Key cho Trợ lý AI trên Metalio Plus.",
+        "step": [
+          {
+            "@type": "HowToStep",
+            "position": 1,
+            "name": "Tải bộ giọng đọc dpReader-voices-vtts.zip",
+            "text": "Tải gói trọn bộ gồm 5 giọng đọc chất lượng cao (Ngọc Hà, Minh Anh, Quốc Bảo, Emma, dpVoice) và từ điển phát âm lex_en.bin rồi giải nén."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 2,
+            "name": "Chép vào /sdcard/voices/ trên thẻ nhớ",
+            "text": "Đặt trực tiếp các tệp *.vtts và lex_en.bin vào thư mục /sdcard/voices/ (qua đầu đọc thẻ nhớ hoặc Truyền sách Wi-Fi), sau đó lắp lại vào máy và nhấn nút Play khi đọc sách."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 3,
+            "name": "Cấu hình API Key cho Trợ lý AI",
+            "text": "Tạo API Key miễn phí từ Google Gemini hoặc Groq (hoặc OpenRouter / OpenAI), mở Cài đặt → Trợ lý AI → Cấu hình qua Web và dán key để sử dụng."
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "dpReader", "item": "https://dpreader.pages.dev/" },
+          { "@type": "ListItem", "position": 2, "name": "Voices & AI", "item": "https://dpreader.pages.dev/voices" }
+        ]
+      }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="red-studio.css?v=221">
 </head>
 <body>
-  <div class="guide-container">
-    <div class="guide-topbar">
-      <a id="back-to-flasher" class="guide-back" href="./index.html" data-en="← Back to Web Flasher">← Quay lại Trình nạp Firmware</a>
-      <nav id="language-switch" class="language-switch" style="margin-block:0" aria-label="Ngôn ngữ trang">
-        <a id="language-vi" href="?lang=vi" lang="vi">Tiếng Việt</a>
-        <a id="language-en" href="?lang=en" lang="en">English</a>
+  <div class="topbar-wrap">
+    <div class="topbar">
+      <a id="nav-brand" class="topbar-brand" href="./index.html">
+        <img class="topbar-logo" src="assets/dpreader-logo-red-studio.png" width="512" height="176" alt="dpReader">
+        <span class="topbar-tag">VOICES &amp; AI</span>
+      </a>
+      <nav class="topbar-nav" aria-label="Điều hướng chính">
+        <a id="nav-home" href="./index.html" data-en="Home">Trang chủ</a>
+        <a id="nav-epub-link" href="./epub-tools.html" data-en="EPUB Tools">Tối ưu EPUB</a>
+        <a id="nav-lockscreen-link" href="./lockscreen.html" data-en="Lockscreen">Cắt ảnh khóa</a>
+        <a id="nav-font-mixer" href="./font-mixer.html" data-en="Font Mixer">Ghép Font</a>
+        <a id="nav-voices-self" href="./voices.html" aria-current="page" data-en="Voices &amp; AI">Voices &amp; AI</a>
       </nav>
+      <div class="topbar-actions">
+        <a id="nav-cta" class="topbar-cta" href="./index.html#flasher" data-en="Flash via USB">Nạp USB ngay</a>
+        <nav id="language-switch" class="language-switch" aria-label="Ngôn ngữ trang">
+          <a id="language-vi" href="?lang=vi" lang="vi">Tiếng Việt</a>
+          <a id="language-en" href="?lang=en" lang="en">English</a>
+        </nav>
+      </div>
     </div>
+  </div>
+
+  <div class="guide-container">
 
     <header style="margin-bottom:0">
       <div class="brand"><img class="brand-logo" src="assets/dpreader-logo-red-studio.png" width="512" height="176" alt="dpReader"><small>VOICES &amp; AI GUIDE</small></div>
-      <div class="hero-eyebrow" data-en="DPVTTS OFFLINE VOICES · CUSTOM .VTTS · AI API SETUP">GIỌNG ĐỌC OFFLINE DPVTTS · TỰ TẠO .VTTS · CÀI ĐẶT API TRỢ LÝ AI</div>
-      <h1 data-en="Voices Pack &amp; AI Assistant Setup Guide">Tải Voices &amp; Hướng dẫn cài đặt Voices, API AI</h1>
-      <p data-en="Download offline Vietnamese &amp; bilingual Vietnamese–English voices for dpReader Plus, learn how to install or create custom .vtts voice models, and configure your AI Assistant API key in 15 seconds.">Tải trọn bộ giọng đọc offline Tiếng Việt &amp; Việt–Anh cho dpReader Plus, xem hướng dẫn chép vào máy / tự tạo giọng <code>.vtts</code> riêng, và cài API Key cho Trợ lý AI trong 15 giây.</p>
+      <div class="hero-eyebrow" data-en="MULTILINGUAL DPVTTS · UI LANGUAGE PACKS · AI API SETUP">TTS ĐA NGÔN NGỮ DPVTTS · GÓI NGÔN NGỮ · CÀI ĐẶT API AI</div>
+      <h1 data-en="Multilingual TTS, Language Packs &amp; AI Setup Guide">Giọng đọc TTS đa ngôn ngữ, Gói Ngôn Ngữ &amp; Hướng dẫn cài API AI</h1>
+      <p data-en="Download offline voices across 10 languages (Vietnamese, English, and 8 foreign languages) plus 7 UI language packs for dpReader, learn how to create custom .vtts voice models, and configure your AI Assistant API key.">Tải giọng đọc offline cho 10 ngôn ngữ (Tiếng Việt, Anh và 8 ngôn ngữ quốc tế) cùng 7 gói ngôn ngữ giao diện cho dpReader, xem hướng dẫn chép / tự tạo giọng <code>.vtts</code> và cài API Key cho Trợ lý AI trong 15 giây.</p>
       <div class="guide-nav">
-        <a href="#download-voices" data-en="1. Download Voices">1. Tải bộ Voices</a>
-        <a href="#install-voices" data-en="2. Install onto Reader">2. Cài Voices vào máy</a>
-        <a href="#make-voices" data-en="3. Create Custom .vtts">3. Cách tự làm Voices (.vtts)</a>
-        <a href="#setup-ai" data-en="4. AI API Key Setup">4. Lấy &amp; Cài API AI</a>
+        <a href="#download-voices" data-en="1. VI–EN &amp; Foreign TTS">1. Giọng đọc TTS (10 ngôn ngữ)</a>
+        <a href="#ui-languages" data-en="2. UI Language Packs">2. Gói Ngôn Ngữ (7 gói)</a>
+        <a href="#install-voices" data-en="3. Install onto Reader">3. Cài Voices vào máy</a>
+        <a href="#make-voices" data-en="4. Create Custom .vtts">4. Tự làm .vtts</a>
+        <a href="#setup-ai" data-en="5. AI API Key Setup">5. Lấy &amp; Cài API AI</a>
       </div>
     </header>
 
     <!-- 1. TẢI BỘ VOICES -->
     <section id="download-voices" class="card">
       <div class="card-title">
-        <div><span class="step">1</span> <span data-en="Download Offline dpVTTS Voices Pack">Tải bộ giọng đọc Offline dpVTTS (Plus)</span></div>
+        <div><span class="step">1</span> <span data-en="Download Offline Multilingual dpVTTS Voices">Tải bộ giọng đọc Offline đa ngôn ngữ dpVTTS</span></div>
       </div>
 
       <div class="voices-hero" style="margin-bottom:16px">
         <div class="voices-hero-top">
           <div class="voices-hero-copy">
             <div class="voices-hero-eyebrow" data-en="ALL-IN-ONE BUNDLE (RECOMMENDED)">GÓI ĐẦY ĐỦ (KHUYÊN DÙNG)</div>
-            <h2 data-en="dpReader-voices-vtts.zip (4 Voices + English Lexicon)">dpReader-voices-vtts.zip (Đủ 4 giọng + Từ điển Anh)</h2>
-            <p data-en="Extracts directly into a ready-to-copy voices/ folder containing all 4 quantized .vtts voices, lex_en.bin, and setup notes. Size: 7.54 MiB (7,904,819 bytes).">Giải nén ra sẵn thư mục <code>voices/</code> chứa đủ 4 giọng đọc + <code>lex_en.bin</code> + hướng dẫn. Dung lượng: <strong>7.54 MiB</strong> (7,904,819 bytes).</p>
+            <h2 data-en="dpReader-voices-vtts.zip (5 High-Quality M Voices + English Lexicon)">dpReader-voices-vtts.zip (Đủ 5 giọng chất lượng cao M + Từ điển Anh)</h2>
+            <p data-en="Extracts directly into a ready-to-copy voices/ folder containing all 5 M-quality .vtts voices (Ngoc Ha, Minh Anh, Quoc Bao, Emma, dpVoice), lex_en.bin, and setup notes. Size: 13.22 MiB (13,867,046 bytes).">Giải nén ra sẵn thư mục <code>voices/</code> chứa đủ 5 giọng đọc chất lượng cao (Ngọc Hà, Minh Anh, Quốc Bảo, Emma, dpVoice) + <code>lex_en.bin</code> + hướng dẫn. Dung lượng: <strong>13.22 MiB</strong> (13,867,046 bytes).</p>
           </div>
           <div class="voices-hero-actions">
-            <a class="btn btn-primary" href="./voices/dpReader-voices-vtts.zip" download data-en="⬇ Download Full ZIP (7.54 MiB)">⬇ Tải trọn bộ ZIP (7.54 MiB)</a>
+            <a class="btn btn-primary" href="./voices/dpReader-voices-vtts.zip" download data-en="⬇ Download Full ZIP (13.22 MiB)">⬇ Tải trọn bộ ZIP (13.22 MiB)</a>
           </div>
         </div>
-        <div class="provider-meta">SHA-256: 3d7103798c08a909cb222491e11571af3dca218328635fef82561491ac435f71</div>
+        <div class="provider-meta">SHA-256: 39673cab3d1a841c016305275e1a8ac1d4bcf28b3f4a705a6df0fd270badaf7b</div>
       </div>
 
       <p style="color:var(--text-secondary);font-size:13px" data-en="Or download individual files below (recommended for Wi-Fi Transfer if you only want 1–2 voices):">Hoặc tải lẻ từng tệp bên dưới (tiện khi muốn upload nhanh 1–2 giọng qua Wi-Fi):</p>
@@ -70,7 +148,7 @@
         <table class="voice-table">
           <thead>
             <tr>
-              <th data-en="File">Tệp tin</th>
+              <th data-en="Voice">Giọng đọc</th>
               <th data-en="Description">Mô tả</th>
               <th data-en="Size">Dung lượng</th>
               <th data-en="Download">Tải về</th>
@@ -78,32 +156,38 @@
           </thead>
           <tbody>
             <tr>
-              <td><code>vtts-vien-nuen-m-v0.13.q8.vtts</code></td>
-              <td data-en="Female Vietnamese–English (M · richer prosody, recommended; requires lex_en.bin)">Nữ Việt–Anh bản M (ngữ điệu hay, khuyên dùng · cần kèm <code>lex_en.bin</code>)</td>
+              <td><strong data-en="Ngoc Ha · Female VI–EN">Ngọc Hà · Nữ Việt–Anh</strong><br><small style="color:var(--text-secondary)"><code>ngoc-ha-vi-en.vtts</code></small></td>
+              <td data-en="Most natural expressive Vietnamese–English voice (M · recommended; requires lex_en.bin)">Giọng nữ truyền cảm, tự nhiên nhất (bản M · khuyên dùng · kèm <code>lex_en.bin</code>)</td>
               <td>2.46 MiB</td>
-              <td><a href="./voices/vtts-vien-nuen-m-v0.13.q8.vtts" download data-en="Download">Tải xuống</a></td>
+              <td><a href="./voices/ngoc-ha-vi-en.vtts" download data-en="Download">Tải xuống</a></td>
             </tr>
             <tr>
-              <td><code>vtts-vien-nuen-s-v0.13.q8.vtts</code></td>
-              <td data-en="Female Vietnamese–English (S · lightweight &amp; fastest; requires lex_en.bin)">Nữ Việt–Anh bản S (nhẹ, phản hồi nhanh nhất · cần kèm <code>lex_en.bin</code>)</td>
-              <td>1.15 MiB</td>
-              <td><a href="./voices/vtts-vien-nuen-s-v0.13.q8.vtts" download data-en="Download">Tải xuống</a></td>
-            </tr>
-            <tr>
-              <td><code>vtts-vien-nu10-m-v0.11.q8.vtts</code></td>
-              <td data-en="Female Vietnamese-only (M · natural Vietnamese reading)">Nữ Tiếng Việt bản M (đọc thuần tiếng Việt tự nhiên)</td>
+              <td><strong data-en="Minh Anh · Female Bilingual">Minh Anh · Nữ Song ngữ</strong><br><small style="color:var(--text-secondary)"><code>minh-anh-vi-en.vtts</code></small></td>
+              <td data-en="Female Vietnamese–English with native English pronunciation (M · requires lex_en.bin)">Giọng nữ phát âm tiếng Anh chuẩn bản xứ (bản M · kèm <code>lex_en.bin</code>)</td>
               <td>2.46 MiB</td>
-              <td><a href="./voices/vtts-vien-nu10-m-v0.11.q8.vtts" download data-en="Download">Tải xuống</a></td>
+              <td><a href="./voices/minh-anh-vi-en.vtts" download data-en="Download">Tải xuống</a></td>
             </tr>
             <tr>
-              <td><code>vtts-vien-nu10-s-v0.11.q8.vtts</code></td>
-              <td data-en="Female Vietnamese-only (S · compact &amp; fast)">Nữ Tiếng Việt bản S (gọn nhẹ, tốc độ cao)</td>
-              <td>1.15 MiB</td>
-              <td><a href="./voices/vtts-vien-nu10-s-v0.11.q8.vtts" download data-en="Download">Tải xuống</a></td>
+              <td><strong data-en="Quoc Bao · Male VI–EN">Quốc Bảo · Nam Việt–Anh</strong><br><small style="color:var(--text-secondary)"><code>quoc-bao-vi-en.vtts</code></small></td>
+              <td data-en="Warm male bilingual Vietnamese–English voice (M · requires lex_en.bin)">Giọng nam trầm ấm, hỗ trợ song ngữ Việt–Anh (bản M · kèm <code>lex_en.bin</code>)</td>
+              <td>2.46 MiB</td>
+              <td><a href="./voices/quoc-bao-vi-en.vtts" download data-en="Download">Tải xuống</a></td>
             </tr>
             <tr>
-              <td><code>lex_en.bin</code></td>
-              <td data-en="English pronunciation lexicon (required in /sdcard/voices/ for nuen bilingual voices)">Từ điển phát âm tiếng Anh (bắt buộc có trong <code>/sdcard/voices/</code> khi dùng giọng Việt–Anh <code>nuen</code>)</td>
+              <td><strong data-en="Emma · Female English">Emma · Nữ Tiếng Anh</strong><br><small style="color:var(--text-secondary)"><code>emma-en.vtts</code></small></td>
+              <td data-en="Native English female voice for English books (M · requires lex_en.bin)">Giọng nữ bản xứ chuyên đọc sách tiếng Anh (bản M · kèm <code>lex_en.bin</code>)</td>
+              <td>2.46 MiB</td>
+              <td><a href="./voices/emma-en.vtts" download data-en="Download">Tải xuống</a></td>
+            </tr>
+            <tr>
+              <td><strong data-en="dpVoice · Bilingual VI-EN">dpVoice · Song ngữ Việt-Anh</strong><br><small style="color:var(--text-secondary)"><code>dpvoice-vi-en.vtts</code></small></td>
+              <td data-en="Exclusive dpReader high-quality bilingual voice (requires lex_en.bin)">Giọng độc quyền dpReader, chất lượng cao (kèm <code>lex_en.bin</code>)</td>
+              <td>2.46 MiB</td>
+              <td><a href="./voices/dpvoice-vi-en.vtts" download data-en="Download">Tải xuống</a></td>
+            </tr>
+            <tr>
+              <td><strong data-en="English Lexicon">Từ điển phát âm Anh</strong><br><small style="color:var(--text-secondary)"><code>lex_en.bin</code></small></td>
+              <td data-en="English pronunciation lexicon (required in /sdcard/voices/ for all bilingual &amp; English voices)">Từ điển phát âm tiếng Anh (cần có trong <code>/sdcard/voices/</code>)</td>
               <td>1.77 MiB</td>
               <td><a href="./voices/lex_en.bin" download data-en="Download">Tải xuống</a></td>
             </tr>
@@ -119,12 +203,157 @@
         <a href="./voices/NOTICE-vtts.txt" target="_blank">NOTICE-vtts.txt</a> ·
         <a href="./voices/cmudict.txt" target="_blank">cmudict.txt (BSD-2)</a>
       </div>
+
+      <h3 id="foreign-voices" style="margin-top:24px;margin-bottom:8px;font-size:17px" data-en="Foreign Language Voices (Apache-2.0 · dpReader 2.3.0+)">Giọng đọc tiếng nước ngoài (Apache-2.0 · Hỗ trợ từ dpReader 2.3.0+)</h3>
+      <div class="note-box" style="margin-top:0;margin-bottom:14px">
+        <strong data-en="In-device download:">Tải trực tiếp trên máy:</strong>
+        <span data-en="On dpReader 2.3.0+, open dpStore → TTS Reader to switch language tabs and download these voices plus required lexicons (lex_en.bin, lex_eu.bin, lex_ja.bin, lex_zh.bin, lex_th.bin) directly to /sdcard/voices/ — missing lexicons are repaired automatically on 2.3.1+ (or download manually below).">Trên dpReader 2.3.0+, mở <strong>dpStore → Đọc Sách TTS</strong> để chọn tab ngôn ngữ và tải trực tiếp cùng các từ điển phát âm cần thiết (<code>lex_en.bin</code>, <code>lex_eu.bin</code>, <code>lex_ja.bin</code>, <code>lex_zh.bin</code>, <code>lex_th.bin</code>) vào <code>/sdcard/voices/</code> — bản 2.3.1+ tự động bù từ điển còn thiếu khi bấm <em>Tải tất cả</em> (hoặc tải thủ công bên dưới).</span>
+      </div>
+
+      <div class="voice-table-wrap">
+        <table class="voice-table">
+          <thead>
+            <tr>
+              <th data-en="Language">Ngôn ngữ</th>
+              <th data-en="Model (Apache-2.0 v0.13.0)">Gói giọng đọc (Apache-2.0 v0.13.0)</th>
+              <th data-en="Quality M (Best)">Bản M (Chất lượng cao)</th>
+              <th data-en="Lite S (Smaller)">Bản S (Nhẹ)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong data-en="Spanish · ES–EN">Tây Ban Nha · ES–EN</strong></td>
+              <td><code>vtts-esen-nues-*.q8.vtts</code> + <a href="./voices/lex_eu.bin" download><code>lex_eu.bin</code></a></td>
+              <td><a href="./voices/vtts-esen-nues-m-v0.11.q8.vtts" download>M · 2.48 MiB</a></td>
+              <td><a href="./voices/vtts-esen-nues-s-v0.11.q8.vtts" download>S · 1.16 MiB</a></td>
+            </tr>
+            <tr>
+              <td><strong data-en="Portuguese · PT–EN">Bồ Đào Nha · PT–EN</strong></td>
+              <td><code>vtts-pten-nupt-*.q8.vtts</code> + <a href="./voices/lex_eu.bin" download><code>lex_eu.bin</code></a></td>
+              <td><a href="./voices/vtts-pten-nupt-m-v0.11.q8.vtts" download>M · 2.49 MiB</a></td>
+              <td><a href="./voices/vtts-pten-nupt-s-v0.11.q8.vtts" download>S · 1.17 MiB</a></td>
+            </tr>
+            <tr>
+              <td><strong data-en="Japanese · JA–EN">Nhật Bản · JA–EN</strong></td>
+              <td><code>vtts-jaen-nuja-*.q8.vtts</code> + <a href="./voices/lex_ja.bin" download><code>lex_ja.bin</code></a></td>
+              <td><a href="./voices/vtts-jaen-nuja-m-v0.11.q8.vtts" download>M · 2.48 MiB</a></td>
+              <td><a href="./voices/vtts-jaen-nuja-s-v0.11.q8.vtts" download>S · 1.16 MiB</a></td>
+            </tr>
+            <tr>
+              <td><strong data-en="Korean · KO–EN">Hàn Quốc · KO–EN</strong></td>
+              <td><code>vtts-koen-nuko-*.q8.vtts</code></td>
+              <td><a href="./voices/vtts-koen-nuko-m-v0.11.q8.vtts" download>M · 2.49 MiB</a></td>
+              <td><a href="./voices/vtts-koen-nuko-s-v0.11.q8.vtts" download>S · 1.17 MiB</a></td>
+            </tr>
+            <tr>
+              <td><strong data-en="Chinese (Mandarin) · ZH–EN">Trung Quốc · ZH–EN</strong></td>
+              <td><code>vtts-zhen-nuzh-*.q8.vtts</code> + <a href="./voices/lex_zh.bin" download><code>lex_zh.bin</code></a></td>
+              <td><a href="./voices/vtts-zhen-nuzh-m-v0.11.q8.vtts" download>M · 2.50 MiB</a></td>
+              <td><a href="./voices/vtts-zhen-nuzh-s-v0.11.q8.vtts" download>S · 1.17 MiB</a></td>
+            </tr>
+            <tr>
+              <td><strong data-en="Thai · TH–EN">Thái Lan · TH–EN</strong></td>
+              <td><code>vtts-then-nuth-*.q8.vtts</code> + <a href="./voices/lex_th.bin" download><code>lex_th.bin</code></a></td>
+              <td><a href="./voices/vtts-then-nuth-m-v0.11.q8.vtts" download>M · 2.49 MiB</a></td>
+              <td><a href="./voices/vtts-then-nuth-s-v0.11.q8.vtts" download>S · 1.17 MiB</a></td>
+            </tr>
+            <tr>
+              <td><strong data-en="Indonesian · ID–EN">Indonesia · ID–EN</strong></td>
+              <td><code>vtts-iden-nuid-*.q8.vtts</code> + <a href="./voices/lex_eu.bin" download><code>lex_eu.bin</code></a></td>
+              <td><a href="./voices/vtts-iden-nuid-m-v0.11.q8.vtts" download>M · 2.48 MiB</a></td>
+              <td><a href="./voices/vtts-iden-nuid-s-v0.11.q8.vtts" download>S · 1.16 MiB</a></td>
+            </tr>
+            <tr>
+              <td><strong data-en="Hindi · HI–EN">Hindi · HI–EN</strong></td>
+              <td><code>vtts-hien-nuhi-*.q8.vtts</code></td>
+              <td><a href="./voices/vtts-hien-nuhi-m-v0.11.q8.vtts" download>M · 2.49 MiB</a></td>
+              <td><a href="./voices/vtts-hien-nuhi-s-v0.11.q8.vtts" download>S · 1.17 MiB</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="note-box">
+        <strong data-en="Upstream Release &amp; License:">Trang phát hành gốc &amp; Giấy phép:</strong>
+        <a href="https://github.com/tuanpmt/vtts/releases/tag/v0.13.0" target="_blank" rel="noopener">tuanpmt/vtts v0.13.0 (Apache-2.0) ↗</a> ·
+        <a href="https://github.com/tuanpmt/vtts/releases/download/v0.13.0/SHA256SUMS" target="_blank" rel="noopener">SHA256SUMS ↗</a> ·
+        <a href="./langs/OFL-1.1.txt" target="_blank">OFL-1.1.txt (UI Fonts)</a>
+      </div>
     </section>
 
-    <!-- 2. CÁCH CÀI VOICES VÀO MÁY -->
+    <!-- 2. GÓI NGÔN NGỮ GIAO DIỆN -->
+    <section id="ui-languages" class="card">
+      <div class="card-title">
+        <div><span class="step">2</span> <span data-en="System UI Language Packs (7 Downloadable + 2 Built-in)">Gói Ngôn Ngữ giao diện hệ thống (2 cài sẵn + 7 tải thêm)</span></div>
+      </div>
+
+      <div class="note-box" style="margin-top:0;margin-bottom:14px">
+        <strong data-en="Direct download on device:">Cài trực tiếp trên máy:</strong>
+        <span data-en="Vietnamese and English are built in. On dpReader 2.3.1+, go to Settings → Language → Download more languages (or open dpStore → Language Packs). Chinese, Japanese, Korean, and Thai automatically download matching fonts before activating.">Tiếng Việt và Tiếng Anh đã cài sẵn. Trên dpReader 2.3.1+, vào <strong>Cài đặt → Ngôn ngữ → Tải thêm ngôn ngữ</strong> (hoặc mở <code>dpStore → Gói Ngôn Ngữ</code>). Tiếng Trung, Nhật, Hàn và Thái sẽ tự động tải kèm phông tương thích trước khi kích hoạt.</span>
+      </div>
+
+      <div class="voice-table-wrap">
+        <table class="voice-table">
+          <thead>
+            <tr>
+              <th data-en="Language">Ngôn ngữ</th>
+              <th data-en="Pack (.dpl)">Gói ngôn ngữ (.dpl)</th>
+              <th data-en="Companion Font">Phông đi kèm</th>
+              <th data-en="Note">Ghi chú</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong data-en="German · Deutsch">Tiếng Đức · Deutsch</strong></td>
+              <td><a href="./langs/de.dpl" download><code>de.dpl</code> · 55 KiB</a></td>
+              <td data-en="Built-in font">Dùng phông sẵn</td>
+              <td data-en="Latin UI pack">Giao diện Latin</td>
+            </tr>
+            <tr>
+              <td><strong data-en="French · Français">Tiếng Pháp · Français</strong></td>
+              <td><a href="./langs/fr.dpl" download><code>fr.dpl</code> · 56 KiB</a></td>
+              <td data-en="Built-in font">Dùng phông sẵn</td>
+              <td data-en="Latin UI pack">Giao diện Latin</td>
+            </tr>
+            <tr>
+              <td><strong data-en="Portuguese · Português">Tiếng Bồ Đào Nha · Português</strong></td>
+              <td><a href="./langs/pt.dpl" download><code>pt.dpl</code> · 56 KiB</a></td>
+              <td data-en="Built-in font">Dùng phông sẵn</td>
+              <td data-en="Latin UI pack">Giao diện Latin</td>
+            </tr>
+            <tr>
+              <td><strong data-en="Chinese (Simplified) · 简体中文">Tiếng Trung (Giản thể) · 简体中文</strong></td>
+              <td><a href="./langs/zh.dpl" download><code>zh.dpl</code> · 56 KiB</a></td>
+              <td><a href="./langs/ui-hanzi.bin" download><code>ui-hanzi.bin</code> · 219 KiB</a></td>
+              <td data-en="Shows Chinese titles/authors immediately">Hiển thị ngay chữ Trung cho tên sách/tác giả</td>
+            </tr>
+            <tr>
+              <td><strong data-en="Japanese · 日本語">Tiếng Nhật · 日本語</strong></td>
+              <td><a href="./langs/ja.dpl" download><code>ja.dpl</code> · 58 KiB</a></td>
+              <td><a href="./langs/ja.ttf" download><code>ja.ttf</code> · 459 KiB</a></td>
+              <td data-en="OFL-1.1 matching UI font">Tự cài phông OFL-1.1</td>
+            </tr>
+            <tr>
+              <td><strong data-en="Korean · 한국어">Tiếng Hàn · 한국어</strong></td>
+              <td><a href="./langs/ko.dpl" download><code>ko.dpl</code> · 57 KiB</a></td>
+              <td><a href="./langs/ko.ttf" download><code>ko.ttf</code> · 196 KiB</a></td>
+              <td data-en="OFL-1.1 matching UI font">Tự cài phông OFL-1.1</td>
+            </tr>
+            <tr>
+              <td><strong data-en="Thai · ภาษาไทย">Tiếng Thái · ภาษาไทย</strong></td>
+              <td><a href="./langs/th.dpl" download><code>th.dpl</code> · 63 KiB</a></td>
+              <td><a href="./langs/th.ttf" download><code>th.ttf</code> · 35 KiB</a></td>
+              <td data-en="OFL-1.1 matching UI font">Tự cài phông OFL-1.1</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 3. CÁCH CÀI VOICES VÀO MÁY -->
     <section id="install-voices" class="card">
       <div class="card-title">
-        <div><span class="step">2</span> <span data-en="How to Install Voices onto Your dpReader">Cách cài đặt bộ Voices vào máy đọc sách</span></div>
+        <div><span class="step">3</span> <span data-en="How to Install Voices onto Your dpReader">Cách cài đặt bộ Voices vào máy đọc sách</span></div>
       </div>
 
       <div class="guide-toc-grid">
@@ -158,7 +387,7 @@
     <!-- 3. CÁCH TỰ LÀM VOICES (.VTTS) -->
     <section id="make-voices" class="card">
       <div class="card-title">
-        <div><span class="step">3</span> <span data-en="How to Create Your Own Custom .vtts Voice Model">Hướng dẫn cụ thể cách tự làm / đóng gói Voices (.vtts)</span></div>
+        <div><span class="step">4</span> <span data-en="How to Create Your Own Custom .vtts Voice Model">Hướng dẫn cụ thể cách tự làm / đóng gói Voices (.vtts)</span></div>
       </div>
 
       <p style="color:var(--text-secondary);font-size:13.5px;margin-bottom:12px" data-en="dpReader's offline TTS engine is powered by the open-source tuanpmt/vtts runtime (VITS distilled + Vocos 22.05 kHz decoder, int8 per-channel quantized). Anyone can train or export a custom voice and drop the .vtts file into /sdcard/voices/.">Bộ đọc offline <strong>dpVTTS</strong> trên dpReader sử dụng nhân mã nguồn mở <a href="https://github.com/tuanpmt/vtts" target="_blank" rel="noopener">tuanpmt/vtts</a> (kiến trúc VITS chưng cất + bộ giải mã Vocos <strong>22,050 Hz</strong>, trọng số lượng tử hóa <code>int8</code>). Bạn hoàn toàn có thể tự huấn luyện giọng đọc cá nhân hóa hoặc chuyển đổi mô hình và chép vào <code>/sdcard/voices/</code>.</p>
@@ -202,7 +431,7 @@ pip install -e ".[train]"</div>
     <!-- 4. HƯỚNG DẪN LẤY & CÀI API CHO AI -->
     <section id="setup-ai" class="card">
       <div class="card-title">
-        <div><span class="step">4</span> <span data-en="How to Get an AI API Key &amp; Configure dpReader AI">Hướng dẫn lấy API Key &amp; Cài đặt Trợ lý AI</span></div>
+        <div><span class="step">5</span> <span data-en="How to Get an AI API Key &amp; Configure dpReader AI">Hướng dẫn lấy API Key &amp; Cài đặt Trợ lý AI</span></div>
       </div>
 
       <p style="color:var(--text-secondary);font-size:13.5px" data-en="dpReader AI lets you look up words/passages while reading, chat freely on any topic, and talk hands-free with Push-to-Talk voice (Plus). Choose one of the 4 supported providers below (Google Gemini or Groq offer generous free tiers):">Trợ lý AI trên dpReader hỗ trợ tra cứu từ/đoạn văn ngay trong sách, chat tự do mọi chủ đề, và đàm thoại bằng giọng nói <strong>Push-to-Talk</strong> (trên bản Plus). Chọn 1 trong 4 nhà cung cấp dưới đây để lấy API Key (<strong>Gemini</strong> và <strong>Groq</strong> đều có gói miễn phí rất hào phóng):</p>
@@ -269,14 +498,14 @@ pip install -e ".[train]"</div>
           <ol class="step-list">
             <li data-en="Go to Settings → AI Assistant → enable AI Assistant → tap a Preset button (Gemini / Groq / OpenRouter / OpenAI) → tap API Key to type it in → tap Test AI Connection.">Vào <strong>Cài đặt → Trợ lý AI</strong> → bật <strong>Bật Trợ lý AI</strong> → chạm nút Preset (<code>Gemini</code> / <code>Groq</code> / <code>OpenRouter</code> / <code>OpenAI</code>) → chạm dòng <strong>API Key</strong> để nhập → bấm <strong>Kiểm tra kết nối AI</strong>.</li>
             <li data-en="While reading: highlight any word/paragraph and tap Ask AI, or open the Reader menu → AI icon to ask anything freely."><strong>Khi đọc sách:</strong> bôi đen từ/đoạn văn bấm <strong>Hỏi AI</strong>, hoặc bấm biểu tượng <strong>AI</strong> trong menu đọc sách để hỏi đáp tự do.</li>
-            <li data-en="Voice Push-to-Talk (Plus): open AI Assistant and tap Speak (or hold the side AI button) to ask by voice, and enable the Speaker icon for offline dpVTTS read-aloud replies."><strong>Đàm thoại giọng nói (Plus):</strong> bấm nút <strong>Nói</strong> (hoặc nhấn giữ phím cứng <strong>AI</strong> bên hông) để hỏi bằng giọng nói, và bật biểu tượng <strong>Loa</strong> để AI tự đọc câu trả lời bằng giọng <code>dpVTTS</code>.</li>
+            <li data-en="Voice Push-to-Talk: open AI Assistant and tap Speak (or hold the side AI button) to ask by voice, and enable the Speaker icon for offline dpVTTS read-aloud replies."><strong>Đàm thoại giọng nói:</strong> bấm nút <strong>Nói</strong> (hoặc nhấn giữ phím cứng <strong>AI</strong> bên hông) để hỏi bằng giọng nói, và bật biểu tượng <strong>Loa</strong> để AI tự đọc câu trả lời bằng giọng <code>dpVTTS</code>.</li>
           </ol>
         </div>
       </div>
     </section>
 
     <footer>
-      <span data-en="Project">Dự án</span> <a href="https://github.com/dephia31/dpReader31" target="_blank">dpReader31</a> · Firmware Metalio 4.7 Plus (ESP32-S31) · <span data-en="Open Source Apache-2.0">Mã nguồn mở Apache-2.0</span>
+      <span data-en="Project">Dự án</span> <a href="https://github.com/dephia31/dpReader31" target="_blank" rel="noopener">dpReader31</a> · Firmware Metalio Plus (ESP32-S31) · <span data-en="Open Source Apache-2.0">Mã nguồn mở Apache-2.0</span>
     </footer>
   </div>
 
@@ -294,14 +523,36 @@ pip install -e ".[train]"</div>
     }
     if (!english) return;
     document.documentElement.lang = "en";
-    document.title = "dpReader Voices Pack & AI API Setup Guide";
-    const back = document.getElementById("back-to-flasher");
-    if (back) back.href = "./index.html?lang=en";
+    const enTitle = "Multilingual Offline TTS (dpVTTS), UI Language Packs & AI Setup | dpReader Metalio Plus";
+    const enDesc = "Download offline dpVTTS voices across 10 languages, 7 UI language packs for dpReader on Metalio Plus, learn how to create custom .vtts voices, and configure AI API keys.";
+    const enUrl = "https://dpreader.pages.dev/voices?lang=en";
+    document.title = enTitle;
+    const setMeta = (selector, attr, val) => {
+      const el = document.querySelector(selector);
+      if (el) el.setAttribute(attr, val);
+    };
+    setMeta('link[rel="canonical"]', "href", enUrl);
+    setMeta('meta[name="description"]', "content", enDesc);
+    setMeta('meta[property="og:url"]', "content", enUrl);
+    setMeta('meta[property="og:locale"]', "content", "en_US");
+    setMeta('meta[property="og:title"]', "content", enTitle);
+    setMeta('meta[property="og:description"]', "content", enDesc);
+    setMeta('meta[name="twitter:title"]', "content", enTitle);
+    setMeta('meta[name="twitter:description"]', "content", enDesc);
+    for (const id of ["nav-brand", "nav-home", "nav-epub-link", "nav-lockscreen-link", "nav-font-mixer", "nav-voices-self", "nav-cta"]) {
+      const el = document.getElementById(id);
+      if (el) {
+        const dest = new URL(el.getAttribute("href"), window.location.href);
+        dest.searchParams.set("lang", "en");
+        el.href = dest.pathname + dest.search + dest.hash;
+      }
+    }
     document.querySelectorAll("[data-en]").forEach((el) => {
       el.textContent = el.getAttribute("data-en");
     });
     document.getElementById("language-switch").setAttribute("aria-label", "Page language");
   })();
   </script>
+  <script defer src="assets/dp-analytics.js?v=1"></script>
 </body>
 </html>

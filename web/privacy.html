@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>dpReader · Privacy Policy</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <style>
+    body {
+      margin: 0;
+      padding: 28px 16px 48px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #f5f5f7;
+      color: #111;
+      line-height: 1.6;
+    }
+    .wrap {
+      max-width: 740px;
+      margin: 0 auto;
+      background: #fff;
+      border: 1px solid #e2e4e8;
+      border-radius: 18px;
+      padding: 28px 24px;
+    }
+    h1 { margin: 0 0 6px; font-size: 24px; }
+    h2 { margin: 24px 0 8px; font-size: 18px; }
+    p, li { font-size: 14px; color: #333; }
+    .muted { color: #666; font-size: 13px; }
+    hr { border: 0; border-top: 1px solid #e5e7eb; margin: 28px 0; }
+    a { color: #111; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Chính sách bảo mật · dpReader</h1>
+    <p class="muted">Cập nhật lần cuối: 22/12/2026 · Liên hệ: <a href="mailto:dephia3188@gmail.com">dephia3188@gmail.com</a></p>
+
+    <h2>1. Dữ liệu chúng tôi truy cập (Google Drive)</h2>
+    <p>Khi bạn sử dụng tính năng <strong>Google Drive Picker</strong> trên trang <code>flash.vreader.cloud/gdrive.html</code> để gửi sách sang máy đọc sách dpReader, ứng dụng chỉ yêu cầu quyền không nhạy cảm <code>https://www.googleapis.com/auth/drive.file</code>.</p>
+    <ul>
+      <li>Chúng tôi <strong>chỉ truy cập đúng các tệp sách bạn chủ động chọn</strong> trong Google Picker.</li>
+      <li>Chúng tôi không xem, không liệt kê và không quét các tệp khác trong Google Drive của bạn.</li>
+    </ul>
+
+    <h2>2. Cách sử dụng và lưu trữ tạm thời</h2>
+    <ul>
+      <li>Danh sách tệp bạn chọn và mã truy cập tạm thời (<code>access_token</code>) được chuyển qua dịch vụ ghép đôi Cloudflare Worker/KV với mã 6 ký tự.</li>
+      <li>Dữ liệu ghép đôi tự động <strong>xóa ngay lập tức</strong> ngay khi máy đọc sách dpReader nhận được, hoặc tự hết hạn sau tối đa <strong>10 phút</strong>.</li>
+      <li>Trên máy đọc sách dpReader, mã truy cập chỉ nằm trong bộ nhớ RAM và không được lưu lâu dài hay chia sẻ cho bên thứ ba.</li>
+      <li>Các tệp sách được tải trực tiếp từ Google Drive về thẻ nhớ của thiết bị của bạn.</li>
+    </ul>
+
+    <h2>3. Quyền kiểm soát của bạn</h2>
+    <p>Bạn có thể thu hồi quyền truy cập của dpReader bất kỳ lúc nào tại trang <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">Quyền tài khoản Google</a>.</p>
+
+    <hr>
+
+    <h1>Privacy Policy · dpReader</h1>
+    <p class="muted">Last updated: 2026-12-22 · Contact: <a href="mailto:dephia3188@gmail.com">dephia3188@gmail.com</a></p>
+
+    <h2>1. Google Drive Data Access</h2>
+    <p>When you use the <strong>Google Drive Picker</strong> page at <code>flash.vreader.cloud/gdrive.html</code> to send ebooks to your dpReader device, the app requests only the non-sensitive scope <code>https://www.googleapis.com/auth/drive.file</code>.</p>
+    <ul>
+      <li>We only access the specific ebook files you explicitly choose in Google Picker.</li>
+      <li>We do not browse, list, or store any other files from your Google Drive.</li>
+    </ul>
+
+    <h2>2. Temporary Transfer &amp; Storage</h2>
+    <ul>
+      <li>Selected file metadata and the short-lived Google <code>access_token</code> are passed through a Cloudflare Worker/KV pairing relay using a 6-character code.</li>
+      <li>The pairing record is <strong>immediately deleted</strong> once your dpReader device retrieves it, or automatically expires after at most <strong>10 minutes</strong>.</li>
+      <li>On dpReader, the access token is kept in RAM only and is never persisted to disk or shared with third parties.</li>
+      <li>Selected ebooks are downloaded directly from Google Drive to your device's SD card.</li>
+    </ul>
+
+    <h2>3. Revoking Access</h2>
+    <p>You can revoke dpReader's access at any time from your <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">Google Account Permissions</a> page.</p>
+  </div>
+</body>
+</html>

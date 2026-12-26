@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "edition": "plus",
+  "version": "2.2.0-plus-vn",
+  "project": "Kiikoread_Metalio_S31",
+  "board": "Metalio-EINK4-Plus-S31",
+  "layout": "metalio-s31-dual-5m-v1",
+  "minimum_base_version": "1.4.2",
+  "usb_only": false,
+  "url": "https://dephia31.github.io/dpReader31/releases/plus/dpReader_metalio47_firmware.bin",
+  "notes": "Chữ đen nét đều khắp giao diện và trình đọc, hết bạc màu và đèn nền trong hơn.\nThiết kế lại Thẻ Sách kèm thống kê 5 ngày, trang Thống kê sách và lọc Yêu thích.\nThêm 8 khung trang bo góc, hoàn thiện tiếng Anh, xem ảnh trong Tập tin và vuốt chỉnh đèn nhạy hơn.",
+  "usb_parts": {
+    "bootloader.bin": {
+      "size": 18176,
+      "sha256": "2940acab9c13517724d328c3c291b679261fb35d4d47e45237f4906bfdfbac29",
+      "md5": "5ed223037167c5c758cbee5b9818ceaf"
+    },
+    "partitions.bin": {
+      "size": 3072,
+      "sha256": "5fb13c31d7bb5501fe7fbe00b34b12adfe1b304be8b3ce87f277efb613281ade",
+      "md5": "94ea2f661d23db44c71445b089ce5279"
+    },
+    "storage-empty.bin": {
+      "size": 5898240,
+      "sha256": "126d890355096f20b1fc718237f450ce272046751959c8e52451657cc4463401",
+      "md5": "182da7a810be9f883bfe8019a5010725"
+    }
+  },
+  "size": 4685440,
+  "sha256": "602bb7929b1cda2f20ad5d5b12ae04e1ab4c8e66db4cfb9713a0788f2128913d",
+  "md5": "0a8bf6d884c5843e260c9dbbf1f15b68",
+  "notes_en": "Keeps text uniformly dark across menus and books without fading, with cleaner frontlight tone.\nRedesigned Book Ticket with 5-day stats, Books Stats view, and a Favorites tab in Bookshelf.\nAdds 8 rounded page borders, complete English UI, quick image viewing in Files, and smoother frontlight sliders.",
+  "previous_version": "2.1.9-plus-vn",
+  "clean_image": {
+    "sha256": "921d6a61e745c5f5f75496c3a464c2798d8553bceb24d737dcc4db3e4a5be0ea",
+    "md5": "c7b2229f936fa5b33e625c0fc643c304"
+  }
+}

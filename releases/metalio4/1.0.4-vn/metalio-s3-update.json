@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "edition": "standard",
+  "version": "1.0.4-vn",
+  "project": "dpReaderS3",
+  "board": "Metalio-EINK4-S3",
+  "layout": "metalio-s3-dual-5m-v1",
+  "chip_id": 9,
+  "bootloader_offset": 0,
+  "firmware_bin": "dpReader_metalio4_firmware.bin",
+  "minimum_base_version": "1.0.0",
+  "usb_only": false,
+  "url": "https://dpreader.pages.dev/releases/metalio4/dpReader_metalio4_firmware.bin",
+  "notes": "Sửa lỗi báo thiếu bộ nhớ khi kiểm tra và tải cập nhật qua Wi-Fi.\nGiải phóng thêm nhiều bộ nhớ giúp Kho tiện ích, tải font, ngôn ngữ và truyền Wi-Fi ổn định hơn.\nCân chỉnh lại khoảng cách hiển thị trên màn hình Cập nhật hệ thống.",
+  "notes_en": "Fixed out-of-memory errors when checking and downloading Wi-Fi updates.\nFreed extra memory so dpStore, fonts, languages, and Wi-Fi transfers run more reliably.\nImproved label spacing on the System Update screen.",
+  "usb_parts": {
+    "bootloader.bin": {
+      "size": 21568,
+      "sha256": "0358f0378b73e8528f45973aabfdbdfda76a508b9ed298c6c0a8f61d77ffbbce",
+      "md5": "bcd4adac95bec547eac00404d56cb785"
+    },
+    "partitions.bin": {
+      "size": 3072,
+      "sha256": "5fb13c31d7bb5501fe7fbe00b34b12adfe1b304be8b3ce87f277efb613281ade",
+      "md5": "94ea2f661d23db44c71445b089ce5279"
+    },
+    "storage-empty.bin": {
+      "size": 5898240,
+      "sha256": "38bfe0ee8c318cc6aa4bb11f076fe6e0492c2fdf4ba3003e2dbc235c5f6c1c51",
+      "md5": "912bb731ddca329dfeb81e3b58eced0a"
+    }
+  },
+  "size": 4420752,
+  "sha256": "6cd1390a4045f3fcf48d541fa076a9dd1d5f3b216e1163c718a13f407e5a15ea",
+  "md5": "f8542748689845fb24c467dae96626e8",
+  "clean_image": {
+    "sha256": "b5bbcea25098ff6fe46b57d8ae7c81a28973b7fc8c79167220cdf762119157dc",
+    "md5": "99cf31cc9c65e4df21a14fa3fc65bf67"
+  },
+  "previous_version": "1.0.3-vn"
+}

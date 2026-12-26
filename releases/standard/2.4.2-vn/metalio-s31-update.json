@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "edition": "standard",
+  "version": "2.4.2-vn",
+  "project": "Kiikoread_Metalio_S31",
+  "board": "Metalio-EINK4-Plus-S31",
+  "layout": "metalio-s31-dual-5m-v1",
+  "minimum_base_version": "1.4.2",
+  "usb_only": false,
+  "url": "https://dephia31.github.io/dpReader31/releases/standard/dpReader_metalio47_firmware.bin",
+  "notes": "Thêm kiểu chữ dpMetal Core Fast (mặc định cài mới), lật êm và rõ nét.\nGọn menu còn 4 kiểu chữ, giúp dpMetal Core ít bóng mờ hơn.\nThanh đọc nhỏ gọn, hết nháy khi lật trang, về Trang chủ dịu mắt hơn.\nTự nhận gợi ý căn màn hình và đo ổn định hơn.",
+  "notes_en": "Added dpMetal Core Fast (default for new installs) for gentler, crisp turns.\nSimplified Text Style to 4 choices and improved dpMetal Core ghosting cleanup.\nCompact, flicker-free reader bars with a Bar size toggle and calmer Home return.\nSmarter screen calibration with automatic reference check and steadier readings.",
+  "usb_parts": {
+    "bootloader.bin": {
+      "size": 18176,
+      "sha256": "06400ca4d4786b0562c975bc9c9f423e09978e06dbac7d9fad32addc9fd5d1b5",
+      "md5": "40680222c242b1c0bb1bfc177004bc66"
+    },
+    "partitions.bin": {
+      "size": 3072,
+      "sha256": "5fb13c31d7bb5501fe7fbe00b34b12adfe1b304be8b3ce87f277efb613281ade",
+      "md5": "94ea2f661d23db44c71445b089ce5279"
+    },
+    "storage-empty.bin": {
+      "size": 5898240,
+      "sha256": "ff670edba75d70613eed41717e00d3d9137ab5fe6bfe8beffe7896b3a8acdf99",
+      "md5": "df916b002c1b07014ea434757e3438fd"
+    }
+  },
+  "size": 4936224,
+  "sha256": "b7bfc9a491103e44c427e83d59ab789c03bebfd2911782058872aa11a3cff9dc",
+  "md5": "45dbf06dfe379b629dfcfd2ff04104d5",
+  "previous_version": "2.4.1-vn",
+  "clean_image": {
+    "sha256": "c1cab5f7d54a0ee8de4b73cb0d7f02e5ddb93b94648598147a99ac14d04a27d5",
+    "md5": "0630837aa24cb335e43cf30cc72f3fa1"
+  }
+}

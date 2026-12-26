@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-13",
+  "updated_at": "2026-12-24",
   "apps": [
     {
       "id": "com.dpreader.lunar",
       "name": "Lịch Âm Việt Nam",
       "name_en": "Vietnamese Lunar Calendar",
-      "version": "1.0.6",
+      "version": "1.0.9",
       "summary": "Âm lịch, Can Chi, Tiết khí & Giờ Hoàng Đạo offline",
       "summary_en": "Offline Vietnamese Lunar Calendar, Can Chi & Auspicious Hours",
       "category": "Tiện ích",
@@ -14,26 +14,144 @@
       "permissions": [
         "time"
       ],
-      "size": 26824,
-      "sha256": "6d559973485b5e5a7668ab06aab935bce7851c503d567215319555baa23d9b45",
+      "size": 40057,
+      "sha256": "4f84d8eb24b7d704605d5eee6b84d5d202fbde73fb6e15894af3169080075646",
       "url": "https://dpreader.pages.dev/store/packages/com.dpreader.lunar.dpa"
     },
     {
       "id": "com.dpreader.readest",
       "name": "Readest Sync",
       "name_en": "Readest Sync",
-      "version": "1.0.10",
-      "summary": "Đăng nhập QR Readest, lọc & sắp xếp tủ sách, xem tiến độ & đồng bộ",
-      "summary_en": "QR sign-in to Readest Cloud, filter/sort books, progress & sync",
+      "version": "1.0.11",
+      "summary": "Đăng nhập QR Readest, tải sách EPUB & tùy chọn bật/tắt đồng bộ KOSync",
+      "summary_en": "QR sign-in to Readest Cloud, download EPUBs & optional KOSync progress sync",
       "category": "Đồng bộ",
       "icon": "readest",
       "permissions": [
         "network",
         "books"
       ],
-      "size": 57974,
-      "sha256": "1e4194bb9d28a6aa2fc5b13c0a41e510f4f9e048fd5d74ca0b5d314beddd33aa",
+      "size": 66976,
+      "sha256": "998004823df54563ce326e5ed804648a427f7db38a9f351a64c8235f6aefc703",
       "url": "https://dpreader.pages.dev/store/packages/com.dpreader.readest.dpa"
+    },
+    {
+      "id": "com.dpreader.voices",
+      "name": "Đọc Sách TTS",
+      "name_en": "TTS Reader",
+      "version": "2.0.1",
+      "summary": "Nghe sách offline & tải giọng đọc đa ngôn ngữ dpVTTS",
+      "summary_en": "Offline audiobook player & multilingual dpVTTS voice store",
+      "category": "Âm thanh",
+      "icon": "voices",
+      "permissions": [
+        "voices",
+        "tts",
+        "books"
+      ],
+      "size": 23805,
+      "sha256": "2b9d83c4e703899b219f271bcc346656aaa57e0cce2f3014d41c75db145e9c78",
+      "url": "https://dpreader.pages.dev/store/packages/com.dpreader.voices.dpa"
+    },
+    {
+      "id": "com.dpreader.langs",
+      "name": "Font Ngôn Ngữ",
+      "name_en": "Language Fonts",
+      "version": "1.1.0",
+      "summary": "Đổi nhanh 5 ngôn ngữ sẵn có & tải font phụ (Trung, Nhật, Hàn, Thái) lưu vào Flash",
+      "summary_en": "Switch 5 built-in languages & download CJK/Thai UI fonts to internal Flash",
+      "category": "Cá nhân hóa",
+      "icon": "langs",
+      "permissions": [
+        "langs"
+      ],
+      "size": 11588,
+      "sha256": "5ce84c2df599bfe12dc31b7fbd6c7777bccb7f2299e3dbfa749369af953b88d8",
+      "url": "https://dpreader.pages.dev/store/packages/com.dpreader.langs.dpa"
+    },
+    {
+      "id": "com.dpreader.companions",
+      "name": "Kho Thú Cưng",
+      "name_en": "Pet Store",
+      "version": "1.0.1",
+      "summary": "Tải, chọn & xóa nhân vật đồng hành Kawaii trên thẻ nhớ",
+      "summary_en": "Download, apply & manage Kawaii companion pets on SD card",
+      "category": "Cá nhân hóa",
+      "icon": "companions",
+      "permissions": [
+        "companions"
+      ],
+      "size": 10293,
+      "sha256": "67c1a25b6e8e55f82c9bd319fa67745dd537319228b1ba772cb7f80cb604dcbb",
+      "url": "https://dpreader.pages.dev/store/packages/com.dpreader.companions.dpa"
+    },
+    {
+      "id": "com.dpreader.gdrive",
+      "name": "Google Drive",
+      "name_en": "Google Drive",
+      "version": "1.0.3",
+      "summary": "Quét QR chọn & tải sách Google Drive về thẻ nhớ (Cần FW ≥ 2.3.9)",
+      "summary_en": "Scan QR to pick & download Google Drive books to SD (Requires FW ≥ 2.3.9)",
+      "category": "Đồng bộ",
+      "icon": "gdrive",
+      "permissions": [
+        "network",
+        "books"
+      ],
+      "size": 34470,
+      "sha256": "12dd4271e682ab77b6f1d93a81d5c5164aae6f8ea5ecf5df43b6d651e18b02f5",
+      "url": "https://dpreader.pages.dev/store/packages/com.dpreader.gdrive.dpa"
+    },
+    {
+      "id": "com.dpreader.games",
+      "name": "Kho Game",
+      "name_en": "Mini Games",
+      "version": "1.0.1",
+      "summary": "5 game offline cho E-ink: 2048, Sudoku, Cờ Caro, Dò Mìn & Xếp Số 15",
+      "summary_en": "5 offline E-ink games: 2048, Sudoku, Gomoku AI, Minesweeper & 15-Puzzle",
+      "category": "Trò chơi",
+      "icon": "store",
+      "permissions": [
+        "time"
+      ],
+      "size": 42944,
+      "sha256": "313843fd53bf14904e762326f5ba9108a0fd2fd26743c0a66b1842596722b91f",
+      "url": "https://dpreader.pages.dev/store/packages/com.dpreader.games.dpa"
+    },
+    {
+      "id": "com.dpreader.pet",
+      "name": "Nuôi Thú cưng",
+      "name_en": "dpPet Companion",
+      "version": "2.0.2",
+      "summary": "Thú cưng 3-trong-1: 5 hoạt ảnh, 6 phụ kiện, nhiệm vụ, 8 bưu thiếp & 3 game (FW ≥ 2.3.9)",
+      "summary_en": "Virtual pet: 5 animations, 6 hats, quests, 8 postcards & 3 mini-games (FW ≥ 2.3.9)",
+      "category": "Trò chơi",
+      "icon": "companions",
+      "permissions": [
+        "time",
+        "books",
+        "companions"
+      ],
+      "size": 91838,
+      "sha256": "965ebb5897566d4e3cbc62b54b5fae0beee7273b9a03f30ed93a0ecd77d55b2c",
+      "url": "https://dpreader.pages.dev/store/packages/com.dpreader.pet.dpa"
+    },
+    {
+      "id": "com.dpreader.webdav",
+      "name": "WebDAV Library",
+      "name_en": "WebDAV Library",
+      "version": "1.0.0",
+      "summary": "Duyệt thư mục & tải sách từ nhiều máy chủ WebDAV HTTP/HTTPS (Cần FW ≥ 2.4.1)",
+      "summary_en": "Browse folders & download books from multiple HTTP/HTTPS WebDAV servers (FW ≥ 2.4.1)",
+      "category": "Đồng bộ",
+      "icon": "webdav",
+      "permissions": [
+        "network",
+        "books"
+      ],
+      "size": 41943,
+      "sha256": "4e8017a3a370c980afb8631e5315613cce8fddcec91ea19f8060722de94cc4e2",
+      "url": "https://dpreader.pages.dev/store/packages/com.dpreader.webdav.dpa"
     }
   ]
 }

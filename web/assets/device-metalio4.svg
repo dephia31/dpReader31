@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 220" role="img" aria-label="Metalio 4">
+  <!-- Side orange buttons -->
+  <rect x="132" y="48" width="5" height="22" rx="2" fill="#f97316"/>
+  <rect x="132" y="79" width="5" height="22" rx="2" fill="#f97316"/>
+  <!-- Compact 3.97" body -->
+  <rect x="14" y="14" width="119" height="196" rx="16" fill="#d4d4d8" stroke="#9ca3af" stroke-width="2"/>
+  <rect x="19" y="19" width="109" height="186" rx="13" fill="#e5e7eb"/>
+  <!-- Screen bezel -->
+  <rect x="26" y="26" width="95" height="146" rx="5" fill="#18181b"/>
+  <rect x="28" y="28" width="91" height="142" rx="4" fill="#efede7"/>
+  <!-- Minimalist E-Ink screen -->
+  <text x="73.5" y="68" text-anchor="middle" font-size="13" font-weight="700" fill="#18181b" font-family="ui-sans-serif, -apple-system, system-ui, sans-serif">dpReader</text>
+  <rect x="42" y="80" width="63" height="2" rx="1" fill="#71717a"/>
+  <text x="73.5" y="102" text-anchor="middle" font-size="12" font-weight="600" fill="#3f3f46" font-family="ui-sans-serif, -apple-system, system-ui, sans-serif">Metalio 4</text>
+  <rect x="38" y="114" width="71" height="22" rx="11" fill="#27272a"/>
+  <text x="73.5" y="129" text-anchor="middle" font-size="11.5" font-weight="600" fill="#f4f4f5" font-family="ui-sans-serif, -apple-system, system-ui, sans-serif">v1.0.2</text>
+  <!-- Physical buttons -->
+  <circle cx="36" cy="189" r="8" fill="#f97316"/>
+  <rect x="66" y="184" width="24" height="10" rx="5" fill="#52525b"/>
+  <rect x="95" y="184" width="24" height="10" rx="5" fill="#52525b"/>
+</svg>

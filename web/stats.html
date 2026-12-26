@@ -1,0 +1,460 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>dpReader Admin · Thống kê &amp; Hộp thư</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <style>
+    :root{
+      --bg:#f4f5f7;--card:#ffffff;--line:#e2e5eb;--text:#14131c;--muted:#646874;
+      --accent:#d52843;--accent-soft:#fdecef;--dark:#16151f;--ok:#15803d;--ok-bg:#e8f7ee;
+    }
+    *{box-sizing:border-box}
+    body{font-family:system-ui,-apple-system,"SF Pro Text",sans-serif;background:var(--bg);color:var(--text);margin:0;padding:24px 16px 48px}
+    .wrap{max-width:1060px;margin:0 auto}
+    .hidden{display:none!important}
+    /* Login */
+    .login-wrap{min-height:80vh;display:flex;align-items:center;justify-content:center}
+    .login-card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:32px 28px;width:100%;max-width:400px;box-shadow:0 8px 30px rgba(0,0,0,.05)}
+    .brand{display:flex;align-items:center;gap:10px;margin-bottom:14px}
+    .brand-dot{width:12px;height:12px;border-radius:99px;background:var(--accent)}
+    .brand strong{font-size:18px;letter-spacing:-.2px}
+    .login-card p{font-size:13.5px;color:var(--muted);margin:0 0 18px;line-height:1.5}
+    .field{width:100%;padding:11px 13px;border:1px solid #cfd4de;border-radius:10px;font-size:14px;outline:none}
+    .field:focus{border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+    .remember{display:flex;align-items:center;gap:8px;font-size:13px;color:#444;margin:12px 0 18px;cursor:pointer}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:10px 16px;border-radius:10px;border:1px solid transparent;font-size:13.5px;font-weight:600;cursor:pointer;text-decoration:none;transition:opacity .15s}
+    .btn:hover{opacity:.9}
+    .btn-primary{background:var(--accent);color:#fff;width:100%}
+    .btn-ghost{background:#fff;border-color:var(--line);color:#333;padding:7px 12px;font-size:13px}
+    .btn-dark{background:var(--dark);color:#fff;padding:7px 13px;font-size:12.5px}
+    .err{color:#b91c1c;background:#fef2f2;border:1px solid #fecaca;border-radius:9px;padding:9px 12px;font-size:13px;margin-bottom:14px}
+    /* Header / nav */
+    .topbar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:18px}
+    .tabs{display:flex;gap:8px;flex-wrap:wrap}
+    .tab{padding:8px 15px;border-radius:10px;background:#e8ebf0;color:#333;font-size:13.5px;font-weight:650;border:0;cursor:pointer}
+    .tab.active{background:var(--dark);color:#fff}
+    .topbar-right{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+    .hdr{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap;margin-bottom:16px}
+    h1{font-size:23px;margin:0 0 4px;letter-spacing:-.3px}
+    .muted{color:var(--muted);font-size:13px;margin:0}
+    .ranges{display:flex;gap:6px;flex-wrap:wrap}
+    .ranges button{padding:6px 13px;border-radius:999px;border:1px solid var(--line);background:#fff;color:#333;font-size:12.5px;font-weight:600;cursor:pointer}
+    .ranges button.active{background:var(--accent);border-color:var(--accent);color:#fff}
+    /* KPIs & cards */
+    .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:12px;margin-bottom:16px}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;box-shadow:0 1px 2px rgba(0,0,0,.02)}
+    .kpi-lbl{font-size:12.5px;color:#555;font-weight:600}
+    .kpi-val{font-size:31px;font-weight:800;margin:6px 0 4px;letter-spacing:-.6px}
+    .kpi-sub{font-size:12px;color:var(--muted)}
+    .chart-wrap{margin-bottom:16px}
+    .chart-hdr{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;flex-wrap:wrap;gap:8px}
+    h2{font-size:15px;margin:0 0 12px}
+    .chart-hdr h2{margin:0}
+    .legend{display:flex;gap:14px;font-size:12px;color:#555}
+    .legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+    .chart{display:flex;align-items:flex-end;gap:6px;height:185px;padding-top:18px;overflow-x:auto}
+    .col{flex:1;min-width:14px;display:flex;flex-direction:column;align-items:center;height:100%;justify-content:flex-end}
+    .col-num{font-size:10px;color:#555;margin-bottom:3px;min-height:13px}
+    .col-bars{display:flex;align-items:flex-end;gap:2px}
+    .b-pv{display:block;width:10px;background:var(--accent);border-radius:3px 3px 0 0}
+    .b-uv{display:block;width:8px;background:var(--dark);border-radius:3px 3px 0 0;opacity:.85}
+    .col-lbl{font-size:10px;color:var(--muted);margin-top:5px;white-space:nowrap}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:14px}
+    .row{margin:9px 0}
+    .row-top{display:flex;justify-content:space-between;font-size:13px;margin-bottom:4px;gap:8px}
+    .row-name{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+    .row-val{font-weight:700;flex-shrink:0}
+    .bar{height:7px;background:#eef0f4;border-radius:99px;overflow:hidden}
+    .bar span{display:block;height:100%;background:var(--accent);border-radius:99px}
+    .split{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+    /* Inbox */
+    .report{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:12px 0}
+    .report-top{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+    .badge{background:var(--ok-bg);color:var(--ok);border-radius:999px;padding:3px 10px;font-size:12px;font-weight:600}
+    .report-meta{display:flex;gap:14px;flex-wrap:wrap;font-size:12.5px;color:#555;margin:8px 0}
+    .msg{background:#f9fafb;border:1px solid #eceef2;border-radius:8px;padding:10px 12px;white-space:pre-wrap;word-break:break-word;font-family:inherit;font-size:13.5px;margin:8px 0}
+    .log-box{background:#121318;color:#e5e7eb;border-radius:8px;padding:12px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px;white-space:pre-wrap;word-break:break-word;max-height:360px;overflow:auto;margin-top:10px}
+    .actions{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+    @media (max-width:560px){.split{grid-template-columns:1fr}.b-pv{width:6px}.b-uv{width:5px}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <section id="login-view" class="login-wrap hidden">
+      <form id="login-form" class="login-card">
+        <div class="brand"><span class="brand-dot"></span><strong>dpReader Admin</strong></div>
+        <p>Nhập <code>ADMIN_TOKEN</code> một lần để xem thống kê truy cập và hộp thư góp ý. Không gửi dữ liệu này vào trang thống kê công khai.</p>
+        <div id="login-err" class="err hidden"></div>
+        <input id="token-input" class="field" type="password" autocomplete="current-password" placeholder="Nhập ADMIN_TOKEN..." required>
+        <label class="remember"><input id="remember-chk" type="checkbox" checked> Ghi nhớ trên trình duyệt này</label>
+        <button class="btn btn-primary" type="submit">Đăng nhập</button>
+      </form>
+    </section>
+
+    <main id="app-view" class="hidden">
+      <div class="topbar">
+        <div class="tabs">
+          <button id="tab-stats" class="tab active" type="button">📊 Web Analytics</button>
+          <button id="tab-inbox" class="tab" type="button">📥 Feedback Inbox</button>
+        </div>
+        <div class="topbar-right">
+          <span id="status-txt" class="muted"></span>
+          <button id="btn-refresh" class="btn btn-ghost" type="button">↻ Làm mới</button>
+          <button id="btn-logout" class="btn btn-ghost" type="button">Đăng xuất</button>
+        </div>
+      </div>
+
+      <section id="panel-stats">
+        <div class="hdr">
+          <div>
+            <h1>dpReader Web Analytics</h1>
+            <p class="muted">Không cookie · Không lưu IP · UTC+7 · Lưu 180 ngày trên Cloudflare KV</p>
+          </div>
+          <div class="ranges" id="range-btns">
+            <button type="button" data-days="1">Hôm nay</button>
+            <button type="button" data-days="7" class="active">7 ngày</button>
+            <button type="button" data-days="30">30 ngày</button>
+            <button type="button" data-days="90">90 ngày</button>
+          </div>
+        </div>
+        <div id="stats-content"><p class="muted">Đang tải dữ liệu...</p></div>
+      </section>
+
+      <section id="panel-inbox" class="hidden">
+        <div class="hdr">
+          <div>
+            <h1>dpReader Feedback &amp; Crash Inbox</h1>
+            <p id="inbox-sub" class="muted">Đang tải hộp thư...</p>
+          </div>
+        </div>
+        <div id="inbox-content"></div>
+      </section>
+    </main>
+  </div>
+
+  <script>
+  (function () {
+    "use strict";
+    var API = "https://dpreader-feedback.dephia31.workers.dev";
+    var KEY = "dp_admin_token_v1";
+    var PAGE_LABELS = {
+      "/": "Trang chủ / Web Flash",
+      "/epub-tools": "EPUB Tools",
+      "/font-mixer": "Font Mixer",
+      "/lockscreen": "Lockscreen Studio",
+      "/voices": "Voices & AI Guide",
+      "/gdrive": "Google Drive Pairing",
+      "/privacy": "Chính sách bảo mật",
+      "/other": "Trang khác",
+    };
+    var EVENT_LABELS = {
+      flash_start: "Bắt đầu nạp Web Flash",
+      flash_ok_app: "Flash OK · Cập nhật ứng dụng",
+      flash_ok_full: "Flash OK · Cài sạch 16 MB",
+      flash_ok_custom: "Flash OK · File tùy chọn",
+      flash_err: "Flash lỗi",
+      dl_usb_zip: "Tải bộ cài USB (.zip)",
+      dl_voices: "Tải giọng đọc (.vtts / .zip)",
+      tool_epub: "Dùng EPUB Tools",
+      tool_font: "Dùng Font Mixer",
+      tool_lockscreen: "Dùng Lockscreen Studio",
+      gdrive_pair: "Gửi sách Google Drive",
+    };
+    var FLASH_ERR_LABELS = {
+      wrong_chip: "Sai chip / không phải S31 16 MB",
+      bad_custom_bin: "File .bin tùy chọn không hợp lệ",
+      download_fail: "Lỗi tải firmware (HTTP / mạng)",
+      checksum_fail: "Sai SHA-256 / thông số xác minh",
+      layout_mismatch: "Sai bảng phân vùng",
+      write_fail: "Lỗi khi ghi flash (USB / baud)",
+      verify_md5_fail: "Sai MD5 sau khi ghi",
+      other: "Lỗi khác",
+    };
+
+    var token = "";
+    var activeTab = "stats";
+    var activeDays = 7;
+
+    var loginView = document.getElementById("login-view");
+    var appView = document.getElementById("app-view");
+    var loginForm = document.getElementById("login-form");
+    var loginErr = document.getElementById("login-err");
+    var tokenInput = document.getElementById("token-input");
+    var rememberChk = document.getElementById("remember-chk");
+    var statusTxt = document.getElementById("status-txt");
+    var statsContent = document.getElementById("stats-content");
+    var inboxContent = document.getElementById("inbox-content");
+    var inboxSub = document.getElementById("inbox-sub");
+    var tabStats = document.getElementById("tab-stats");
+    var tabInbox = document.getElementById("tab-inbox");
+    var panelStats = document.getElementById("panel-stats");
+    var panelInbox = document.getElementById("panel-inbox");
+
+    function esc(s) {
+      return String(s == null ? "" : s)
+        .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+    }
+
+    function readSavedToken() {
+      try { return localStorage.getItem(KEY) || sessionStorage.getItem(KEY) || ""; } catch (_) { return ""; }
+    }
+
+    function saveToken(t, persist) {
+      token = t;
+      try {
+        localStorage.removeItem(KEY);
+        sessionStorage.removeItem(KEY);
+        if (persist) localStorage.setItem(KEY, t);
+        else sessionStorage.setItem(KEY, t);
+      } catch (_) {}
+    }
+
+    function clearToken() {
+      token = "";
+      try { localStorage.removeItem(KEY); sessionStorage.removeItem(KEY); } catch (_) {}
+    }
+
+    function showLogin(msg) {
+      appView.classList.add("hidden");
+      loginView.classList.remove("hidden");
+      if (msg) { loginErr.textContent = msg; loginErr.classList.remove("hidden"); }
+      else { loginErr.classList.add("hidden"); }
+    }
+
+    function showApp() {
+      loginView.classList.add("hidden");
+      appView.classList.remove("hidden");
+    }
+
+    function apiGet(path) {
+      return fetch(API + path, {
+        headers: { Authorization: "Bearer " + token },
+        cache: "no-store",
+      });
+    }
+
+    function sortedEntries(map, limit) {
+      return Object.entries(map || {})
+        .filter(function (e) { return Number(e[1]) > 0; })
+        .sort(function (a, b) { return b[1] - a[1]; })
+        .slice(0, limit || 12);
+    }
+
+    var COUNTRY_NAMES = {
+      VN: "Việt Nam", US: "United States", JP: "Japan", SG: "Singapore",
+      DE: "Germany", FR: "France", GB: "United Kingdom", AU: "Australia",
+      CA: "Canada", KR: "South Korea", TW: "Taiwan", TH: "Thailand",
+      CN: "China", NL: "Netherlands", IT: "Italy", ES: "Spain",
+      PL: "Poland", RU: "Russia", BR: "Brazil", IN: "India",
+      MY: "Malaysia", ID: "Indonesia", PH: "Philippines", HK: "Hong Kong",
+      XX: "Không xác định",
+    };
+
+    function formatCountryLabel(code) {
+      var cc = String(code || "XX").toUpperCase();
+      var flag = cc !== "XX" && /^[A-Z]{2}$/.test(cc)
+        ? String.fromCodePoint(0x1f1e6 + cc.charCodeAt(0) - 65, 0x1f1e6 + cc.charCodeAt(1) - 65)
+        : "🌐";
+      var name = COUNTRY_NAMES[cc];
+      return name ? (flag + " " + name + " (" + cc + ")") : (flag + " " + cc);
+    }
+
+    function barRows(entries, labels) {
+      if (!entries.length) return '<p class="muted">Chưa có dữ liệu.</p>';
+      var max = Math.max.apply(null, entries.map(function (e) { return Number(e[1]); }).concat([1]));
+      return entries.map(function (e) {
+        var pct = Math.max(2, Math.round((Number(e[1]) / max) * 100));
+        var name = typeof labels === "function" ? labels(e[0]) : ((labels && labels[e[0]]) || e[0]);
+        return '<div class="row"><div class="row-top"><span class="row-name">' + esc(name) +
+          '</span><span class="row-val">' + Number(e[1]).toLocaleString("en-US") +
+          '</span></div><div class="bar"><span style="width:' + pct + '%"></span></div></div>';
+      }).join("");
+    }
+
+    function renderStats(d) {
+      var t = d.totals || {};
+      var daily = d.daily || [];
+      var maxPv = Math.max.apply(null, daily.map(function (x) { return x.pv; }).concat([1]));
+      var cols = daily.map(function (x) {
+        var hp = x.pv > 0 ? Math.max(4, Math.round((x.pv / maxPv) * 140)) : 2;
+        var hu = x.uv > 0 ? Math.max(3, Math.round((x.uv / maxPv) * 140)) : 0;
+        var lbl = d.days <= 7 ? x.date.slice(5) : x.date.slice(8);
+        return '<div class="col" title="' + esc(x.date) + ": " + x.pv + " xem / " + x.uv + ' khách">' +
+          '<div class="col-num">' + (x.pv > 0 ? x.pv : "") + '</div>' +
+          '<div class="col-bars"><span class="b-pv" style="height:' + hp + 'px"></span>' +
+          (hu > 0 ? '<span class="b-uv" style="height:' + hu + 'px"></span>' : "") +
+          '</div><div class="col-lbl">' + esc(lbl) + '</div></div>';
+      }).join("");
+
+      var usbCountryEntries = sortedEntries(d.usb_countries, 10);
+      var usbCountryHtml = usbCountryEntries.length
+        ? '<h2 style="margin-top:16px">Tải bộ cài USB theo quốc gia</h2>' + barRows(usbCountryEntries, formatCountryLabel)
+        : "";
+      statsContent.innerHTML =
+        '<div class="kpis">' +
+          '<div class="card"><div class="kpi-lbl">Lượt xem (Pageviews)</div><div class="kpi-val">' + Number(t.pv || 0).toLocaleString("en-US") + '</div><div class="kpi-sub">' + (d.days === 1 ? "Hôm nay" : d.days + " ngày gần nhất") + '</div></div>' +
+          '<div class="card"><div class="kpi-lbl">Lượt ghé thăm (Visits)</div><div class="kpi-val">' + Number(t.uv || 0).toLocaleString("en-US") + '</div><div class="kpi-sub">Phiên đầu tiên (sessionStorage)</div></div>' +
+          '<div class="card"><div class="kpi-lbl">Web Flash thành công</div><div class="kpi-val">' + Number(t.flash_ok || 0).toLocaleString("en-US") + '</div><div class="kpi-sub">App: ' + (t.flash_ok_app || 0) + ' · Sạch: ' + (t.flash_ok_full || 0) + ' · Tùy chọn: ' + (t.flash_ok_custom || 0) + ' · Lỗi: ' + (t.flash_err || 0) + '</div></div>' +
+          '<div class="card"><div class="kpi-lbl">Tải về &amp; Công cụ Web</div><div class="kpi-val">' + Number(t.downloads_and_tools || 0).toLocaleString("en-US") + '</div><div class="kpi-sub">USB zip, Voices, EPUB, Font, Lock, GDrive</div></div>' +
+        '</div>' +
+        '<div class="card chart-wrap"><div class="chart-hdr"><h2>Lưu lượng theo ngày</h2><div class="legend"><span><i style="background:#d52843"></i>Lượt xem</span><span><i style="background:#16151f"></i>Khách (Visits)</span></div></div><div class="chart">' + cols + '</div></div>' +
+        '<div class="grid">' +
+          '<div class="card"><h2>Trang xem nhiều nhất</h2>' + barRows(sortedEntries(d.pages, 10), PAGE_LABELS) + '</div>' +
+          '<div class="card"><h2>Sự kiện dpReader</h2>' + barRows(sortedEntries(d.events, 12), EVENT_LABELS) + '</div>' +
+          '<div class="card"><h2>Chi tiết lỗi Web Flash</h2>' + (sortedEntries(d.flash_errors, 10).length ? barRows(sortedEntries(d.flash_errors, 10), FLASH_ERR_LABELS) : '<p class="muted" style="font-size:13px">Chưa có lỗi ghi nhận chi tiết trong khoảng thời gian này.</p>') + '</div>' +
+          '<div class="card"><h2>Nguồn truy cập (Referrer)</h2>' + barRows(sortedEntries(d.refs, 10)) + '</div>' +
+          '<div class="card"><h2>Quốc gia (Truy cập)</h2>' + barRows(sortedEntries(d.countries, 10), formatCountryLabel) + '</div>' +
+          '<div class="card"><h2>Lượt Flash theo quốc gia</h2>' + barRows(sortedEntries(d.flash_countries, 12), formatCountryLabel) + usbCountryHtml + '</div>' +
+          '<div class="card"><h2>Thiết bị &amp; Ngôn ngữ</h2><div class="split"><div>' + barRows(sortedEntries(d.devices, 5), { desktop: "Máy tính", mobile: "Điện thoại" }) + '</div><div>' + barRows(sortedEntries(d.langs, 5), { vi: "Tiếng Việt", en: "English" }) + '</div></div></div>' +
+          '<div class="card"><h2>Phiên bản firmware</h2>' + barRows(sortedEntries(d.versions, 10)) + '</div>' +
+        '</div>';
+    }
+
+    async function loadStats() {
+      statusTxt.textContent = "Đang tải...";
+      var res = await apiGet("/stats/data?days=" + activeDays);
+      if (res.status === 401) {
+        clearToken();
+        showLogin("ADMIN_TOKEN không đúng hoặc đã đổi. Vui lòng nhập lại.");
+        return false;
+      }
+      if (!res.ok) {
+        statsContent.innerHTML = '<p class="err">Không tải được thống kê (HTTP ' + res.status + ').</p>';
+        statusTxt.textContent = "";
+        return false;
+      }
+      renderStats(await res.json());
+      statusTxt.textContent = "Cập nhật " + new Date().toLocaleTimeString("vi-VN");
+      return true;
+    }
+
+    function renderInbox(d) {
+      inboxSub.textContent = "Lưu 90 ngày trên Cloudflare KV · Email đích: " + (d.to_email || "") + " · Tổng: " + (d.total || 0) + " báo cáo gần nhất";
+      var items = d.items || [];
+      if (!items.length) {
+        inboxContent.innerHTML = '<p class="muted">Chưa có báo cáo nào trong hộp thư.</p>';
+        return;
+      }
+      inboxContent.innerHTML = items.map(function (it, idx) {
+        var dev = it.device || {};
+        var reply = it.reply_email ? '<a href="mailto:' + esc(it.reply_email) + '">' + esc(it.reply_email) + '</a>' : '<span class="muted">(Không cung cấp)</span>';
+        var logBtns = it.has_log
+          ? '<button type="button" class="btn btn-dark" data-log-key="' + esc(it.key) + '" data-log-idx="' + idx + '">Xem log (' + it.log_bytes + ' B)</button>' +
+            '<button type="button" class="btn btn-ghost" data-dl-key="' + esc(it.key) + '" data-dl-dev="' + esc(dev.device_id || "WEB") + '">Tải .txt</button>'
+          : '<span class="muted">Không kèm log</span>';
+        return '<article class="report">' +
+          '<div class="report-top"><strong>' + esc(it.subject) + '</strong><span class="badge">' + esc(it.email_status) + '</span></div>' +
+          '<div class="report-meta"><span>🕒 ' + esc(it.received_at) + '</span><span>📱 ' + esc(dev.device_id || "WEB") + ' · ' + esc(dev.version || "?") + '</span><span>🔋 ' + esc(dev.battery_pct == null ? "--" : dev.battery_pct) + '% (' + esc(dev.battery_mv || 0) + ' mV)</span><span>✉️ ' + reply + '</span></div>' +
+          '<pre class="msg">' + esc(it.message || "(Không có lời nhắn)") + '</pre>' +
+          '<div class="actions">' + logBtns + '</div>' +
+          '<div id="log-slot-' + idx + '"></div>' +
+        '</article>';
+      }).join("");
+    }
+
+    async function loadInbox() {
+      statusTxt.textContent = "Đang tải...";
+      var res = await apiGet("/inbox/data");
+      if (res.status === 401) {
+        clearToken();
+        showLogin("ADMIN_TOKEN không đúng hoặc đã đổi. Vui lòng nhập lại.");
+        return false;
+      }
+      if (!res.ok) {
+        inboxContent.innerHTML = '<p class="err">Không tải được hộp thư (HTTP ' + res.status + ').</p>';
+        statusTxt.textContent = "";
+        return false;
+      }
+      renderInbox(await res.json());
+      statusTxt.textContent = "Cập nhật " + new Date().toLocaleTimeString("vi-VN");
+      return true;
+    }
+
+    function switchTab(name) {
+      activeTab = name;
+      tabStats.classList.toggle("active", name === "stats");
+      tabInbox.classList.toggle("active", name === "inbox");
+      panelStats.classList.toggle("hidden", name !== "stats");
+      panelInbox.classList.toggle("hidden", name !== "inbox");
+      if (name === "stats") loadStats();
+      else loadInbox();
+    }
+
+    inboxContent.addEventListener("click", async function (ev) {
+      var btn = ev.target.closest("button");
+      if (!btn) return;
+      var logKey = btn.getAttribute("data-log-key");
+      var dlKey = btn.getAttribute("data-dl-key");
+      if (logKey) {
+        var slot = document.getElementById("log-slot-" + btn.getAttribute("data-log-idx"));
+        if (slot.innerHTML) { slot.innerHTML = ""; return; }
+        btn.disabled = true;
+        var res = await apiGet("/inbox/raw?key=" + encodeURIComponent(logKey));
+        btn.disabled = false;
+        if (!res.ok) { slot.innerHTML = '<p class="err">Lỗi tải log (' + res.status + ')</p>'; return; }
+        slot.innerHTML = '<pre class="log-box">' + esc(await res.text()) + '</pre>';
+      } else if (dlKey) {
+        var res2 = await apiGet("/inbox/raw?key=" + encodeURIComponent(dlKey));
+        if (!res2.ok) return;
+        var blob = new Blob([await res2.text()], { type: "text/plain;charset=utf-8" });
+        var a = document.createElement("a");
+        a.href = URL.createObjectURL(blob);
+        a.download = "dpreader_log_" + (btn.getAttribute("data-dl-dev") || "WEB") + ".txt";
+        a.click();
+        setTimeout(function () { URL.revokeObjectURL(a.href); }, 1000);
+      }
+    });
+
+    tabStats.addEventListener("click", function () { switchTab("stats"); });
+    tabInbox.addEventListener("click", function () { switchTab("inbox"); });
+    document.getElementById("btn-refresh").addEventListener("click", function () {
+      if (activeTab === "stats") loadStats(); else loadInbox();
+    });
+    document.getElementById("btn-logout").addEventListener("click", function () {
+      clearToken();
+      tokenInput.value = "";
+      showLogin();
+    });
+    document.getElementById("range-btns").addEventListener("click", function (ev) {
+      var b = ev.target.closest("button[data-days]");
+      if (!b) return;
+      activeDays = Number(b.getAttribute("data-days")) || 7;
+      document.querySelectorAll("#range-btns button").forEach(function (el) {
+        el.classList.toggle("active", el === b);
+      });
+      loadStats();
+    });
+
+    loginForm.addEventListener("submit", async function (ev) {
+      ev.preventDefault();
+      var candidate = tokenInput.value.trim();
+      if (!candidate) return;
+      saveToken(candidate, rememberChk.checked);
+      showApp();
+      var ok = await loadStats();
+      if (ok && activeTab === "inbox") loadInbox();
+    });
+
+    // Support one-time ?token=... auto-login & immediately strip from URL bar
+    var urlToken = new URLSearchParams(location.search).get("token");
+    if (urlToken) {
+      saveToken(urlToken.trim(), true);
+      try { history.replaceState(null, "", location.pathname); } catch (_) {}
+    } else {
+      token = readSavedToken();
+    }
+
+    if (token) {
+      showApp();
+      loadStats();
+    } else {
+      showLogin();
+    }
+  })();
+  </script>
+</body>
+</html>

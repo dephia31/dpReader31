@@ -1,6 +1,9 @@
 User-agent: *
 Allow: /
 Disallow: /releases/
+Disallow: /rc-ota/
 Disallow: /store/
+Disallow: /companions/
+Disallow: /stats
 
 Sitemap: https://dpreader.pages.dev/sitemap.xml

@@ -3,7 +3,7 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://dpreader.pages.dev/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="vi" href="https://dpreader.pages.dev/"/>
@@ -12,23 +12,83 @@
   </url>
   <url>
     <loc>https://dpreader.pages.dev/?lang=en</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dpreader.pages.dev/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dpreader.pages.dev/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dpreader.pages.dev/"/>
   </url>
   <url>
-    <loc>https://dpreader.pages.dev/voices.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <loc>https://dpreader.pages.dev/voices</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="vi" href="https://dpreader.pages.dev/voices.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dpreader.pages.dev/voices.html?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dpreader.pages.dev/voices.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dpreader.pages.dev/voices"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dpreader.pages.dev/voices?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dpreader.pages.dev/voices"/>
   </url>
   <url>
-    <loc>https://dpreader.pages.dev/voices.html?lang=en</loc>
-    <lastmod>2026-12-14</lastmod>
+    <loc>https://dpreader.pages.dev/voices?lang=en</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dpreader.pages.dev/voices"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dpreader.pages.dev/voices?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dpreader.pages.dev/voices"/>
+  </url>
+  <url>
+    <loc>https://dpreader.pages.dev/epub-tools</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dpreader.pages.dev/epub-tools"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dpreader.pages.dev/epub-tools?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dpreader.pages.dev/epub-tools"/>
+  </url>
+  <url>
+    <loc>https://dpreader.pages.dev/epub-tools?lang=en</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dpreader.pages.dev/epub-tools"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dpreader.pages.dev/epub-tools?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dpreader.pages.dev/epub-tools"/>
+  </url>
+  <url>
+    <loc>https://dpreader.pages.dev/lockscreen</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dpreader.pages.dev/lockscreen"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dpreader.pages.dev/lockscreen?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dpreader.pages.dev/lockscreen"/>
+  </url>
+  <url>
+    <loc>https://dpreader.pages.dev/lockscreen?lang=en</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dpreader.pages.dev/lockscreen"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dpreader.pages.dev/lockscreen?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dpreader.pages.dev/lockscreen"/>
+  </url>
+  <url>
+    <loc>https://dpreader.pages.dev/font-mixer</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dpreader.pages.dev/font-mixer"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dpreader.pages.dev/font-mixer?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dpreader.pages.dev/font-mixer"/>
+  </url>
+  <url>
+    <loc>https://dpreader.pages.dev/font-mixer?lang=en</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://dpreader.pages.dev/font-mixer"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dpreader.pages.dev/font-mixer?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dpreader.pages.dev/font-mixer"/>
   </url>
 </urlset>
